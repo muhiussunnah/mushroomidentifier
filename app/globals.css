@@ -916,8 +916,10 @@ article details[open] summary span:last-child { transform: rotate(45deg); displa
 .mi-aff-kit li.mi-aff-item { grid-template-columns: auto minmax(0, 1fr); gap: 10px 12px; }
 .mi-aff-kit a.mi-aff-btn { grid-column: 1 / -1; width: 100%; }
 
-/* ── Prime top bar: sits above the navbar, which moves down by --mi-bar-h ── */
-:root { --mi-bar-h: 38px; }
+/* ── Prime top bar: sits above the navbar, which moves down by --mi-bar-h.
+   The bar is not mounted right now (LayoutShell), so the offset is 0.
+   Set it back to 38px when PrimeTopBar is mounted again. ── */
+:root { --mi-bar-h: 0px; }
 .mi-topbar { position: fixed; top: 0; left: 0; right: 0; z-index: 60; height: var(--mi-bar-h); display: flex; align-items: center; justify-content: center; gap: 12px; padding: 0 12px; background: #16261d; color: #f6f1e2; font-size: 13px; line-height: 1; }
 .mi-topbar-text { min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .mi-topbar-btn { flex-shrink: 0; padding: 6px 12px; border-radius: 999px; background: #ffd814; color: #16261d; font-size: 12px; font-weight: 700; text-decoration: none; }
