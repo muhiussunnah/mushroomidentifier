@@ -1,5 +1,6 @@
 import { createCachedClient } from '@/lib/db'
 import { BLOG_HIDDEN_SLUGS } from '@/lib/blog-hidden-slugs'
+import { TOOL_PAGES } from '@/lib/tools'
 
 const SHOWN = 12
 
@@ -31,6 +32,11 @@ export default async function LatestGuides() {
           <span className="mi-latest-title">Latest identification guides</span>
           <a className="mi-latest-all" href="/mushroom-guides">Browse all guides</a>
         </div>
+        <p className="mi-latest-tools">
+          <span>Free tools:</span>{' '}
+          <a href="/">Mushroom identifier</a>
+          {TOOL_PAGES.map((t) => (<a key={t.slug} href={t.slug}>{t.short}</a>))}
+        </p>
         <ul>
           {posts.map((p) => (
             <li key={p.slug}>

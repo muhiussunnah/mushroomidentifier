@@ -4,6 +4,7 @@
  * so a scheduled chart joins every list on its own when the cron puts it live.
  */
 import { createCachedClient } from '@/lib/db'
+import { TOOL_TITLES } from '@/lib/tools'
 
 /** Chart pages that should link to each other, grouped by topic. */
 const FAMILIES: string[][] = [
@@ -12,7 +13,7 @@ const FAMILIES: string[][] = [
   ['/oak-tree-fungus-identification', '/maple-tree-fungus-identification', '/pine-tree-fungus-identification', '/palm-tree-fungus-identification', '/pheasant-back-mushroom', '/angel-wing-mushroom'],
   ['/orange-mushrooms', '/red-mushrooms', '/yellow-mushrooms', '/yellow-mushroom-in-potted-plant', '/wine-cap-mushroom', '/inky-cap-mushroom'],
   ['/bracket-fungus', '/edible-polypore-mushrooms', '/artists-conk', '/red-belted-conk', '/birch-polypore', '/black-staining-polypore', '/resinous-polypore', '/reishi-look-alikes', '/white-tree-fungus'],
-  ['/morel-vs-false-morel', '/where-to-find-morel-mushrooms', '/morel-mushroom-season', '/michigan-morel-mushrooms'],
+  ['/morel-mushroom-map', '/morel-mushroom-price', '/morel-vs-false-morel', '/where-to-find-morel-mushrooms', '/morel-mushroom-season', '/michigan-morel-mushrooms'],
   ['/stinkhorn-mushroom', '/lattice-stinkhorn', '/octopus-stinkhorn', '/stinkhorn-eggs', '/elegant-stinkhorn', '/birds-nest-fungus', '/puffball-mushroom'],
   ['/white-mushrooms-in-yard', '/mushrooms-growing-in-mulch', '/slime-mold', '/dog-vomit-slime-mold', '/mushrooms-growing-in-house', '/yellow-mushrooms', '/cluster-mushroom-identification', '/birds-nest-fungus'],
   ['/bolete-mushroom', '/russula-mushroom', '/milk-cap-mushroom', '/lobster-mushroom', '/parasol-mushroom', '/blewit-mushroom', '/false-oyster-mushroom', '/cluster-mushroom-identification'],
@@ -27,6 +28,27 @@ const FAMILIES: string[][] = [
 
 /** Older guides and the charts that extend them. */
 const FROM: Record<string, string[]> = {
+  '/edible-mushrooms-in-illinois': ['/morel-mushroom-map'],
+  '/edible-mushrooms-in-indiana': ['/morel-mushroom-map'],
+  '/edible-mushrooms-in-iowa': ['/morel-mushroom-map'],
+  '/edible-mushrooms-in-minnesota': ['/morel-mushroom-map'],
+  '/edible-mushrooms-in-missouri': ['/morel-mushroom-map'],
+  '/edible-mushrooms-in-pa': ['/morel-mushroom-map'],
+  '/edible-mushrooms-in-ohio': ['/morel-mushroom-map'],
+  '/edible-mushrooms-in-kentucky': ['/morel-mushroom-map'],
+  '/edible-mushrooms-in-tennessee': ['/morel-mushroom-map'],
+  '/edible-mushrooms-in-virginia': ['/morel-mushroom-map'],
+  '/edible-mushrooms-in-west-virginia': ['/morel-mushroom-map'],
+  '/edible-mushrooms-in-north-carolina': ['/morel-mushroom-map'],
+  '/edible-mushrooms-in-maryland': ['/morel-mushroom-map'],
+  '/edible-mushrooms-in-georgia': ['/morel-mushroom-map'],
+  '/edible-mushrooms-in-alabama': ['/morel-mushroom-map'],
+  '/edible-mushrooms-in-new-york': ['/morel-mushroom-map'],
+  '/edible-mushrooms-in-oregon': ['/morel-mushroom-map'],
+  '/edible-mushrooms-in-washington-state': ['/morel-mushroom-map'],
+  '/edible-mushrooms-in-california': ['/morel-mushroom-map'],
+  '/edible-mushrooms-in-utah': ['/morel-mushroom-map'],
+  '/20-edible-mushrooms-in-wisconsin': ['/morel-mushroom-map'],
   '/oak-tree-fungus-identification': ['/bracket-fungus', '/hen-of-the-woods-mushroom', '/black-staining-polypore', '/artists-conk', '/maple-tree-fungus-identification', '/pine-tree-fungus-identification', '/palm-tree-fungus-identification', '/black-trumpet-mushroom', '/cauliflower-mushroom'],
   '/tree-mushroom-identification': ['/bracket-fungus', '/white-tree-fungus', '/maple-tree-fungus-identification', '/pine-tree-fungus-identification', '/palm-tree-fungus-identification', '/pheasant-back-mushroom', '/hen-of-the-woods-mushroom', '/golden-oyster-mushroom'],
   '/tree-mushroom-identification-chart': ['/bracket-fungus', '/white-tree-fungus', '/red-belted-conk', '/jelly-fungus', '/wood-ear-mushroom', '/coral-fungus', '/pheasant-back-mushroom', '/angel-wing-mushroom', '/maple-tree-fungus-identification'],
@@ -65,9 +87,9 @@ const FROM: Record<string, string[]> = {
   '/boletus-edulis': ['/bolete-mushroom'],
   '/are-there-any-deadly-leccinum-mushrooms': ['/bolete-mushroom'],
   '/cortinarius-rubellus': ['/blewit-mushroom'],
-  '/gyromitra-esculenta': ['/morel-vs-false-morel', '/morel-mushroom-season', '/cup-fungus'],
-  '/morchella-esculenta': ['/morel-vs-false-morel', '/where-to-find-morel-mushrooms', '/morel-mushroom-season', '/michigan-morel-mushrooms', '/cup-fungus', '/pheasant-back-mushroom'],
-  '/edible-mushrooms-in-michigan': ['/michigan-morel-mushrooms', '/morel-mushroom-season', '/where-to-find-morel-mushrooms'],
+  '/gyromitra-esculenta': ['/morel-mushroom-map', '/morel-mushroom-price', '/morel-vs-false-morel', '/morel-mushroom-season', '/cup-fungus'],
+  '/morchella-esculenta': ['/morel-mushroom-map', '/morel-mushroom-price', '/morel-vs-false-morel', '/where-to-find-morel-mushrooms', '/morel-mushroom-season', '/michigan-morel-mushrooms', '/cup-fungus', '/pheasant-back-mushroom'],
+  '/edible-mushrooms-in-michigan': ['/morel-mushroom-map', '/morel-mushroom-price', '/michigan-morel-mushrooms', '/morel-mushroom-season', '/where-to-find-morel-mushrooms'],
   '/hericium-erinaceus-lions-mane-mushroom': ['/hedgehog-mushroom', '/coral-fungus', '/white-tree-fungus'],
   '/turkey-tail-mushroom-identification': ['/bracket-fungus', '/winter-mushrooms', '/pheasant-back-mushroom'],
   '/trametes-versicolor-turkey-tail': ['/bracket-fungus', '/winter-mushrooms'],
@@ -83,7 +105,7 @@ const FROM: Record<string, string[]> = {
   '/spore-print': ['/parasol-mushroom', '/blewit-mushroom', '/cluster-mushroom-identification', '/wine-cap-mushroom', '/shrimp-of-the-woods-mushroom'],
   '/gills-vs-pores-vs-ridges-in-mushroom-identification': ['/bolete-mushroom', '/bracket-fungus', '/edible-polypore-mushrooms'],
   '/mushroom-color-changes-and-bruising-explained': ['/bolete-mushroom', '/milk-cap-mushroom', '/black-staining-polypore'],
-  '/mushroom-habitat': ['/where-to-find-morel-mushrooms', '/winter-mushrooms', '/maple-tree-fungus-identification', '/pine-tree-fungus-identification'],
+  '/mushroom-habitat': ['/morel-mushroom-map', '/where-to-find-morel-mushrooms', '/winter-mushrooms', '/maple-tree-fungus-identification', '/pine-tree-fungus-identification'],
   '/edible-mushroom-identification': ['/edible-polypore-mushrooms', '/hen-of-the-woods-mushroom', '/black-trumpet-mushroom', '/hedgehog-mushroom'],
   '/wild-mushroom-identification-guide': ['/orange-mushrooms', '/red-mushrooms', '/yellow-mushrooms', '/winter-mushrooms'],
   '/poisonous-vs-edible-mushrooms': ['/morel-vs-false-morel', '/false-oyster-mushroom', '/orange-mushrooms', '/red-mushrooms', '/angel-wing-mushroom'],
@@ -108,7 +130,8 @@ export async function getChartLinks(slug: string): Promise<{ slug: string; title
     .select('slug, title')
     .eq('status', 'published')
     .in('slug', targets)
-  const rows = (data ?? []) as { slug: string; title: string }[]
+  const tools = targets.filter((t) => TOOL_TITLES[t]).map((t) => ({ slug: t, title: TOOL_TITLES[t] }))
+  const rows = [...((data ?? []) as { slug: string; title: string }[]), ...tools]
   return targets.flatMap((t) => rows.filter((r) => r.slug === t)).slice(0, MAX)
 }
 

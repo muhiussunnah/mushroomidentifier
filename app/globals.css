@@ -1032,6 +1032,8 @@ article details[open] summary span:last-child { transform: rotate(45deg); displa
 .mi-latest-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 12px; }
 .mi-latest-title { color: var(--text-primary); font-size: 16px; font-weight: 700; }
 .mi-latest-all { color: var(--accent); font-size: 14px; font-weight: 600; text-decoration: underline; white-space: nowrap; }
+.mi-latest-tools { margin: 0 0 14px; font-size: 14px; color: var(--text-primary); font-weight: 700; display: flex; flex-wrap: wrap; gap: 6px 16px; }
+.mi-latest-tools a { color: var(--accent); font-weight: 600; text-decoration: underline; }
 .mi-latest ul { margin: 0; padding: 0; list-style: none; columns: 3; column-gap: 28px; }
 .mi-latest li { margin: 0 0 8px; break-inside: avoid; font-size: 14px; line-height: 1.4; }
 .mi-latest li a { color: var(--text-muted); text-decoration: none; }

@@ -2,6 +2,7 @@
 import { MetadataRoute } from 'next'
 import { headers } from 'next/headers'
 import { createAdminClient as createClient } from '@/lib/db'
+import { TOOL_PAGES } from '@/lib/tools'
 
 // Sitemap entries (static pages + published posts), served as XML by
 // app/sitemap.xml/route.ts on every request. (A sitemap.ts metadata route is
@@ -26,6 +27,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: `${BASE_URL}/privacy`,   lastModified: lastMod, changeFrequency: 'yearly',  priority: 0.4 },
     { url: `${BASE_URL}/terms`,     lastModified: lastMod, changeFrequency: 'yearly',  priority: 0.4 },
     { url: `${BASE_URL}/refund`,    lastModified: lastMod, changeFrequency: 'yearly',  priority: 0.4 },
+
+    // Tool and data pages (lib/tools.ts)
+    ...TOOL_PAGES.filter((t) => t.slug !== '/mushroom-identification-quiz').map((t) => ({ url: `${BASE_URL}${t.slug}`, lastModified: new Date(t.updated), changeFrequency: 'weekly' as const, priority: 0.9 })),
 
     // Hardcoded blog / article pages
     { url: `${BASE_URL}/death-cap-vs-destroying-angel`,                lastModified: lastMod,                    changeFrequency: 'monthly', priority: 0.85 },

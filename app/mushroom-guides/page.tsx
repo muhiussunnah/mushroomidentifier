@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import { createCachedClient } from '@/lib/db'
 import { BLOG_HIDDEN_SLUGS } from '@/lib/blog-hidden-slugs'
+import { TOOL_PAGES } from '@/lib/tools'
 
 // Every guide on one page, in plain links, so readers and crawlers can reach
 // any article in one step. Re-rendered every 10 minutes to pick up new posts.
@@ -36,8 +37,10 @@ const STATIC_GUIDES: Guide[] = [
   { slug: '/mushroom-parts-explained', title: 'Parts of a Mushroom: Labeled Diagram' },
   { slug: '/why-are-mushrooms-growing-in-my-yard', title: 'Why Are Mushrooms Growing in My Yard?' },
   { slug: '/how-to-get-rid-of-mushrooms-in-grass', title: 'How to Get Rid of Mushrooms in Grass' },
-  { slug: '/mushroom-identification-quiz', title: 'Mushroom Identification Quiz' },
-].map((g) => ({ ...g, category: 'Species Guide' }))
+  ].map((g) => ({ ...g, category: 'Species Guide' }))
+
+/** Tools and data pages, listed first. */
+const TOOL_GUIDES: Guide[] = TOOL_PAGES.map((t) => ({ slug: t.slug, title: t.title, category: 'Tools and Data' }))
 
 async function getGuides(): Promise<Guide[]> {
   try {
@@ -47,10 +50,10 @@ async function getGuides(): Promise<Guide[]> {
       .eq('status', 'published')
     const posts = ((data ?? []) as Guide[]).filter((p) => !BLOG_HIDDEN_SLUGS.has(p.slug))
     const inCms = new Set(posts.map((p) => p.slug))
-    return [...posts, ...STATIC_GUIDES.filter((g) => !inCms.has(g.slug))]
+    return [...TOOL_GUIDES, ...posts, ...STATIC_GUIDES.filter((g) => !inCms.has(g.slug))]
   } catch (err) {
     console.error('[mushroom-guides] query failed', err)
-    return STATIC_GUIDES
+    return [...TOOL_GUIDES, ...STATIC_GUIDES]
   }
 }
 
