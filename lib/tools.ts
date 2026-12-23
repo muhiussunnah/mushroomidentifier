@@ -7,6 +7,7 @@ export type ToolPage = { slug: string; title: string; short: string; updated: st
 
 export const TOOL_PAGES: ToolPage[] = [
   { slug: '/morel-mushroom-map', title: 'Morel Mushroom Map: Sightings and Season by State', short: 'Morel mushroom map', updated: '2026-12-23' },
+  { slug: '/morel-mushroom-price', title: 'Morel Mushroom Price per Pound: Price Check and Calculator', short: 'Morel price calculator', updated: '2026-12-23' },
   { slug: '/mushroom-identification-quiz', title: 'Mushroom Identification Quiz', short: 'Mushroom identification quiz', updated: '2026-03-31' },
 ]
 
