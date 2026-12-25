@@ -1,0 +1,54 @@
+/* Interactive hero phone. CSS animation only, so the homepage needs no motion library. */
+.stage { --px: 0; --py: 0; perspective: 1600px; }
+
+.phone {
+  transform: rotateX(calc(3deg - var(--py) * 7deg)) rotateY(calc(-8deg + var(--px) * 14deg)) rotate(2deg);
+  transition: transform 0.35s ease-out;
+}
+.depth {
+  transform: translate(calc(var(--px) * var(--d) * 1px), calc(var(--py) * var(--d) * 0.6px));
+  transition: transform 0.4s ease-out;
+}
+.float { animation: float 5.5s ease-in-out infinite; }
+@keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-7px); } }
+
+.screen { animation: enter 0.32s ease-out both; }
+@keyframes enter { from { opacity: 0; transform: translateX(18px); } to { opacity: 1; transform: none; } }
+
+.beam { animation: beam 2.4s ease-in-out infinite; }
+@keyframes beam { 0%, 100% { top: 7%; } 50% { top: 92%; } }
+
+.pin { opacity: 0; animation: pop 0.35s cubic-bezier(0.2, 1.5, 0.4, 1) forwards; }
+@keyframes pop { from { opacity: 0; transform: scale(0.6); } to { opacity: 1; transform: scale(1); } }
+.pinDot::after {
+  content: ''; position: absolute; inset: -4px; border-radius: 999px; border: 1.5px solid #fff;
+  animation: ping 1.8s ease-out infinite;
+}
+@keyframes ping { from { opacity: 0.9; transform: scale(0.6); } to { opacity: 0; transform: scale(1.7); } }
+
+.load { transform-origin: left; animation: load 2.5s ease-in-out both; }
+@keyframes load { from { transform: scaleX(0.02); } to { transform: scaleX(1); } }
+
+.rise { opacity: 0; animation: rise 0.36s ease-out forwards; }
+@keyframes rise { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+
+.dot { animation: blink 1s ease-in-out infinite; }
+@keyframes blink { 0%, 100% { opacity: 0.25; } 50% { opacity: 1; } }
+
+.seg { transform-origin: left; animation: load linear both; }
+.ring { animation: ring linear both; }
+@keyframes ring { from { stroke-dashoffset: var(--from); } to { stroke-dashoffset: var(--to); } }
+
+.range { appearance: none; -webkit-appearance: none; background: transparent; touch-action: pan-y; cursor: ew-resize; }
+.range:focus { outline: none; }
+.range::-webkit-slider-thumb { -webkit-appearance: none; width: 44px; height: 200px; background: transparent; }
+.range::-moz-range-thumb { width: 44px; height: 200px; background: transparent; border: 0; }
+.range:focus-visible + .handle { outline: 3px solid #156b28; outline-offset: 2px; }
+
+@media (max-width: 1023px) { .phone { transform: none; } }
+@media (prefers-reduced-motion: reduce) {
+  .phone { transform: rotate(2deg); transition: none; }
+  .depth { transform: none; }
+  .float, .screen, .beam, .load, .dot, .seg, .ring, .pinDot::after { animation: none; }
+  .pin, .rise { animation: none; opacity: 1; }
+}
