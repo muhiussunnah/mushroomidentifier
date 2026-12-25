@@ -8,7 +8,7 @@ const field: React.CSSProperties = { background: 'var(--bg-secondary)', color: '
 const FILL = ['#eef2ee', '#f6e3ad', '#f0b75e', '#d9772b', '#a83a16']
 
 /** County map shaded by number of morel records; click or pick a county for its figures. */
-export default function CountyMap({ state, w, h, counties, start }: { state: string; w: number; h: number; counties: MapCounty[]; start: string }) {
+export default function CountyMap({ state, w, h, counties, start, what = 'morel', extra }: { state: string; w: number; h: number; counties: MapCounty[]; start: string; what?: string; extra?: { label: string; by: Record<string, number> } }) {
   const [pick, setPick] = useState(start)
   const cuts = useMemo(() => {
     const max = Math.max(...counties.map((c) => c.r))
@@ -21,11 +21,11 @@ export default function CountyMap({ state, w, h, counties, start }: { state: str
   const labels = ['No records', `${cuts[0]} to ${cuts[1] - 1}`, `${cuts[1]} to ${cuts[2] - 1}`, `${cuts[2]} to ${cuts[3] - 1}`, `${cuts[3]} or more`]
   return (
     <div className="rounded-2xl p-4 md:p-6 my-8" style={card}>
-      <h3 className="font-playfair text-xl font-bold mb-1" style={{ color: 'var(--text-primary)' }}>{state} morel records by county</h3>
+      <h3 className="font-playfair text-xl font-bold mb-1" style={{ color: 'var(--text-primary)' }}>{state} {what} records by county</h3>
       <p className="text-sm mb-3" style={{ color: 'var(--text-muted)' }}>Tap a county or pick it from the list.</p>
       <div className="grid gap-4 md:grid-cols-[minmax(0,1fr)_240px] items-start">
         <div className="rounded-xl p-2" style={{ background: '#ffffff' }}>
-          <svg viewBox={`-4 -4 ${w + 8} ${h + 8}`} role="img" aria-label={`Map of ${state} counties shaded by number of morel records`} style={{ width: '100%', maxHeight: 520, display: 'block' }}>
+          <svg viewBox={`-4 -4 ${w + 8} ${h + 8}`} role="img" aria-label={`Map of ${state} counties shaded by number of ${what} records`} style={{ width: '100%', maxHeight: 520, display: 'block' }}>
             {counties.map((x) => (
               <path key={x.n} d={x.d} fill={FILL[level(x.r)]} stroke={x.n === c.n ? '#14532d' : '#9aa89a'} strokeWidth={x.n === c.n ? 3 : 0.8} style={{ cursor: 'pointer' }} onClick={() => setPick(x.n)}>
                 <title>{`${x.n}: ${x.r} records`}</title>
@@ -43,9 +43,9 @@ export default function CountyMap({ state, w, h, counties, start }: { state: str
           <div className="rounded-xl p-4" style={{ background: 'var(--accent-bg)', border: '1px solid var(--border-hover)' }} aria-live="polite">
             <div className="font-playfair text-2xl font-bold" style={{ color: 'var(--text-primary)' }}>{c.r} record{c.r === 1 ? '' : 's'}</div>
             <div className="text-sm mt-1" style={{ color: 'var(--text-muted)' }}>
-              {place ? `Number ${place} of ${counties.length} in the state. ` : `Nobody has logged a morel here on iNaturalist yet. `}
+              {place ? `Number ${place} of ${counties.length} in the state. ` : `Nobody has logged one here on iNaturalist yet. `}
               {c.f ? `Earliest find on record: ${c.f}. ` : ''}
-              {c.m ? `Middle of the season: ${c.m}.` : c.r ? 'Too few records for a season date.' : ''}
+              {extra ? `${extra.label}: ${extra.by[c.n] ?? 0}.` : c.m ? `Middle of the season: ${c.m}.` : c.r ? 'Too few records for a season date.' : ''}
             </div>
           </div>
         </div>

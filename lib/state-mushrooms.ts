@@ -1,7 +1,7 @@
 /** Most recorded mushrooms per state and month, from iNaturalist research grade records. Built by tools/state_site_data.py. */
 import raw from '@/lib/data/state-mushrooms.json'
 
-export type Sp = { n: string; c: string | null; f?: 'Deadly' | 'Poisonous'; g?: string; p?: string }
+export type Sp = { n: string; c: string | null; f?: 'Deadly' | 'Poisonous' | 'Suspect'; g?: string; p?: string }
 export type StateMushrooms = {
   placeId: number; total: number; speciesCount: number; months: number[]
   top: { i: string; n: number; m: number[] }[]

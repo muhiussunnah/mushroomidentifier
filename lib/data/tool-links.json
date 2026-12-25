@@ -1,6 +1,12 @@
 {
  "/how-to-dry-mushrooms": [
-  "/mushroom-calories"
+  "/mushroom-calories",
+  "/how-long-do-mushrooms-last",
+  "/potassium-in-mushrooms",
+  "/sauteed-mushroom-calories",
+  "/fiber-in-mushrooms",
+  "/mushroom-conversion-calculator",
+  "/glycemic-index-of-mushrooms"
  ],
  "/agaricus-campestris": [
   "/portobello-mushroom-nutrition-facts",
@@ -16,12 +22,15 @@
   "/mushroom-price-per-pound"
  ],
  "/mushroom-farms-in-kennett-square-pa": [
-  "/mushroom-festivals"
+  "/mushroom-festivals",
+  "/mushroom-compost",
+  "/mushroom-compost-near-me",
+  "/mushroom-farms-near-me"
  ],
  "/edible-mushrooms-in-pa": [
   "/mushroom-festivals",
-  "/mushrooms-in-pennsylvania",
-  "/morel-season-pennsylvania"
+  "/morel-season-pennsylvania",
+  "/mushrooms-in-pennsylvania"
  ],
  "/mushroom-habitat": [
   "/mushroom-hunting-near-me",
@@ -43,7 +52,8 @@
  ],
  "/edible-mushrooms-in-michigan": [
   "/mushrooms-in-michigan",
-  "/morel-season-michigan"
+  "/morel-season-michigan",
+  "/poisonous-mushrooms-in-michigan"
  ],
  "/winter-mushrooms": [
   "/mushroom-season"
@@ -51,27 +61,40 @@
  "/backyard-mushroom-identification-guide": [
   "/mushroom-season"
  ],
- "/edible-mushrooms-in-colorado": [
-  "/mushrooms-in-colorado"
+ "/mushrooms-growing-in-mulch": [
+  "/mushroom-compost",
+  "/mushroom-compost-near-me",
+  "/mushroom-compost-for-vegetable-garden",
+  "/mushroom-compost-vs-manure"
+ ],
+ "/garden-mushroom-identification": [
+  "/mushroom-compost",
+  "/mushroom-compost-for-vegetable-garden",
+  "/mushroom-compost-brands"
  ],
  "/shiitake-mushroom-grow-kit": [
   "/shiitake-mushroom-nutrition-facts",
+  "/mushroom-logs",
   "/shiitake-mushroom-price"
  ],
  "/edible-mushrooms-in-ohio": [
   "/morel-season-ohio",
+  "/chanterelle-season-ohio",
+  "/poisonous-mushrooms-in-ohio",
   "/mushrooms-in-ohio"
  ],
  "/cantharellus-cibarius": [
   "/chanterelle-price",
   "/chanterelle-season-map",
-  "/chanterelle-mushroom-nutrition-facts"
- ],
- "/edible-mushrooms-in-florida": [
-  "/mushrooms-in-florida"
+  "/chanterelle-mushroom-nutrition-facts",
+  "/chanterelle-season-missouri",
+  "/chanterelle-season-ohio",
+  "/chanterelle-season-oregon",
+  "/state-mushrooms"
  ],
  "/edible-mushrooms-in-missouri": [
   "/morel-season-missouri",
+  "/chanterelle-season-missouri",
   "/mushrooms-in-missouri"
  ],
  "/edible-mushrooms-in-indiana": [
@@ -80,7 +103,8 @@
  ],
  "/edible-mushrooms-in-north-carolina": [
   "/morel-season-north-carolina",
-  "/mushrooms-in-north-carolina"
+  "/mushrooms-in-north-carolina",
+  "/poisonous-mushrooms-in-north-carolina"
  ],
  "/oyster-mushroom-identification-guide": [
   "/oyster-mushroom-nutrition-facts",
@@ -91,18 +115,24 @@
  ],
  "/edible-mushrooms-in-oregon": [
   "/morel-season-oregon",
-  "/mushrooms-in-oregon"
+  "/mushrooms-in-oregon",
+  "/chanterelle-season-oregon"
+ ],
+ "/mushroom-grow-kits": [
+  "/mushroom-logs",
+  "/mushroom-growing-temperature-chart"
+ ],
+ "/how-to-grow-turkey-tail-mushrooms": [
+  "/mushroom-logs"
  ],
  "/edible-mushrooms-in-illinois": [
   "/morel-season-illinois",
   "/mushrooms-in-illinois"
  ],
- "/edible-mushrooms-in-minnesota": [
-  "/mushrooms-in-minnesota",
-  "/morel-season-minnesota"
- ],
  "/how-to-grow-enoki-mushrooms": [
-  "/enoki-mushroom-nutrition-facts"
+  "/enoki-mushroom-nutrition-facts",
+  "/mushroom-recall",
+  "/mushroom-growing-temperature-chart"
  ],
  "/20-edible-mushrooms-in-wisconsin": [
   "/morel-season-wisconsin",
@@ -111,6 +141,14 @@
  "/edible-mushrooms-in-tennessee": [
   "/morel-season-tennessee",
   "/mushrooms-in-tennessee"
+ ],
+ "/why-are-mushrooms-growing-in-my-yard": [
+  "/mushroom-compost-for-lawns",
+  "/mushrooms-toxic-to-dogs"
+ ],
+ "/white-mushrooms-in-yard": [
+  "/mushroom-compost-for-lawns",
+  "/mushrooms-toxic-to-dogs"
  ],
  "/death-cap-mushroom-identification": [
   "/death-cap-map"
@@ -122,7 +160,12 @@
   "/death-cap-map"
  ],
  "/top-10-poisonous-mushroom-identification": [
-  "/death-cap-map"
+  "/death-cap-map",
+  "/poisonous-mushrooms-in-michigan",
+  "/poisonous-mushrooms-in-texas",
+  "/poisonous-mushrooms-in-ohio",
+  "/poisonous-mushrooms-in-north-carolina",
+  "/poisonous-mushrooms-in-georgia"
  ],
  "/poisonous-mushrooms-in-california": [
   "/death-cap-map"
@@ -141,34 +184,46 @@
  "/edible-mushrooms-in-kentucky": [
   "/morel-season-kentucky"
  ],
+ "/edible-mushrooms-in-minnesota": [
+  "/morel-season-minnesota",
+  "/mushrooms-in-minnesota"
+ ],
  "/morchella-esculenta": [
-  "/morel-mushroom-nutrition-facts"
+  "/morel-mushroom-nutrition-facts",
+  "/mushroom-pronunciation",
+  "/state-mushrooms"
  ],
  "/hericium-erinaceus-lions-mane-mushroom": [
   "/lions-mane-price",
-  "/lions-mane-mushroom-nutrition-facts"
+  "/lions-mane-mushroom-nutrition-facts",
+  "/mushroom-farms-near-me"
  ],
  "/lions-mane-mushroom-grow-kit": [
   "/lions-mane-mushroom-nutrition-facts"
  ],
  "/omphalotus-illudens": [
-  "/chanterelle-season-map"
+  "/chanterelle-season-map",
+  "/bioluminescent-mushrooms"
  ],
  "/edible-mushrooms-in-texas": [
-  "/mushrooms-in-texas"
+  "/mushrooms-in-texas",
+  "/poisonous-mushrooms-in-texas"
  ],
  "/how-to-grow-king-oyster-mushrooms": [
-  "/king-oyster-mushroom-nutrition-facts"
+  "/king-oyster-mushroom-nutrition-facts",
+  "/mushroom-growing-temperature-chart"
  ],
  "/edible-mushrooms-in-georgia": [
-  "/mushrooms-in-georgia"
+  "/mushrooms-in-georgia",
+  "/poisonous-mushrooms-in-georgia"
  ],
  "/edible-mushrooms-in-utah": [
   "/morel-season-utah"
  ],
  "/hen-of-the-woods-mushroom": [
   "/maitake-mushroom-nutrition-facts",
-  "/mushroom-price-per-pound"
+  "/mushroom-price-per-pound",
+  "/mushroom-pronunciation"
  ],
  "/laetiporus-sulphureus": [
   "/chicken-of-the-woods-season-map"
@@ -178,6 +233,31 @@
  ],
  "/edible-mushrooms-in-alabama": [
   "/mushrooms-in-alabama"
+ ],
+ "/poisonous-vs-edible-mushrooms": [
+  "/mushroom-recall"
+ ],
+ "/edible-mushrooms-in-colorado": [
+  "/mushrooms-in-colorado"
+ ],
+ "/how-to-grow-chestnut-mushrooms": [
+  "/mushroom-growing-temperature-chart"
+ ],
+ "/dog-ate-mushroom": [
+  "/mushrooms-toxic-to-dogs"
+ ],
+ "/can-mushroom-coffee-raise-blood-pressure": [
+  "/mushroom-coffee-caffeine"
+ ],
+ "/honey-mushroom-identification-guide": [
+  "/largest-mushroom-in-the-world",
+  "/bioluminescent-mushrooms"
+ ],
+ "/puffball-mushroom": [
+  "/largest-mushroom-in-the-world"
+ ],
+ "/edible-mushrooms-in-florida": [
+  "/mushrooms-in-florida"
  ],
  "/mushroom-calories": [
   "/portobello-mushroom-nutrition-facts",
@@ -193,7 +273,11 @@
   "/lions-mane-mushroom-nutrition-facts",
   "/king-oyster-mushroom-nutrition-facts",
   "/maitake-mushroom-nutrition-facts",
-  "/chanterelle-mushroom-nutrition-facts"
+  "/chanterelle-mushroom-nutrition-facts",
+  "/potassium-in-mushrooms",
+  "/sauteed-mushroom-calories",
+  "/fiber-in-mushrooms",
+  "/glycemic-index-of-mushrooms"
  ],
  "/portobello-mushroom-nutrition-facts": [
   "/carbs-in-mushrooms",
@@ -209,6 +293,10 @@
   "/king-oyster-mushroom-nutrition-facts",
   "/maitake-mushroom-nutrition-facts",
   "/chanterelle-mushroom-nutrition-facts",
+  "/potassium-in-mushrooms",
+  "/sauteed-mushroom-calories",
+  "/fiber-in-mushrooms",
+  "/glycemic-index-of-mushrooms",
   "/mushroom-calories"
  ],
  "/truffle-price": [
@@ -223,7 +311,14 @@
   "/mushroom-season",
   "/death-cap-map",
   "/chanterelle-season-map",
-  "/chicken-of-the-woods-season-map"
+  "/chicken-of-the-woods-season-map",
+  "/mushroom-farms-near-me",
+  "/chanterelle-season-missouri",
+  "/chanterelle-season-ohio",
+  "/largest-mushroom-in-the-world",
+  "/chanterelle-season-oregon",
+  "/bioluminescent-mushrooms",
+  "/state-mushrooms"
  ],
  "/morel-season-california": [
   "/morel-mushroom-map",
@@ -258,20 +353,16 @@
   "/king-oyster-mushroom-nutrition-facts",
   "/maitake-mushroom-nutrition-facts",
   "/chanterelle-mushroom-nutrition-facts",
+  "/potassium-in-mushrooms",
+  "/sauteed-mushroom-calories",
+  "/fiber-in-mushrooms",
+  "/glycemic-index-of-mushrooms",
   "/mushroom-calories",
   "/portobello-mushroom-nutrition-facts"
  ],
  "/mushrooms-in-michigan": [
   "/morel-season-michigan",
   "/mushroom-season",
-  "/mushrooms-in-colorado",
-  "/mushrooms-in-florida",
-  "/mushrooms-in-pennsylvania",
-  "/mushrooms-in-missouri",
-  "/mushrooms-in-minnesota",
-  "/mushrooms-in-ohio",
-  "/mushrooms-in-indiana",
-  "/mushrooms-in-wisconsin",
   "/mushrooms-in-washington",
   "/mushrooms-in-california",
   "/mushrooms-in-oregon",
@@ -282,7 +373,15 @@
   "/mushrooms-in-north-carolina",
   "/mushrooms-in-tennessee",
   "/mushrooms-in-virginia",
-  "/mushrooms-in-alabama"
+  "/mushrooms-in-alabama",
+  "/mushrooms-in-colorado",
+  "/mushrooms-in-pennsylvania",
+  "/mushrooms-in-missouri",
+  "/mushrooms-in-minnesota",
+  "/mushrooms-in-ohio",
+  "/mushrooms-in-indiana",
+  "/mushrooms-in-wisconsin",
+  "/mushrooms-in-florida"
  ],
  "/protein-in-mushrooms": [
   "/white-mushroom-nutrition-facts",
@@ -296,6 +395,10 @@
   "/king-oyster-mushroom-nutrition-facts",
   "/maitake-mushroom-nutrition-facts",
   "/chanterelle-mushroom-nutrition-facts",
+  "/potassium-in-mushrooms",
+  "/sauteed-mushroom-calories",
+  "/fiber-in-mushrooms",
+  "/glycemic-index-of-mushrooms",
   "/mushroom-calories",
   "/portobello-mushroom-nutrition-facts",
   "/carbs-in-mushrooms"
@@ -304,6 +407,13 @@
   "/death-cap-map",
   "/chanterelle-season-map",
   "/chicken-of-the-woods-season-map",
+  "/mushroom-farms-near-me",
+  "/chanterelle-season-missouri",
+  "/chanterelle-season-ohio",
+  "/largest-mushroom-in-the-world",
+  "/chanterelle-season-oregon",
+  "/bioluminescent-mushrooms",
+  "/state-mushrooms",
   "/mushroom-hunting-near-me"
  ],
  "/white-mushroom-nutrition-facts": [
@@ -317,6 +427,10 @@
   "/king-oyster-mushroom-nutrition-facts",
   "/maitake-mushroom-nutrition-facts",
   "/chanterelle-mushroom-nutrition-facts",
+  "/potassium-in-mushrooms",
+  "/sauteed-mushroom-calories",
+  "/fiber-in-mushrooms",
+  "/glycemic-index-of-mushrooms",
   "/mushroom-calories",
   "/portobello-mushroom-nutrition-facts",
   "/carbs-in-mushrooms",
@@ -342,28 +456,12 @@
   "/morel-season-utah",
   "/morel-season-california"
  ],
- "/mushrooms-in-colorado": [
-  "/morel-season-colorado",
-  "/mushroom-season",
-  "/mushrooms-in-florida",
-  "/mushrooms-in-pennsylvania",
-  "/mushrooms-in-missouri",
-  "/mushrooms-in-minnesota",
-  "/mushrooms-in-ohio",
-  "/mushrooms-in-indiana",
-  "/mushrooms-in-wisconsin",
-  "/mushrooms-in-washington",
-  "/mushrooms-in-california",
-  "/mushrooms-in-oregon",
-  "/mushrooms-in-new-york",
-  "/mushrooms-in-texas",
-  "/mushrooms-in-georgia",
-  "/mushrooms-in-illinois",
-  "/mushrooms-in-north-carolina",
-  "/mushrooms-in-tennessee",
-  "/mushrooms-in-virginia",
-  "/mushrooms-in-alabama",
-  "/mushrooms-in-michigan"
+ "/mushroom-compost": [
+  "/mushroom-compost-near-me",
+  "/mushroom-compost-for-vegetable-garden",
+  "/mushroom-compost-brands",
+  "/mushroom-compost-for-lawns",
+  "/mushroom-compost-vs-manure"
  ],
  "/shiitake-mushroom-nutrition-facts": [
   "/vitamin-d-in-mushrooms",
@@ -375,6 +473,10 @@
   "/king-oyster-mushroom-nutrition-facts",
   "/maitake-mushroom-nutrition-facts",
   "/chanterelle-mushroom-nutrition-facts",
+  "/potassium-in-mushrooms",
+  "/sauteed-mushroom-calories",
+  "/fiber-in-mushrooms",
+  "/glycemic-index-of-mushrooms",
   "/mushroom-calories",
   "/portobello-mushroom-nutrition-facts",
   "/carbs-in-mushrooms",
@@ -408,28 +510,10 @@
   "/mushroom-price-per-pound",
   "/truffle-price"
  ],
- "/mushrooms-in-florida": [
-  "/morel-season-florida",
-  "/mushroom-season",
-  "/mushrooms-in-pennsylvania",
-  "/mushrooms-in-missouri",
-  "/mushrooms-in-minnesota",
-  "/mushrooms-in-ohio",
-  "/mushrooms-in-indiana",
-  "/mushrooms-in-wisconsin",
-  "/mushrooms-in-washington",
-  "/mushrooms-in-california",
-  "/mushrooms-in-oregon",
-  "/mushrooms-in-new-york",
-  "/mushrooms-in-texas",
-  "/mushrooms-in-georgia",
-  "/mushrooms-in-illinois",
-  "/mushrooms-in-north-carolina",
-  "/mushrooms-in-tennessee",
-  "/mushrooms-in-virginia",
-  "/mushrooms-in-alabama",
-  "/mushrooms-in-michigan",
-  "/mushrooms-in-colorado"
+ "/how-long-do-mushrooms-last": [
+  "/mushroom-pronunciation",
+  "/mushroom-coffee-caffeine",
+  "/mushroom-conversion-calculator"
  ],
  "/morel-season-missouri": [
   "/morel-mushroom-map",
@@ -460,6 +544,10 @@
   "/king-oyster-mushroom-nutrition-facts",
   "/maitake-mushroom-nutrition-facts",
   "/chanterelle-mushroom-nutrition-facts",
+  "/potassium-in-mushrooms",
+  "/sauteed-mushroom-calories",
+  "/fiber-in-mushrooms",
+  "/glycemic-index-of-mushrooms",
   "/mushroom-calories",
   "/portobello-mushroom-nutrition-facts",
   "/carbs-in-mushrooms",
@@ -467,28 +555,12 @@
   "/white-mushroom-nutrition-facts",
   "/shiitake-mushroom-nutrition-facts"
  ],
- "/mushrooms-in-pennsylvania": [
-  "/morel-season-pennsylvania",
-  "/mushroom-season",
-  "/mushrooms-in-missouri",
-  "/mushrooms-in-minnesota",
-  "/mushrooms-in-ohio",
-  "/mushrooms-in-indiana",
-  "/mushrooms-in-wisconsin",
-  "/mushrooms-in-washington",
-  "/mushrooms-in-california",
-  "/mushrooms-in-oregon",
-  "/mushrooms-in-new-york",
-  "/mushrooms-in-texas",
-  "/mushrooms-in-georgia",
-  "/mushrooms-in-illinois",
-  "/mushrooms-in-north-carolina",
-  "/mushrooms-in-tennessee",
-  "/mushrooms-in-virginia",
-  "/mushrooms-in-alabama",
-  "/mushrooms-in-michigan",
-  "/mushrooms-in-colorado",
-  "/mushrooms-in-florida"
+ "/mushroom-compost-near-me": [
+  "/mushroom-compost-for-vegetable-garden",
+  "/mushroom-compost-brands",
+  "/mushroom-compost-for-lawns",
+  "/mushroom-compost-vs-manure",
+  "/mushroom-compost"
  ],
  "/morel-season-indiana": [
   "/morel-mushroom-map",
@@ -538,6 +610,10 @@
   "/king-oyster-mushroom-nutrition-facts",
   "/maitake-mushroom-nutrition-facts",
   "/chanterelle-mushroom-nutrition-facts",
+  "/potassium-in-mushrooms",
+  "/sauteed-mushroom-calories",
+  "/fiber-in-mushrooms",
+  "/glycemic-index-of-mushrooms",
   "/mushroom-calories",
   "/portobello-mushroom-nutrition-facts",
   "/carbs-in-mushrooms",
@@ -566,28 +642,8 @@
   "/morel-season-indiana",
   "/morel-season-north-carolina"
  ],
- "/mushrooms-in-missouri": [
-  "/morel-season-missouri",
-  "/mushroom-season",
-  "/mushrooms-in-minnesota",
-  "/mushrooms-in-ohio",
-  "/mushrooms-in-indiana",
-  "/mushrooms-in-wisconsin",
-  "/mushrooms-in-washington",
-  "/mushrooms-in-california",
-  "/mushrooms-in-oregon",
-  "/mushrooms-in-new-york",
-  "/mushrooms-in-texas",
-  "/mushrooms-in-georgia",
-  "/mushrooms-in-illinois",
-  "/mushrooms-in-north-carolina",
-  "/mushrooms-in-tennessee",
-  "/mushrooms-in-virginia",
-  "/mushrooms-in-alabama",
-  "/mushrooms-in-michigan",
-  "/mushrooms-in-colorado",
-  "/mushrooms-in-florida",
-  "/mushrooms-in-pennsylvania"
+ "/mushroom-logs": [
+  "/mushroom-growing-temperature-chart"
  ],
  "/shiitake-mushroom-price": [
   "/oyster-mushroom-price",
@@ -616,28 +672,12 @@
   "/morel-season-north-carolina",
   "/morel-season-oregon"
  ],
- "/mushrooms-in-minnesota": [
-  "/morel-season-minnesota",
-  "/mushroom-season",
-  "/mushrooms-in-ohio",
-  "/mushrooms-in-indiana",
-  "/mushrooms-in-wisconsin",
-  "/mushrooms-in-washington",
-  "/mushrooms-in-california",
-  "/mushrooms-in-oregon",
-  "/mushrooms-in-new-york",
-  "/mushrooms-in-texas",
-  "/mushrooms-in-georgia",
-  "/mushrooms-in-illinois",
-  "/mushrooms-in-north-carolina",
-  "/mushrooms-in-tennessee",
-  "/mushrooms-in-virginia",
-  "/mushrooms-in-alabama",
-  "/mushrooms-in-michigan",
-  "/mushrooms-in-colorado",
-  "/mushrooms-in-florida",
-  "/mushrooms-in-pennsylvania",
-  "/mushrooms-in-missouri"
+ "/mushroom-compost-for-vegetable-garden": [
+  "/mushroom-compost-brands",
+  "/mushroom-compost-for-lawns",
+  "/mushroom-compost-vs-manure",
+  "/mushroom-compost",
+  "/mushroom-compost-near-me"
  ],
  "/enoki-mushroom-nutrition-facts": [
   "/cremini-mushroom-nutrition-facts",
@@ -646,6 +686,10 @@
   "/king-oyster-mushroom-nutrition-facts",
   "/maitake-mushroom-nutrition-facts",
   "/chanterelle-mushroom-nutrition-facts",
+  "/potassium-in-mushrooms",
+  "/sauteed-mushroom-calories",
+  "/fiber-in-mushrooms",
+  "/glycemic-index-of-mushrooms",
   "/mushroom-calories",
   "/portobello-mushroom-nutrition-facts",
   "/carbs-in-mushrooms",
@@ -675,28 +719,12 @@
   "/morel-season-oregon",
   "/morel-season-illinois"
  ],
- "/mushrooms-in-ohio": [
-  "/morel-season-ohio",
-  "/mushroom-season",
-  "/mushrooms-in-indiana",
-  "/mushrooms-in-wisconsin",
-  "/mushrooms-in-washington",
-  "/mushrooms-in-california",
-  "/mushrooms-in-oregon",
-  "/mushrooms-in-new-york",
-  "/mushrooms-in-texas",
-  "/mushrooms-in-georgia",
-  "/mushrooms-in-illinois",
-  "/mushrooms-in-north-carolina",
-  "/mushrooms-in-tennessee",
-  "/mushrooms-in-virginia",
-  "/mushrooms-in-alabama",
-  "/mushrooms-in-michigan",
-  "/mushrooms-in-colorado",
-  "/mushrooms-in-florida",
-  "/mushrooms-in-pennsylvania",
-  "/mushrooms-in-missouri",
-  "/mushrooms-in-minnesota"
+ "/mushroom-compost-brands": [
+  "/mushroom-compost-for-lawns",
+  "/mushroom-compost-vs-manure",
+  "/mushroom-compost",
+  "/mushroom-compost-near-me",
+  "/mushroom-compost-for-vegetable-garden"
  ],
  "/morel-season-wisconsin": [
   "/morel-mushroom-map",
@@ -745,32 +773,23 @@
   "/morel-season-pennsylvania",
   "/morel-season-wisconsin"
  ],
- "/mushrooms-in-indiana": [
-  "/morel-season-indiana",
-  "/mushroom-season",
-  "/mushrooms-in-wisconsin",
-  "/mushrooms-in-washington",
-  "/mushrooms-in-california",
-  "/mushrooms-in-oregon",
-  "/mushrooms-in-new-york",
-  "/mushrooms-in-texas",
-  "/mushrooms-in-georgia",
-  "/mushrooms-in-illinois",
-  "/mushrooms-in-north-carolina",
-  "/mushrooms-in-tennessee",
-  "/mushrooms-in-virginia",
-  "/mushrooms-in-alabama",
-  "/mushrooms-in-michigan",
-  "/mushrooms-in-colorado",
-  "/mushrooms-in-florida",
-  "/mushrooms-in-pennsylvania",
-  "/mushrooms-in-missouri",
-  "/mushrooms-in-minnesota",
-  "/mushrooms-in-ohio"
+ "/mushroom-compost-for-lawns": [
+  "/mushroom-compost-vs-manure",
+  "/mushroom-compost",
+  "/mushroom-compost-near-me",
+  "/mushroom-compost-for-vegetable-garden",
+  "/mushroom-compost-brands"
  ],
  "/death-cap-map": [
   "/chanterelle-season-map",
   "/chicken-of-the-woods-season-map",
+  "/mushroom-farms-near-me",
+  "/chanterelle-season-missouri",
+  "/chanterelle-season-ohio",
+  "/largest-mushroom-in-the-world",
+  "/chanterelle-season-oregon",
+  "/bioluminescent-mushrooms",
+  "/state-mushrooms",
   "/mushroom-hunting-near-me",
   "/mushroom-season"
  ],
@@ -800,6 +819,10 @@
   "/king-oyster-mushroom-nutrition-facts",
   "/maitake-mushroom-nutrition-facts",
   "/chanterelle-mushroom-nutrition-facts",
+  "/potassium-in-mushrooms",
+  "/sauteed-mushroom-calories",
+  "/fiber-in-mushrooms",
+  "/glycemic-index-of-mushrooms",
   "/mushroom-calories",
   "/portobello-mushroom-nutrition-facts",
   "/carbs-in-mushrooms",
@@ -810,28 +833,12 @@
   "/oyster-mushroom-nutrition-facts",
   "/enoki-mushroom-nutrition-facts"
  ],
- "/mushrooms-in-wisconsin": [
-  "/morel-season-wisconsin",
-  "/mushroom-season",
-  "/mushrooms-in-washington",
-  "/mushrooms-in-california",
-  "/mushrooms-in-oregon",
-  "/mushrooms-in-new-york",
-  "/mushrooms-in-texas",
-  "/mushrooms-in-georgia",
-  "/mushrooms-in-illinois",
-  "/mushrooms-in-north-carolina",
-  "/mushrooms-in-tennessee",
-  "/mushrooms-in-virginia",
-  "/mushrooms-in-alabama",
-  "/mushrooms-in-michigan",
-  "/mushrooms-in-colorado",
-  "/mushrooms-in-florida",
-  "/mushrooms-in-pennsylvania",
-  "/mushrooms-in-missouri",
-  "/mushrooms-in-minnesota",
-  "/mushrooms-in-ohio",
-  "/mushrooms-in-indiana"
+ "/mushroom-compost-vs-manure": [
+  "/mushroom-compost",
+  "/mushroom-compost-near-me",
+  "/mushroom-compost-for-vegetable-garden",
+  "/mushroom-compost-brands",
+  "/mushroom-compost-for-lawns"
  ],
  "/morel-season-iowa": [
   "/morel-mushroom-map",
@@ -906,15 +913,15 @@
   "/mushrooms-in-tennessee",
   "/mushrooms-in-virginia",
   "/mushrooms-in-alabama",
-  "/mushrooms-in-michigan",
   "/mushrooms-in-colorado",
-  "/mushrooms-in-florida",
   "/mushrooms-in-pennsylvania",
   "/mushrooms-in-missouri",
   "/mushrooms-in-minnesota",
   "/mushrooms-in-ohio",
   "/mushrooms-in-indiana",
-  "/mushrooms-in-wisconsin"
+  "/mushrooms-in-wisconsin",
+  "/mushrooms-in-florida",
+  "/mushrooms-in-michigan"
  ],
  "/morel-season-minnesota": [
   "/morel-mushroom-map",
@@ -941,6 +948,10 @@
   "/king-oyster-mushroom-nutrition-facts",
   "/maitake-mushroom-nutrition-facts",
   "/chanterelle-mushroom-nutrition-facts",
+  "/potassium-in-mushrooms",
+  "/sauteed-mushroom-calories",
+  "/fiber-in-mushrooms",
+  "/glycemic-index-of-mushrooms",
   "/mushroom-calories",
   "/portobello-mushroom-nutrition-facts",
   "/carbs-in-mushrooms",
@@ -964,15 +975,15 @@
   "/mushrooms-in-tennessee",
   "/mushrooms-in-virginia",
   "/mushrooms-in-alabama",
-  "/mushrooms-in-michigan",
   "/mushrooms-in-colorado",
-  "/mushrooms-in-florida",
   "/mushrooms-in-pennsylvania",
   "/mushrooms-in-missouri",
   "/mushrooms-in-minnesota",
   "/mushrooms-in-ohio",
   "/mushrooms-in-indiana",
   "/mushrooms-in-wisconsin",
+  "/mushrooms-in-florida",
+  "/mushrooms-in-michigan",
   "/mushrooms-in-washington"
  ],
  "/lions-mane-price": [
@@ -993,15 +1004,15 @@
   "/mushrooms-in-tennessee",
   "/mushrooms-in-virginia",
   "/mushrooms-in-alabama",
-  "/mushrooms-in-michigan",
   "/mushrooms-in-colorado",
-  "/mushrooms-in-florida",
   "/mushrooms-in-pennsylvania",
   "/mushrooms-in-missouri",
   "/mushrooms-in-minnesota",
   "/mushrooms-in-ohio",
   "/mushrooms-in-indiana",
   "/mushrooms-in-wisconsin",
+  "/mushrooms-in-florida",
+  "/mushrooms-in-michigan",
   "/mushrooms-in-washington",
   "/mushrooms-in-california"
  ],
@@ -1009,6 +1020,10 @@
   "/king-oyster-mushroom-nutrition-facts",
   "/maitake-mushroom-nutrition-facts",
   "/chanterelle-mushroom-nutrition-facts",
+  "/potassium-in-mushrooms",
+  "/sauteed-mushroom-calories",
+  "/fiber-in-mushrooms",
+  "/glycemic-index-of-mushrooms",
   "/mushroom-calories",
   "/portobello-mushroom-nutrition-facts",
   "/carbs-in-mushrooms",
@@ -1031,21 +1046,28 @@
   "/mushrooms-in-tennessee",
   "/mushrooms-in-virginia",
   "/mushrooms-in-alabama",
-  "/mushrooms-in-michigan",
   "/mushrooms-in-colorado",
-  "/mushrooms-in-florida",
   "/mushrooms-in-pennsylvania",
   "/mushrooms-in-missouri",
   "/mushrooms-in-minnesota",
   "/mushrooms-in-ohio",
   "/mushrooms-in-indiana",
   "/mushrooms-in-wisconsin",
+  "/mushrooms-in-florida",
+  "/mushrooms-in-michigan",
   "/mushrooms-in-washington",
   "/mushrooms-in-california",
   "/mushrooms-in-oregon"
  ],
  "/chanterelle-season-map": [
   "/chicken-of-the-woods-season-map",
+  "/mushroom-farms-near-me",
+  "/chanterelle-season-missouri",
+  "/chanterelle-season-ohio",
+  "/largest-mushroom-in-the-world",
+  "/chanterelle-season-oregon",
+  "/bioluminescent-mushrooms",
+  "/state-mushrooms",
   "/mushroom-hunting-near-me",
   "/mushroom-season",
   "/death-cap-map"
@@ -1059,15 +1081,15 @@
   "/mushrooms-in-tennessee",
   "/mushrooms-in-virginia",
   "/mushrooms-in-alabama",
-  "/mushrooms-in-michigan",
   "/mushrooms-in-colorado",
-  "/mushrooms-in-florida",
   "/mushrooms-in-pennsylvania",
   "/mushrooms-in-missouri",
   "/mushrooms-in-minnesota",
   "/mushrooms-in-ohio",
   "/mushrooms-in-indiana",
   "/mushrooms-in-wisconsin",
+  "/mushrooms-in-florida",
+  "/mushrooms-in-michigan",
   "/mushrooms-in-washington",
   "/mushrooms-in-california",
   "/mushrooms-in-oregon",
@@ -1076,6 +1098,10 @@
  "/king-oyster-mushroom-nutrition-facts": [
   "/maitake-mushroom-nutrition-facts",
   "/chanterelle-mushroom-nutrition-facts",
+  "/potassium-in-mushrooms",
+  "/sauteed-mushroom-calories",
+  "/fiber-in-mushrooms",
+  "/glycemic-index-of-mushrooms",
   "/mushroom-calories",
   "/portobello-mushroom-nutrition-facts",
   "/carbs-in-mushrooms",
@@ -1097,15 +1123,15 @@
   "/mushrooms-in-tennessee",
   "/mushrooms-in-virginia",
   "/mushrooms-in-alabama",
-  "/mushrooms-in-michigan",
   "/mushrooms-in-colorado",
-  "/mushrooms-in-florida",
   "/mushrooms-in-pennsylvania",
   "/mushrooms-in-missouri",
   "/mushrooms-in-minnesota",
   "/mushrooms-in-ohio",
   "/mushrooms-in-indiana",
   "/mushrooms-in-wisconsin",
+  "/mushrooms-in-florida",
+  "/mushrooms-in-michigan",
   "/mushrooms-in-washington",
   "/mushrooms-in-california",
   "/mushrooms-in-oregon",
@@ -1139,15 +1165,15 @@
   "/mushrooms-in-tennessee",
   "/mushrooms-in-virginia",
   "/mushrooms-in-alabama",
-  "/mushrooms-in-michigan",
   "/mushrooms-in-colorado",
-  "/mushrooms-in-florida",
   "/mushrooms-in-pennsylvania",
   "/mushrooms-in-missouri",
   "/mushrooms-in-minnesota",
   "/mushrooms-in-ohio",
   "/mushrooms-in-indiana",
   "/mushrooms-in-wisconsin",
+  "/mushrooms-in-florida",
+  "/mushrooms-in-michigan",
   "/mushrooms-in-washington",
   "/mushrooms-in-california",
   "/mushrooms-in-oregon",
@@ -1157,6 +1183,10 @@
  ],
  "/maitake-mushroom-nutrition-facts": [
   "/chanterelle-mushroom-nutrition-facts",
+  "/potassium-in-mushrooms",
+  "/sauteed-mushroom-calories",
+  "/fiber-in-mushrooms",
+  "/glycemic-index-of-mushrooms",
   "/mushroom-calories",
   "/portobello-mushroom-nutrition-facts",
   "/carbs-in-mushrooms",
@@ -1177,15 +1207,15 @@
   "/mushrooms-in-tennessee",
   "/mushrooms-in-virginia",
   "/mushrooms-in-alabama",
-  "/mushrooms-in-michigan",
   "/mushrooms-in-colorado",
-  "/mushrooms-in-florida",
   "/mushrooms-in-pennsylvania",
   "/mushrooms-in-missouri",
   "/mushrooms-in-minnesota",
   "/mushrooms-in-ohio",
   "/mushrooms-in-indiana",
   "/mushrooms-in-wisconsin",
+  "/mushrooms-in-florida",
+  "/mushrooms-in-michigan",
   "/mushrooms-in-washington",
   "/mushrooms-in-california",
   "/mushrooms-in-oregon",
@@ -1195,6 +1225,13 @@
   "/mushrooms-in-illinois"
  ],
  "/chicken-of-the-woods-season-map": [
+  "/mushroom-farms-near-me",
+  "/chanterelle-season-missouri",
+  "/chanterelle-season-ohio",
+  "/largest-mushroom-in-the-world",
+  "/chanterelle-season-oregon",
+  "/bioluminescent-mushrooms",
+  "/state-mushrooms",
   "/mushroom-hunting-near-me",
   "/mushroom-season",
   "/death-cap-map",
@@ -1205,15 +1242,15 @@
   "/mushroom-season",
   "/mushrooms-in-virginia",
   "/mushrooms-in-alabama",
-  "/mushrooms-in-michigan",
   "/mushrooms-in-colorado",
-  "/mushrooms-in-florida",
   "/mushrooms-in-pennsylvania",
   "/mushrooms-in-missouri",
   "/mushrooms-in-minnesota",
   "/mushrooms-in-ohio",
   "/mushrooms-in-indiana",
   "/mushrooms-in-wisconsin",
+  "/mushrooms-in-florida",
+  "/mushrooms-in-michigan",
   "/mushrooms-in-washington",
   "/mushrooms-in-california",
   "/mushrooms-in-oregon",
@@ -1234,15 +1271,15 @@
   "/morel-season-virginia",
   "/mushroom-season",
   "/mushrooms-in-alabama",
-  "/mushrooms-in-michigan",
   "/mushrooms-in-colorado",
-  "/mushrooms-in-florida",
   "/mushrooms-in-pennsylvania",
   "/mushrooms-in-missouri",
   "/mushrooms-in-minnesota",
   "/mushrooms-in-ohio",
   "/mushrooms-in-indiana",
   "/mushrooms-in-wisconsin",
+  "/mushrooms-in-florida",
+  "/mushrooms-in-michigan",
   "/mushrooms-in-washington",
   "/mushrooms-in-california",
   "/mushrooms-in-oregon",
@@ -1254,6 +1291,10 @@
   "/mushrooms-in-tennessee"
  ],
  "/chanterelle-mushroom-nutrition-facts": [
+  "/potassium-in-mushrooms",
+  "/sauteed-mushroom-calories",
+  "/fiber-in-mushrooms",
+  "/glycemic-index-of-mushrooms",
   "/mushroom-calories",
   "/portobello-mushroom-nutrition-facts",
   "/carbs-in-mushrooms",
@@ -1272,15 +1313,15 @@
  "/mushrooms-in-alabama": [
   "/morel-season-alabama",
   "/mushroom-season",
-  "/mushrooms-in-michigan",
   "/mushrooms-in-colorado",
-  "/mushrooms-in-florida",
   "/mushrooms-in-pennsylvania",
   "/mushrooms-in-missouri",
   "/mushrooms-in-minnesota",
   "/mushrooms-in-ohio",
   "/mushrooms-in-indiana",
   "/mushrooms-in-wisconsin",
+  "/mushrooms-in-florida",
+  "/mushrooms-in-michigan",
   "/mushrooms-in-washington",
   "/mushrooms-in-california",
   "/mushrooms-in-oregon",
@@ -1291,5 +1332,447 @@
   "/mushrooms-in-north-carolina",
   "/mushrooms-in-tennessee",
   "/mushrooms-in-virginia"
+ ],
+ "/mushroom-farms-near-me": [
+  "/chanterelle-season-missouri",
+  "/chanterelle-season-ohio",
+  "/largest-mushroom-in-the-world",
+  "/chanterelle-season-oregon",
+  "/bioluminescent-mushrooms",
+  "/state-mushrooms",
+  "/mushroom-hunting-near-me",
+  "/mushroom-season",
+  "/death-cap-map",
+  "/chanterelle-season-map",
+  "/chicken-of-the-woods-season-map"
+ ],
+ "/potassium-in-mushrooms": [
+  "/sauteed-mushroom-calories",
+  "/fiber-in-mushrooms",
+  "/glycemic-index-of-mushrooms",
+  "/mushroom-calories",
+  "/portobello-mushroom-nutrition-facts",
+  "/carbs-in-mushrooms",
+  "/protein-in-mushrooms",
+  "/white-mushroom-nutrition-facts",
+  "/shiitake-mushroom-nutrition-facts",
+  "/vitamin-d-in-mushrooms",
+  "/oyster-mushroom-nutrition-facts",
+  "/enoki-mushroom-nutrition-facts",
+  "/cremini-mushroom-nutrition-facts",
+  "/morel-mushroom-nutrition-facts",
+  "/lions-mane-mushroom-nutrition-facts",
+  "/king-oyster-mushroom-nutrition-facts",
+  "/maitake-mushroom-nutrition-facts",
+  "/chanterelle-mushroom-nutrition-facts"
+ ],
+ "/chanterelle-season-missouri": [
+  "/chanterelle-season-map",
+  "/mushrooms-in-missouri",
+  "/chanterelle-season-ohio",
+  "/largest-mushroom-in-the-world",
+  "/chanterelle-season-oregon",
+  "/bioluminescent-mushrooms",
+  "/state-mushrooms",
+  "/mushroom-hunting-near-me",
+  "/mushroom-season",
+  "/death-cap-map",
+  "/chicken-of-the-woods-season-map",
+  "/mushroom-farms-near-me"
+ ],
+ "/mushroom-recall": [
+  "/poisonous-mushrooms-in-michigan",
+  "/mushrooms-toxic-to-dogs",
+  "/poisonous-mushrooms-in-texas",
+  "/poisonous-mushrooms-in-ohio",
+  "/poisonous-mushrooms-in-north-carolina",
+  "/poisonous-mushrooms-in-georgia"
+ ],
+ "/poisonous-mushrooms-in-michigan": [
+  "/mushrooms-in-michigan",
+  "/death-cap-map",
+  "/mushrooms-toxic-to-dogs",
+  "/poisonous-mushrooms-in-texas",
+  "/poisonous-mushrooms-in-ohio",
+  "/poisonous-mushrooms-in-north-carolina",
+  "/poisonous-mushrooms-in-georgia",
+  "/mushroom-recall"
+ ],
+ "/sauteed-mushroom-calories": [
+  "/fiber-in-mushrooms",
+  "/glycemic-index-of-mushrooms",
+  "/mushroom-calories",
+  "/portobello-mushroom-nutrition-facts",
+  "/carbs-in-mushrooms",
+  "/protein-in-mushrooms",
+  "/white-mushroom-nutrition-facts",
+  "/shiitake-mushroom-nutrition-facts",
+  "/vitamin-d-in-mushrooms",
+  "/oyster-mushroom-nutrition-facts",
+  "/enoki-mushroom-nutrition-facts",
+  "/cremini-mushroom-nutrition-facts",
+  "/morel-mushroom-nutrition-facts",
+  "/lions-mane-mushroom-nutrition-facts",
+  "/king-oyster-mushroom-nutrition-facts",
+  "/maitake-mushroom-nutrition-facts",
+  "/chanterelle-mushroom-nutrition-facts",
+  "/potassium-in-mushrooms"
+ ],
+ "/mushrooms-in-colorado": [
+  "/morel-season-colorado",
+  "/mushroom-season",
+  "/mushrooms-in-pennsylvania",
+  "/mushrooms-in-missouri",
+  "/mushrooms-in-minnesota",
+  "/mushrooms-in-ohio",
+  "/mushrooms-in-indiana",
+  "/mushrooms-in-wisconsin",
+  "/mushrooms-in-florida",
+  "/mushrooms-in-michigan",
+  "/mushrooms-in-washington",
+  "/mushrooms-in-california",
+  "/mushrooms-in-oregon",
+  "/mushrooms-in-new-york",
+  "/mushrooms-in-texas",
+  "/mushrooms-in-georgia",
+  "/mushrooms-in-illinois",
+  "/mushrooms-in-north-carolina",
+  "/mushrooms-in-tennessee",
+  "/mushrooms-in-virginia",
+  "/mushrooms-in-alabama"
+ ],
+ "/mushroom-pronunciation": [
+  "/mushroom-coffee-caffeine",
+  "/mushroom-conversion-calculator",
+  "/how-long-do-mushrooms-last"
+ ],
+ "/mushroom-growing-temperature-chart": [
+  "/mushroom-logs"
+ ],
+ "/mushrooms-in-pennsylvania": [
+  "/morel-season-pennsylvania",
+  "/mushroom-season",
+  "/mushrooms-in-missouri",
+  "/mushrooms-in-minnesota",
+  "/mushrooms-in-ohio",
+  "/mushrooms-in-indiana",
+  "/mushrooms-in-wisconsin",
+  "/mushrooms-in-florida",
+  "/mushrooms-in-michigan",
+  "/mushrooms-in-washington",
+  "/mushrooms-in-california",
+  "/mushrooms-in-oregon",
+  "/mushrooms-in-new-york",
+  "/mushrooms-in-texas",
+  "/mushrooms-in-georgia",
+  "/mushrooms-in-illinois",
+  "/mushrooms-in-north-carolina",
+  "/mushrooms-in-tennessee",
+  "/mushrooms-in-virginia",
+  "/mushrooms-in-alabama",
+  "/mushrooms-in-colorado"
+ ],
+ "/mushrooms-toxic-to-dogs": [
+  "/poisonous-mushrooms-in-texas",
+  "/poisonous-mushrooms-in-ohio",
+  "/poisonous-mushrooms-in-north-carolina",
+  "/poisonous-mushrooms-in-georgia",
+  "/mushroom-recall",
+  "/poisonous-mushrooms-in-michigan"
+ ],
+ "/chanterelle-season-ohio": [
+  "/chanterelle-season-map",
+  "/mushrooms-in-ohio",
+  "/largest-mushroom-in-the-world",
+  "/chanterelle-season-oregon",
+  "/bioluminescent-mushrooms",
+  "/state-mushrooms",
+  "/mushroom-hunting-near-me",
+  "/mushroom-season",
+  "/death-cap-map",
+  "/chicken-of-the-woods-season-map",
+  "/mushroom-farms-near-me",
+  "/chanterelle-season-missouri"
+ ],
+ "/fiber-in-mushrooms": [
+  "/glycemic-index-of-mushrooms",
+  "/mushroom-calories",
+  "/portobello-mushroom-nutrition-facts",
+  "/carbs-in-mushrooms",
+  "/protein-in-mushrooms",
+  "/white-mushroom-nutrition-facts",
+  "/shiitake-mushroom-nutrition-facts",
+  "/vitamin-d-in-mushrooms",
+  "/oyster-mushroom-nutrition-facts",
+  "/enoki-mushroom-nutrition-facts",
+  "/cremini-mushroom-nutrition-facts",
+  "/morel-mushroom-nutrition-facts",
+  "/lions-mane-mushroom-nutrition-facts",
+  "/king-oyster-mushroom-nutrition-facts",
+  "/maitake-mushroom-nutrition-facts",
+  "/chanterelle-mushroom-nutrition-facts",
+  "/potassium-in-mushrooms",
+  "/sauteed-mushroom-calories"
+ ],
+ "/poisonous-mushrooms-in-texas": [
+  "/mushrooms-in-texas",
+  "/death-cap-map",
+  "/poisonous-mushrooms-in-ohio",
+  "/poisonous-mushrooms-in-north-carolina",
+  "/poisonous-mushrooms-in-georgia",
+  "/mushroom-recall",
+  "/poisonous-mushrooms-in-michigan",
+  "/mushrooms-toxic-to-dogs"
+ ],
+ "/mushroom-coffee-caffeine": [
+  "/mushroom-conversion-calculator",
+  "/how-long-do-mushrooms-last",
+  "/mushroom-pronunciation"
+ ],
+ "/mushrooms-in-missouri": [
+  "/morel-season-missouri",
+  "/mushroom-season",
+  "/mushrooms-in-minnesota",
+  "/mushrooms-in-ohio",
+  "/mushrooms-in-indiana",
+  "/mushrooms-in-wisconsin",
+  "/mushrooms-in-florida",
+  "/mushrooms-in-michigan",
+  "/mushrooms-in-washington",
+  "/mushrooms-in-california",
+  "/mushrooms-in-oregon",
+  "/mushrooms-in-new-york",
+  "/mushrooms-in-texas",
+  "/mushrooms-in-georgia",
+  "/mushrooms-in-illinois",
+  "/mushrooms-in-north-carolina",
+  "/mushrooms-in-tennessee",
+  "/mushrooms-in-virginia",
+  "/mushrooms-in-alabama",
+  "/mushrooms-in-colorado",
+  "/mushrooms-in-pennsylvania"
+ ],
+ "/largest-mushroom-in-the-world": [
+  "/chanterelle-season-oregon",
+  "/bioluminescent-mushrooms",
+  "/state-mushrooms",
+  "/mushroom-hunting-near-me",
+  "/mushroom-season",
+  "/death-cap-map",
+  "/chanterelle-season-map",
+  "/chicken-of-the-woods-season-map",
+  "/mushroom-farms-near-me",
+  "/chanterelle-season-missouri",
+  "/chanterelle-season-ohio"
+ ],
+ "/mushroom-conversion-calculator": [
+  "/how-long-do-mushrooms-last",
+  "/mushroom-pronunciation",
+  "/mushroom-coffee-caffeine"
+ ],
+ "/mushrooms-in-minnesota": [
+  "/morel-season-minnesota",
+  "/mushroom-season",
+  "/mushrooms-in-ohio",
+  "/mushrooms-in-indiana",
+  "/mushrooms-in-wisconsin",
+  "/mushrooms-in-florida",
+  "/mushrooms-in-michigan",
+  "/mushrooms-in-washington",
+  "/mushrooms-in-california",
+  "/mushrooms-in-oregon",
+  "/mushrooms-in-new-york",
+  "/mushrooms-in-texas",
+  "/mushrooms-in-georgia",
+  "/mushrooms-in-illinois",
+  "/mushrooms-in-north-carolina",
+  "/mushrooms-in-tennessee",
+  "/mushrooms-in-virginia",
+  "/mushrooms-in-alabama",
+  "/mushrooms-in-colorado",
+  "/mushrooms-in-pennsylvania",
+  "/mushrooms-in-missouri"
+ ],
+ "/chanterelle-season-oregon": [
+  "/chanterelle-season-map",
+  "/mushrooms-in-oregon",
+  "/bioluminescent-mushrooms",
+  "/state-mushrooms",
+  "/mushroom-hunting-near-me",
+  "/mushroom-season",
+  "/death-cap-map",
+  "/chicken-of-the-woods-season-map",
+  "/mushroom-farms-near-me",
+  "/chanterelle-season-missouri",
+  "/chanterelle-season-ohio",
+  "/largest-mushroom-in-the-world"
+ ],
+ "/glycemic-index-of-mushrooms": [
+  "/mushroom-calories",
+  "/portobello-mushroom-nutrition-facts",
+  "/carbs-in-mushrooms",
+  "/protein-in-mushrooms",
+  "/white-mushroom-nutrition-facts",
+  "/shiitake-mushroom-nutrition-facts",
+  "/vitamin-d-in-mushrooms",
+  "/oyster-mushroom-nutrition-facts",
+  "/enoki-mushroom-nutrition-facts",
+  "/cremini-mushroom-nutrition-facts",
+  "/morel-mushroom-nutrition-facts",
+  "/lions-mane-mushroom-nutrition-facts",
+  "/king-oyster-mushroom-nutrition-facts",
+  "/maitake-mushroom-nutrition-facts",
+  "/chanterelle-mushroom-nutrition-facts",
+  "/potassium-in-mushrooms",
+  "/sauteed-mushroom-calories",
+  "/fiber-in-mushrooms"
+ ],
+ "/poisonous-mushrooms-in-ohio": [
+  "/mushrooms-in-ohio",
+  "/death-cap-map",
+  "/poisonous-mushrooms-in-north-carolina",
+  "/poisonous-mushrooms-in-georgia",
+  "/mushroom-recall",
+  "/poisonous-mushrooms-in-michigan",
+  "/mushrooms-toxic-to-dogs",
+  "/poisonous-mushrooms-in-texas"
+ ],
+ "/mushrooms-in-ohio": [
+  "/morel-season-ohio",
+  "/mushroom-season",
+  "/mushrooms-in-indiana",
+  "/mushrooms-in-wisconsin",
+  "/mushrooms-in-florida",
+  "/mushrooms-in-michigan",
+  "/mushrooms-in-washington",
+  "/mushrooms-in-california",
+  "/mushrooms-in-oregon",
+  "/mushrooms-in-new-york",
+  "/mushrooms-in-texas",
+  "/mushrooms-in-georgia",
+  "/mushrooms-in-illinois",
+  "/mushrooms-in-north-carolina",
+  "/mushrooms-in-tennessee",
+  "/mushrooms-in-virginia",
+  "/mushrooms-in-alabama",
+  "/mushrooms-in-colorado",
+  "/mushrooms-in-pennsylvania",
+  "/mushrooms-in-missouri",
+  "/mushrooms-in-minnesota"
+ ],
+ "/bioluminescent-mushrooms": [
+  "/state-mushrooms",
+  "/mushroom-hunting-near-me",
+  "/mushroom-season",
+  "/death-cap-map",
+  "/chanterelle-season-map",
+  "/chicken-of-the-woods-season-map",
+  "/mushroom-farms-near-me",
+  "/chanterelle-season-missouri",
+  "/chanterelle-season-ohio",
+  "/largest-mushroom-in-the-world",
+  "/chanterelle-season-oregon"
+ ],
+ "/state-mushrooms": [
+  "/mushroom-hunting-near-me",
+  "/mushroom-season",
+  "/death-cap-map",
+  "/chanterelle-season-map",
+  "/chicken-of-the-woods-season-map",
+  "/mushroom-farms-near-me",
+  "/chanterelle-season-missouri",
+  "/chanterelle-season-ohio",
+  "/largest-mushroom-in-the-world",
+  "/chanterelle-season-oregon",
+  "/bioluminescent-mushrooms"
+ ],
+ "/mushrooms-in-indiana": [
+  "/morel-season-indiana",
+  "/mushroom-season",
+  "/mushrooms-in-wisconsin",
+  "/mushrooms-in-florida",
+  "/mushrooms-in-michigan",
+  "/mushrooms-in-washington",
+  "/mushrooms-in-california",
+  "/mushrooms-in-oregon",
+  "/mushrooms-in-new-york",
+  "/mushrooms-in-texas",
+  "/mushrooms-in-georgia",
+  "/mushrooms-in-illinois",
+  "/mushrooms-in-north-carolina",
+  "/mushrooms-in-tennessee",
+  "/mushrooms-in-virginia",
+  "/mushrooms-in-alabama",
+  "/mushrooms-in-colorado",
+  "/mushrooms-in-pennsylvania",
+  "/mushrooms-in-missouri",
+  "/mushrooms-in-minnesota",
+  "/mushrooms-in-ohio"
+ ],
+ "/poisonous-mushrooms-in-north-carolina": [
+  "/mushrooms-in-north-carolina",
+  "/death-cap-map",
+  "/poisonous-mushrooms-in-georgia",
+  "/mushroom-recall",
+  "/poisonous-mushrooms-in-michigan",
+  "/mushrooms-toxic-to-dogs",
+  "/poisonous-mushrooms-in-texas",
+  "/poisonous-mushrooms-in-ohio"
+ ],
+ "/mushrooms-in-wisconsin": [
+  "/morel-season-wisconsin",
+  "/mushroom-season",
+  "/mushrooms-in-florida",
+  "/mushrooms-in-michigan",
+  "/mushrooms-in-washington",
+  "/mushrooms-in-california",
+  "/mushrooms-in-oregon",
+  "/mushrooms-in-new-york",
+  "/mushrooms-in-texas",
+  "/mushrooms-in-georgia",
+  "/mushrooms-in-illinois",
+  "/mushrooms-in-north-carolina",
+  "/mushrooms-in-tennessee",
+  "/mushrooms-in-virginia",
+  "/mushrooms-in-alabama",
+  "/mushrooms-in-colorado",
+  "/mushrooms-in-pennsylvania",
+  "/mushrooms-in-missouri",
+  "/mushrooms-in-minnesota",
+  "/mushrooms-in-ohio",
+  "/mushrooms-in-indiana"
+ ],
+ "/poisonous-mushrooms-in-georgia": [
+  "/mushrooms-in-georgia",
+  "/death-cap-map",
+  "/mushroom-recall",
+  "/poisonous-mushrooms-in-michigan",
+  "/mushrooms-toxic-to-dogs",
+  "/poisonous-mushrooms-in-texas",
+  "/poisonous-mushrooms-in-ohio",
+  "/poisonous-mushrooms-in-north-carolina"
+ ],
+ "/mushrooms-in-florida": [
+  "/morel-season-florida",
+  "/mushroom-season",
+  "/mushrooms-in-michigan",
+  "/mushrooms-in-washington",
+  "/mushrooms-in-california",
+  "/mushrooms-in-oregon",
+  "/mushrooms-in-new-york",
+  "/mushrooms-in-texas",
+  "/mushrooms-in-georgia",
+  "/mushrooms-in-illinois",
+  "/mushrooms-in-north-carolina",
+  "/mushrooms-in-tennessee",
+  "/mushrooms-in-virginia",
+  "/mushrooms-in-alabama",
+  "/mushrooms-in-colorado",
+  "/mushrooms-in-pennsylvania",
+  "/mushrooms-in-missouri",
+  "/mushrooms-in-minnesota",
+  "/mushrooms-in-ohio",
+  "/mushrooms-in-indiana",
+  "/mushrooms-in-wisconsin"
  ]
 }

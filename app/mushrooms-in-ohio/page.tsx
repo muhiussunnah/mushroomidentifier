@@ -9,5 +9,5 @@ const SLUG = '/mushrooms-in-ohio'
 export const metadata = stateMushroomsMetadata('Ohio', SLUG)
 
 export default function Page() {
-  return <StateMushroomsPage state="Ohio" slug={SLUG} />
+  return <StateMushroomsPage state="Ohio" slug={SLUG} guide="/edible-mushrooms-in-ohio" />
 }
