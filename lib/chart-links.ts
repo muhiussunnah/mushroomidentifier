@@ -4,7 +4,11 @@
  * so a scheduled chart joins every list on its own when the cron puts it live.
  */
 import { createCachedClient } from '@/lib/db'
-import { TOOL_TITLES } from '@/lib/tools'
+import { liveToolTitle } from '@/lib/tools'
+import toolLinks from '@/lib/data/tool-links.json'
+
+/** Links to and between the scheduled tool pages (written by tools/gems4_build.py). They go first so they are not cut by MAX. */
+const TOOL_LINKS = toolLinks as Record<string, string[]>
 
 /** Chart pages that should link to each other, grouped by topic. */
 const FAMILIES: string[][] = [
@@ -116,7 +120,7 @@ const MAX = 8
 /** Chart pages a given page should point to, best first. */
 export function chartTargetsFor(slug: string): string[] {
   const self = slug.startsWith('/') ? slug : `/${slug}`
-  const out = [...(FROM[self] ?? [])]
+  const out = [...(TOOL_LINKS[self] ?? []), ...(FROM[self] ?? [])]
   for (const family of FAMILIES) if (family.includes(self)) out.push(...family)
   return Array.from(new Set(out)).filter((s) => s !== self)
 }
@@ -130,7 +134,10 @@ export async function getChartLinks(slug: string): Promise<{ slug: string; title
     .select('slug, title')
     .eq('status', 'published')
     .in('slug', targets)
-  const tools = targets.filter((t) => TOOL_TITLES[t]).map((t) => ({ slug: t, title: TOOL_TITLES[t] }))
+  const tools = targets.flatMap((t) => {
+    const title = liveToolTitle(t)
+    return title ? [{ slug: t, title }] : []
+  })
   const rows = [...((data ?? []) as { slug: string; title: string }[]), ...tools]
   return targets.flatMap((t) => rows.filter((r) => r.slug === t)).slice(0, MAX)
 }

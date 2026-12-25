@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 import { createCachedClient } from '@/lib/db'
 import { BLOG_HIDDEN_SLUGS } from '@/lib/blog-hidden-slugs'
-import { TOOL_PAGES } from '@/lib/tools'
+import { liveTools } from '@/lib/tools'
 
 // Every guide on one page, in plain links, so readers and crawlers can reach
 // any article in one step. Re-rendered every 10 minutes to pick up new posts.
@@ -40,7 +40,7 @@ const STATIC_GUIDES: Guide[] = [
   ].map((g) => ({ ...g, category: 'Species Guide' }))
 
 /** Tools and data pages, listed first. */
-const TOOL_GUIDES: Guide[] = TOOL_PAGES.map((t) => ({ slug: t.slug, title: t.title, category: 'Tools and Data' }))
+const toolGuides = (): Guide[] => liveTools().map((t) => ({ slug: t.slug, title: t.title, category: 'Tools and Data' }))
 
 async function getGuides(): Promise<Guide[]> {
   try {
@@ -50,10 +50,10 @@ async function getGuides(): Promise<Guide[]> {
       .eq('status', 'published')
     const posts = ((data ?? []) as Guide[]).filter((p) => !BLOG_HIDDEN_SLUGS.has(p.slug))
     const inCms = new Set(posts.map((p) => p.slug))
-    return [...TOOL_GUIDES, ...posts, ...STATIC_GUIDES.filter((g) => !inCms.has(g.slug))]
+    return [...toolGuides(), ...posts, ...STATIC_GUIDES.filter((g) => !inCms.has(g.slug))]
   } catch (err) {
     console.error('[mushroom-guides] query failed', err)
-    return [...TOOL_GUIDES, ...STATIC_GUIDES]
+    return [...toolGuides(), ...STATIC_GUIDES]
   }
 }
 

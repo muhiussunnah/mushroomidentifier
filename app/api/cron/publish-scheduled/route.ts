@@ -3,6 +3,7 @@ import { revalidatePath } from 'next/cache'
 import { google } from 'googleapis'
 import { createAdminClient as createAdmin } from '@/lib/db'
 import { googleAuth } from '@/lib/google-auth'
+import { TOOL_PAGES } from '@/lib/tools'
 
 /**
  * GET /api/cron/publish-scheduled
@@ -56,6 +57,28 @@ function isAuthorized(req: NextRequest): boolean {
   return false
 }
 
+/**
+ * Tool pages (lib/tools.ts) go live by the clock: middleware stops hiding them at publishAt.
+ * This announces each one once it is live. The window is two cron ticks wide so a late tick
+ * cannot skip a page; a second announcement of the same address is harmless.
+ */
+const TOOL_WINDOW_MS = 11 * 60 * 1000
+
+async function announceTools(now: Date): Promise<string[]> {
+  const fresh = TOOL_PAGES.filter((t) => {
+    if (!t.publishAt) return false
+    const age = now.getTime() - Date.parse(t.publishAt)
+    return age >= 0 && age < TOOL_WINDOW_MS
+  })
+  if (!fresh.length) return []
+  for (const t of fresh) revalidatePath(t.slug)
+  revalidatePath('/mushroom-guides')
+  revalidatePath('/sitemap.xml')
+  const urls = fresh.map((t) => `${SITE_URL}${t.slug}`)
+  await announce(urls)
+  return urls
+}
+
 export async function GET(req: NextRequest) {
   if (!isAuthorized(req)) {
     return NextResponse.json({ error: 'Unauthorized' }, { status: 401 })
@@ -63,6 +86,7 @@ export async function GET(req: NextRequest) {
 
   const db = supabase()
   const now = new Date()
+  const tools = await announceTools(now)
 
   // Find every scheduled post whose time has come.
   const { data: due, error: fetchErr } = await db
@@ -77,7 +101,7 @@ export async function GET(req: NextRequest) {
   const toPublish = due ?? []
 
   if (toPublish.length === 0) {
-    return NextResponse.json({ ok: true, published: 0, at: now.toISOString() })
+    return NextResponse.json({ ok: true, published: tools.length, tools, at: now.toISOString() })
   }
 
   // Flip them all in one query — no race window where half are published
@@ -125,6 +149,7 @@ export async function GET(req: NextRequest) {
 
   return NextResponse.json({
     ok: true,
+    tools,
     published: publishedIds.length,
     publishedIds,
     errors: errors.length > 0 ? errors : undefined,

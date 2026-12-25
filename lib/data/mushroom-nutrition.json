@@ -1,0 +1,1449 @@
+{
+ "checked": "2026-12-25",
+ "source": "USDA FoodData Central",
+ "foods": [
+  {
+   "fdcId": 2003603,
+   "description": "Mushroom, beech",
+   "dataType": "Foundation",
+   "published": "2021-10-28",
+   "type": "beech",
+   "form": "raw",
+   "uv": false,
+   "kcalBasis": "specific",
+   "n": {
+    "water": 89.85,
+    "protein": 2.18,
+    "fat": 0.449,
+    "carbs": 6.759,
+    "fiber": 3.139,
+    "betaGlucan": 1.96,
+    "calcium": 0.432,
+    "iron": 0.739,
+    "magnesium": 10.49,
+    "phosphorus": 85.9,
+    "potassium": 375.9,
+    "sodium": 0.891,
+    "zinc": 0.498,
+    "copper": 0.073,
+    "selenium": 0.38,
+    "riboflavin": 0.207,
+    "niacin": 6.4,
+    "b6": 0.105,
+    "vitD": 0.37,
+    "ergothioneine": 5.375,
+    "kcal": 33.0
+   },
+   "portions": []
+  },
+  {
+   "fdcId": 169254,
+   "description": "Mushrooms, canned, drained solids",
+   "dataType": "SR Legacy",
+   "published": "2019-04-01",
+   "type": "canned",
+   "form": "canned, drained",
+   "uv": false,
+   "kcalBasis": "usda",
+   "n": {
+    "water": 91.08,
+    "protein": 1.87,
+    "fat": 0.29,
+    "carbs": 5.09,
+    "fiber": 2.4,
+    "sugars": 2.34,
+    "calcium": 11.0,
+    "iron": 0.79,
+    "magnesium": 15.0,
+    "phosphorus": 66.0,
+    "potassium": 129.0,
+    "sodium": 425.0,
+    "zinc": 0.72,
+    "copper": 0.235,
+    "selenium": 4.1,
+    "vitC": 0.0,
+    "riboflavin": 0.021,
+    "niacin": 1.593,
+    "pantothenic": 0.811,
+    "b6": 0.061,
+    "folate": 12.0,
+    "choline": 20.4,
+    "vitD": 0.2,
+    "kcal": 25.0
+   },
+   "portions": [
+    {
+     "label": "1 can",
+     "g": 132.0
+    },
+    {
+     "label": "1 medium",
+     "g": 12.0
+    },
+    {
+     "label": "1 cup",
+     "g": 156.0
+    },
+    {
+     "label": "8 caps",
+     "g": 47.0
+    },
+    {
+     "label": "0.5 cup pieces",
+     "g": 78.0
+    },
+    {
+     "label": "1 small",
+     "g": 7.0
+    },
+    {
+     "label": "10 slices",
+     "g": 40.0
+    },
+    {
+     "label": "1 large",
+     "g": 16.0
+    }
+   ]
+  },
+  {
+   "fdcId": 168422,
+   "description": "Mushrooms, Chanterelle, raw",
+   "dataType": "SR Legacy",
+   "published": "2019-04-01",
+   "type": "chanterelle",
+   "form": "raw",
+   "uv": false,
+   "kcalBasis": "usda",
+   "n": {
+    "water": 89.85,
+    "protein": 1.49,
+    "fat": 0.53,
+    "carbs": 6.86,
+    "fiber": 3.8,
+    "sugars": 1.16,
+    "calcium": 15.0,
+    "iron": 3.47,
+    "magnesium": 13.0,
+    "phosphorus": 57.0,
+    "potassium": 506.0,
+    "sodium": 9.0,
+    "zinc": 0.71,
+    "copper": 0.353,
+    "selenium": 2.2,
+    "riboflavin": 0.215,
+    "niacin": 4.085,
+    "pantothenic": 1.075,
+    "b6": 0.044,
+    "folate": 2.0,
+    "vitD": 5.3,
+    "kcal": 32.0
+   },
+   "portions": [
+    {
+     "label": "1 piece",
+     "g": 5.4
+    },
+    {
+     "label": "1 cup",
+     "g": 54.0
+    }
+   ]
+  },
+  {
+   "fdcId": 168434,
+   "description": "Mushrooms, brown, italian, or crimini, raw",
+   "dataType": "SR Legacy",
+   "published": "2019-04-01",
+   "type": "cremini",
+   "form": "raw",
+   "uv": false,
+   "kcalBasis": "usda",
+   "n": {
+    "water": 92.12,
+    "protein": 2.5,
+    "fat": 0.1,
+    "carbs": 4.3,
+    "fiber": 0.6,
+    "sugars": 1.72,
+    "calcium": 18.0,
+    "iron": 0.4,
+    "magnesium": 9.0,
+    "phosphorus": 120.0,
+    "potassium": 448.0,
+    "sodium": 6.0,
+    "zinc": 1.1,
+    "copper": 0.5,
+    "selenium": 26.0,
+    "vitC": 0.0,
+    "riboflavin": 0.49,
+    "niacin": 3.8,
+    "pantothenic": 1.5,
+    "b6": 0.11,
+    "folate": 25.0,
+    "choline": 22.1,
+    "vitD": 0.1,
+    "kcal": 22.0
+   },
+   "portions": [
+    {
+     "label": "1 cup sliced",
+     "g": 72.0
+    },
+    {
+     "label": "1 cup whole",
+     "g": 87.0
+    },
+    {
+     "label": "1 piece whole",
+     "g": 20.0
+    }
+   ]
+  },
+  {
+   "fdcId": 2003601,
+   "description": "Mushroom, crimini",
+   "dataType": "Foundation",
+   "published": "2021-10-28",
+   "type": "cremini",
+   "form": "raw",
+   "uv": false,
+   "kcalBasis": "specific",
+   "n": {
+    "water": 91.82,
+    "protein": 3.094,
+    "fat": 0.197,
+    "carbs": 4.015,
+    "fiber": 1.781,
+    "betaGlucan": 0.917,
+    "calcium": 4.105,
+    "iron": 0.311,
+    "magnesium": 10.25,
+    "phosphorus": 100.5,
+    "potassium": 380.3,
+    "sodium": 4.572,
+    "zinc": 0.512,
+    "copper": 0.321,
+    "selenium": 15.31,
+    "riboflavin": 0.517,
+    "niacin": 4.17,
+    "b6": 0.113,
+    "vitD": 0.0,
+    "ergothioneine": 1.25,
+    "kcal": 23.7
+   },
+   "portions": []
+  },
+  {
+   "fdcId": 168557,
+   "description": "Mushrooms, brown, italian, or crimini, exposed to ultraviolet light, raw",
+   "dataType": "SR Legacy",
+   "published": "2019-04-01",
+   "type": "cremini",
+   "form": "raw",
+   "uv": true,
+   "kcalBasis": "usda",
+   "n": {
+    "water": 92.12,
+    "protein": 2.5,
+    "fat": 0.1,
+    "carbs": 4.3,
+    "fiber": 0.6,
+    "sugars": 1.72,
+    "calcium": 18.0,
+    "iron": 0.4,
+    "magnesium": 9.0,
+    "phosphorus": 120.0,
+    "potassium": 448.0,
+    "sodium": 6.0,
+    "zinc": 1.1,
+    "copper": 0.5,
+    "selenium": 26.0,
+    "vitC": 0.0,
+    "riboflavin": 0.49,
+    "niacin": 3.8,
+    "pantothenic": 1.5,
+    "b6": 0.11,
+    "folate": 28.0,
+    "choline": 22.1,
+    "vitD": 31.9,
+    "kcal": 22.0
+   },
+   "portions": [
+    {
+     "label": "1 cup sliced",
+     "g": 72.0
+    },
+    {
+     "label": "1 piece whole",
+     "g": 20.0
+    },
+    {
+     "label": "1 cup whole",
+     "g": 87.0
+    }
+   ]
+  },
+  {
+   "fdcId": 169382,
+   "description": "Mushrooms, enoki, raw",
+   "dataType": "SR Legacy",
+   "published": "2019-04-01",
+   "type": "enoki",
+   "form": "raw",
+   "uv": false,
+   "kcalBasis": "usda",
+   "n": {
+    "water": 88.34,
+    "protein": 2.66,
+    "fat": 0.29,
+    "carbs": 7.81,
+    "fiber": 2.7,
+    "sugars": 0.22,
+    "calcium": 0.0,
+    "iron": 1.15,
+    "magnesium": 16.0,
+    "phosphorus": 105.0,
+    "potassium": 359.0,
+    "sodium": 3.0,
+    "zinc": 0.65,
+    "copper": 0.107,
+    "selenium": 2.2,
+    "vitC": 0.0,
+    "riboflavin": 0.2,
+    "niacin": 7.032,
+    "pantothenic": 1.35,
+    "b6": 0.1,
+    "folate": 48.0,
+    "choline": 47.7,
+    "vitD": 0.1,
+    "kcal": 37.0
+   },
+   "portions": [
+    {
+     "label": "1 large",
+     "g": 5.0
+    },
+    {
+     "label": "1 medium",
+     "g": 3.0
+    },
+    {
+     "label": "1 cup sliced",
+     "g": 65.0
+    },
+    {
+     "label": "1 cup whole",
+     "g": 64.0
+    }
+   ]
+  },
+  {
+   "fdcId": 2003600,
+   "description": "Mushroom, enoki",
+   "dataType": "Foundation",
+   "published": "2021-10-28",
+   "type": "enoki",
+   "form": "raw",
+   "uv": false,
+   "kcalBasis": "specific",
+   "n": {
+    "water": 88.29,
+    "protein": 2.417,
+    "fat": 0.245,
+    "carbs": 8.141,
+    "fiber": 2.945,
+    "betaGlucan": 1.68,
+    "calcium": 1.432,
+    "iron": 1.275,
+    "magnesium": 12.84,
+    "phosphorus": 84.1,
+    "potassium": 402.3,
+    "sodium": 0.417,
+    "zinc": 0.481,
+    "copper": 0.093,
+    "selenium": 0.0,
+    "riboflavin": 0.24,
+    "niacin": 6.987,
+    "b6": 0.119,
+    "vitD": 0.0,
+    "ergothioneine": 25.75,
+    "kcal": 36.7
+   },
+   "portions": []
+  },
+  {
+   "fdcId": 2003599,
+   "description": "Mushroom, king oyster",
+   "dataType": "Foundation",
+   "published": "2021-10-28",
+   "type": "king-oyster",
+   "form": "raw",
+   "uv": false,
+   "kcalBasis": "specific",
+   "n": {
+    "water": 88.13,
+    "protein": 2.406,
+    "fat": 0.307,
+    "carbs": 8.501,
+    "fiber": 3.009,
+    "betaGlucan": 1.95,
+    "calcium": 0.0,
+    "iron": 0.338,
+    "magnesium": 13.51,
+    "phosphorus": 89.86,
+    "potassium": 294.5,
+    "sodium": 0.771,
+    "zinc": 0.625,
+    "copper": 0.047,
+    "selenium": 1.203,
+    "riboflavin": 0.244,
+    "niacin": 6.451,
+    "b6": 0.119,
+    "vitD": 0.07,
+    "ergothioneine": 23.63,
+    "kcal": 38.5
+   },
+   "portions": []
+  },
+  {
+   "fdcId": 1999626,
+   "description": "Mushroom, lion's mane",
+   "dataType": "Foundation",
+   "published": "2021-10-28",
+   "type": "lions-mane",
+   "form": "raw",
+   "uv": false,
+   "kcalBasis": "specific",
+   "n": {
+    "water": 88.57,
+    "protein": 2.5,
+    "fat": 0.256,
+    "carbs": 7.59,
+    "fiber": 4.376,
+    "betaGlucan": 2.75,
+    "calcium": 0.0,
+    "iron": 0.688,
+    "magnesium": 11.72,
+    "phosphorus": 93.95,
+    "potassium": 443.3,
+    "sodium": 0.336,
+    "zinc": 0.745,
+    "copper": 0.177,
+    "selenium": 1.773,
+    "riboflavin": 0.363,
+    "niacin": 1.626,
+    "b6": 0.066,
+    "folate": 29.58,
+    "vitD": 0.021,
+    "ergothioneine": 17.19,
+    "kcal": 35.1
+   },
+   "portions": []
+  },
+  {
+   "fdcId": 169403,
+   "description": "Mushrooms, maitake, raw",
+   "dataType": "SR Legacy",
+   "published": "2019-04-01",
+   "type": "maitake",
+   "form": "raw",
+   "uv": false,
+   "kcalBasis": "usda",
+   "n": {
+    "water": 90.37,
+    "protein": 1.94,
+    "fat": 0.19,
+    "carbs": 6.97,
+    "fiber": 2.7,
+    "sugars": 2.07,
+    "calcium": 1.0,
+    "iron": 0.3,
+    "magnesium": 10.0,
+    "phosphorus": 74.0,
+    "potassium": 204.0,
+    "sodium": 1.0,
+    "zinc": 0.75,
+    "copper": 0.252,
+    "selenium": 2.2,
+    "vitC": 0.0,
+    "riboflavin": 0.242,
+    "niacin": 6.585,
+    "pantothenic": 0.27,
+    "b6": 0.056,
+    "folate": 21.0,
+    "choline": 51.1,
+    "vitD": 28.1,
+    "kcal": 31.0
+   },
+   "portions": [
+    {
+     "label": "1 cup diced",
+     "g": 70.0
+    },
+    {
+     "label": "1 piece whole",
+     "g": 1.1
+    }
+   ]
+  },
+  {
+   "fdcId": 2003602,
+   "description": "Mushroom, maitake",
+   "dataType": "Foundation",
+   "published": "2021-10-28",
+   "type": "maitake",
+   "form": "raw",
+   "uv": false,
+   "kcalBasis": "specific",
+   "n": {
+    "water": 90.37,
+    "protein": 2.203,
+    "fat": 0.265,
+    "carbs": 6.604,
+    "fiber": 3.071,
+    "betaGlucan": 2.26,
+    "calcium": 0.0,
+    "iron": 0.209,
+    "magnesium": 11.04,
+    "phosphorus": 72.38,
+    "potassium": 260.0,
+    "sodium": 0.345,
+    "zinc": 0.763,
+    "copper": 0.272,
+    "selenium": 3.269,
+    "riboflavin": 0.269,
+    "niacin": 6.763,
+    "b6": 0.071,
+    "vitD": 1.6,
+    "ergothioneine": 2.25,
+    "kcal": 31.0
+   },
+   "portions": []
+  },
+  {
+   "fdcId": 168423,
+   "description": "Mushrooms, morel, raw",
+   "dataType": "SR Legacy",
+   "published": "2019-04-01",
+   "type": "morel",
+   "form": "raw",
+   "uv": false,
+   "kcalBasis": "usda",
+   "n": {
+    "water": 89.61,
+    "protein": 3.12,
+    "fat": 0.57,
+    "carbs": 5.1,
+    "fiber": 2.8,
+    "sugars": 0.6,
+    "calcium": 43.0,
+    "iron": 12.18,
+    "magnesium": 19.0,
+    "phosphorus": 194.0,
+    "potassium": 411.0,
+    "sodium": 21.0,
+    "zinc": 2.03,
+    "copper": 0.625,
+    "selenium": 2.2,
+    "riboflavin": 0.205,
+    "niacin": 2.252,
+    "pantothenic": 0.44,
+    "b6": 0.136,
+    "folate": 9.0,
+    "vitD": 5.1,
+    "kcal": 31.0
+   },
+   "portions": [
+    {
+     "label": "1 cup",
+     "g": 66.0
+    },
+    {
+     "label": "1 piece",
+     "g": 12.9
+    }
+   ]
+  },
+  {
+   "fdcId": 168580,
+   "description": "Mushrooms, oyster, raw",
+   "dataType": "SR Legacy",
+   "published": "2019-04-01",
+   "type": "oyster",
+   "form": "raw",
+   "uv": false,
+   "kcalBasis": "usda",
+   "n": {
+    "water": 89.18,
+    "protein": 3.31,
+    "fat": 0.41,
+    "carbs": 6.09,
+    "fiber": 2.3,
+    "sugars": 1.11,
+    "calcium": 3.0,
+    "iron": 1.33,
+    "magnesium": 18.0,
+    "phosphorus": 120.0,
+    "potassium": 420.0,
+    "sodium": 18.0,
+    "zinc": 0.77,
+    "copper": 0.244,
+    "selenium": 2.6,
+    "vitC": 0.0,
+    "riboflavin": 0.349,
+    "niacin": 4.956,
+    "pantothenic": 1.294,
+    "b6": 0.11,
+    "folate": 38.0,
+    "choline": 48.7,
+    "vitD": 0.7,
+    "kcal": 33.0
+   },
+   "portions": [
+    {
+     "label": "1 small",
+     "g": 15.0
+    },
+    {
+     "label": "1 large",
+     "g": 148.0
+    },
+    {
+     "label": "1 cup sliced",
+     "g": 86.0
+    }
+   ]
+  },
+  {
+   "fdcId": 1999627,
+   "description": "Mushroom, oyster",
+   "dataType": "Foundation",
+   "published": "2021-10-28",
+   "type": "oyster",
+   "form": "raw",
+   "uv": false,
+   "kcalBasis": "specific",
+   "n": {
+    "water": 89.24,
+    "protein": 2.899,
+    "fat": 0.188,
+    "carbs": 6.941,
+    "fiber": 2.85,
+    "betaGlucan": 1.92,
+    "calcium": 0.0,
+    "iron": 0.698,
+    "magnesium": 13.91,
+    "phosphorus": 86.24,
+    "potassium": 281.6,
+    "sodium": 1.128,
+    "zinc": 0.684,
+    "copper": 0.106,
+    "selenium": 1.379,
+    "riboflavin": 0.244,
+    "niacin": 5.751,
+    "b6": 0.099,
+    "folate": 63.14,
+    "vitD": 0.041,
+    "ergothioneine": 14.0,
+    "kcal": 33.3
+   },
+   "portions": []
+  },
+  {
+   "fdcId": 2003604,
+   "description": "Mushroom, pioppini",
+   "dataType": "Foundation",
+   "published": "2021-10-28",
+   "type": "pioppini",
+   "form": "raw",
+   "uv": false,
+   "kcalBasis": "specific",
+   "n": {
+    "water": 89.56,
+    "protein": 3.5,
+    "fat": 0.24,
+    "carbs": 5.764,
+    "fiber": 2.753,
+    "betaGlucan": 1.4,
+    "calcium": 0.0,
+    "iron": 0.486,
+    "magnesium": 15.99,
+    "phosphorus": 120.6,
+    "potassium": 392.4,
+    "sodium": 0.0,
+    "zinc": 0.857,
+    "copper": 0.276,
+    "selenium": 4.121,
+    "riboflavin": 0.426,
+    "niacin": 6.224,
+    "b6": 0.102,
+    "vitD": 0.0,
+    "ergothioneine": 23.19,
+    "kcal": 31.2
+   },
+   "portions": []
+  },
+  {
+   "fdcId": 169255,
+   "description": "Mushrooms, portabella, raw",
+   "dataType": "SR Legacy",
+   "published": "2019-04-01",
+   "type": "portobello",
+   "form": "raw",
+   "uv": false,
+   "kcalBasis": "usda",
+   "n": {
+    "water": 92.82,
+    "protein": 2.11,
+    "fat": 0.35,
+    "carbs": 3.87,
+    "fiber": 1.3,
+    "sugars": 2.5,
+    "calcium": 3.0,
+    "iron": 0.31,
+    "phosphorus": 108.0,
+    "potassium": 364.0,
+    "sodium": 9.0,
+    "zinc": 0.53,
+    "copper": 0.286,
+    "selenium": 18.6,
+    "vitC": 0.0,
+    "riboflavin": 0.13,
+    "niacin": 4.494,
+    "pantothenic": 1.14,
+    "b6": 0.148,
+    "folate": 28.0,
+    "choline": 21.2,
+    "vitD": 0.3,
+    "kcal": 22.0
+   },
+   "portions": [
+    {
+     "label": "1 piece whole",
+     "g": 84.0
+    },
+    {
+     "label": "1 cup diced",
+     "g": 86.0
+    }
+   ]
+  },
+  {
+   "fdcId": 2003598,
+   "description": "Mushroom, portabella",
+   "dataType": "Foundation",
+   "published": "2021-10-28",
+   "type": "portobello",
+   "form": "raw",
+   "uv": false,
+   "kcalBasis": "specific",
+   "n": {
+    "water": 91.48,
+    "protein": 2.75,
+    "fat": 0.312,
+    "carbs": 4.658,
+    "fiber": 1.879,
+    "betaGlucan": 1.15,
+    "calcium": 3.235,
+    "iron": 0.139,
+    "magnesium": 9.037,
+    "phosphorus": 87.48,
+    "potassium": 349.3,
+    "sodium": 5.312,
+    "zinc": 0.389,
+    "copper": 0.203,
+    "selenium": 14.67,
+    "riboflavin": 0.465,
+    "niacin": 3.898,
+    "b6": 0.097,
+    "vitD": 0.0,
+    "ergothioneine": 2.333,
+    "kcal": 26.0
+   },
+   "portions": []
+  },
+  {
+   "fdcId": 170143,
+   "description": "Mushrooms, portabella, exposed to ultraviolet light, raw",
+   "dataType": "SR Legacy",
+   "published": "2019-04-01",
+   "type": "portobello",
+   "form": "raw",
+   "uv": true,
+   "kcalBasis": "usda",
+   "n": {
+    "water": 92.82,
+    "protein": 2.11,
+    "fat": 0.35,
+    "carbs": 3.87,
+    "fiber": 1.3,
+    "sugars": 2.5,
+    "calcium": 3.0,
+    "iron": 0.31,
+    "magnesium": 10.0,
+    "phosphorus": 108.0,
+    "potassium": 364.0,
+    "sodium": 9.0,
+    "zinc": 0.53,
+    "copper": 0.286,
+    "selenium": 18.6,
+    "vitC": 0.0,
+    "riboflavin": 0.13,
+    "niacin": 4.494,
+    "pantothenic": 1.14,
+    "b6": 0.148,
+    "folate": 28.0,
+    "choline": 21.2,
+    "vitD": 28.4,
+    "kcal": 22.0
+   },
+   "portions": [
+    {
+     "label": "1 piece whole",
+     "g": 84.0
+    },
+    {
+     "label": "1 cup diced",
+     "g": 86.0
+    }
+   ]
+  },
+  {
+   "fdcId": 169243,
+   "description": "Mushrooms, portabella, grilled",
+   "dataType": "SR Legacy",
+   "published": "2019-04-01",
+   "type": "portobello",
+   "form": "grilled",
+   "uv": false,
+   "kcalBasis": "usda",
+   "n": {
+    "water": 90.66,
+    "protein": 3.28,
+    "fat": 0.58,
+    "carbs": 4.44,
+    "fiber": 2.2,
+    "sugars": 2.26,
+    "calcium": 3.0,
+    "iron": 0.4,
+    "magnesium": 13.0,
+    "phosphorus": 135.0,
+    "potassium": 437.0,
+    "sodium": 11.0,
+    "zinc": 0.65,
+    "copper": 0.389,
+    "selenium": 21.9,
+    "vitC": 0.0,
+    "riboflavin": 0.403,
+    "niacin": 6.255,
+    "pantothenic": 1.262,
+    "b6": 0.122,
+    "folate": 19.0,
+    "choline": 32.8,
+    "vitD": 0.3,
+    "kcal": 29.0
+   },
+   "portions": [
+    {
+     "label": "1 cup sliced",
+     "g": 121.0
+    }
+   ]
+  },
+  {
+   "fdcId": 169377,
+   "description": "Mushrooms, portabella, exposed to ultraviolet light, grilled",
+   "dataType": "SR Legacy",
+   "published": "2019-04-01",
+   "type": "portobello",
+   "form": "grilled",
+   "uv": true,
+   "kcalBasis": "usda",
+   "n": {
+    "water": 90.66,
+    "protein": 3.28,
+    "fat": 0.58,
+    "carbs": 4.44,
+    "fiber": 2.2,
+    "sugars": 2.26,
+    "calcium": 3.0,
+    "iron": 0.4,
+    "magnesium": 13.0,
+    "phosphorus": 135.0,
+    "potassium": 437.0,
+    "sodium": 11.0,
+    "zinc": 0.65,
+    "copper": 0.389,
+    "selenium": 21.9,
+    "vitC": 0.0,
+    "riboflavin": 0.403,
+    "niacin": 6.255,
+    "pantothenic": 1.262,
+    "b6": 0.122,
+    "folate": 19.0,
+    "choline": 32.8,
+    "vitD": 13.1,
+    "kcal": 29.0
+   },
+   "portions": [
+    {
+     "label": "1 cup sliced",
+     "g": 121.0
+    }
+   ]
+  },
+  {
+   "fdcId": 169242,
+   "description": "Mushrooms, shiitake, raw",
+   "dataType": "SR Legacy",
+   "published": "2019-04-01",
+   "type": "shiitake",
+   "form": "raw",
+   "uv": false,
+   "kcalBasis": "usda",
+   "n": {
+    "water": 89.74,
+    "protein": 2.24,
+    "fat": 0.49,
+    "carbs": 6.79,
+    "fiber": 2.5,
+    "sugars": 2.38,
+    "calcium": 2.0,
+    "iron": 0.41,
+    "magnesium": 20.0,
+    "phosphorus": 112.0,
+    "potassium": 304.0,
+    "sodium": 9.0,
+    "zinc": 1.03,
+    "copper": 0.142,
+    "selenium": 5.7,
+    "riboflavin": 0.217,
+    "niacin": 3.877,
+    "pantothenic": 1.5,
+    "b6": 0.293,
+    "folate": 13.0,
+    "vitD": 0.4,
+    "kcal": 34.0
+   },
+   "portions": [
+    {
+     "label": "1 piece whole",
+     "g": 19.0
+    }
+   ]
+  },
+  {
+   "fdcId": 1999628,
+   "description": "Mushrooms, shiitake",
+   "dataType": "Foundation",
+   "published": "2021-10-28",
+   "type": "shiitake",
+   "form": "raw",
+   "uv": false,
+   "kcalBasis": "specific",
+   "n": {
+    "water": 88.6,
+    "protein": 2.414,
+    "fat": 0.195,
+    "carbs": 8.171,
+    "fiber": 4.166,
+    "betaGlucan": 2.92,
+    "calcium": 0.766,
+    "iron": 0.144,
+    "magnesium": 14.06,
+    "phosphorus": 75.82,
+    "potassium": 243.0,
+    "sodium": 0.936,
+    "zinc": 0.764,
+    "copper": 0.05,
+    "selenium": 1.244,
+    "riboflavin": 0.216,
+    "niacin": 2.741,
+    "b6": 0.159,
+    "folate": 32.13,
+    "vitD": 0.056,
+    "ergothioneine": 11.06,
+    "kcal": 36.4
+   },
+   "portions": []
+  },
+  {
+   "fdcId": 168437,
+   "description": "Mushrooms, shiitake, cooked, without salt",
+   "dataType": "SR Legacy",
+   "published": "2019-04-01",
+   "type": "shiitake",
+   "form": "cooked",
+   "uv": false,
+   "kcalBasis": "usda",
+   "n": {
+    "water": 83.48,
+    "protein": 1.56,
+    "fat": 0.22,
+    "carbs": 14.39,
+    "fiber": 2.1,
+    "sugars": 3.84,
+    "calcium": 3.0,
+    "iron": 0.44,
+    "magnesium": 14.0,
+    "phosphorus": 29.0,
+    "potassium": 117.0,
+    "sodium": 4.0,
+    "zinc": 1.33,
+    "copper": 0.896,
+    "selenium": 24.8,
+    "vitC": 0.3,
+    "riboflavin": 0.17,
+    "niacin": 1.5,
+    "pantothenic": 3.594,
+    "b6": 0.159,
+    "folate": 21.0,
+    "choline": 36.8,
+    "vitD": 0.7,
+    "kcal": 56.0
+   },
+   "portions": [
+    {
+     "label": "1 cup pieces",
+     "g": 145.0
+    },
+    {
+     "label": "4 mushrooms",
+     "g": 72.0
+    }
+   ]
+  },
+  {
+   "fdcId": 168436,
+   "description": "Mushrooms, shiitake, dried",
+   "dataType": "SR Legacy",
+   "published": "2019-04-01",
+   "type": "shiitake",
+   "form": "dried",
+   "uv": false,
+   "kcalBasis": "usda",
+   "n": {
+    "water": 9.5,
+    "protein": 9.58,
+    "fat": 0.99,
+    "carbs": 75.37,
+    "fiber": 11.5,
+    "sugars": 2.21,
+    "calcium": 11.0,
+    "iron": 1.72,
+    "magnesium": 132.0,
+    "phosphorus": 294.0,
+    "potassium": 1534.0,
+    "sodium": 13.0,
+    "zinc": 7.66,
+    "copper": 5.165,
+    "selenium": 46.1,
+    "vitC": 3.5,
+    "riboflavin": 1.27,
+    "niacin": 14.1,
+    "pantothenic": 21.879,
+    "b6": 0.965,
+    "folate": 163.0,
+    "choline": 201.7,
+    "vitD": 3.9,
+    "kcal": 296.0
+   },
+   "portions": [
+    {
+     "label": "4 mushrooms",
+     "g": 15.0
+    },
+    {
+     "label": "1 mushroom",
+     "g": 3.6
+    }
+   ]
+  },
+  {
+   "fdcId": 168435,
+   "description": "Mushrooms, shiitake, stir-fried",
+   "dataType": "SR Legacy",
+   "published": "2019-04-01",
+   "type": "shiitake",
+   "form": "stir-fried",
+   "uv": false,
+   "kcalBasis": "usda",
+   "n": {
+    "water": 87.74,
+    "protein": 3.45,
+    "fat": 0.35,
+    "carbs": 7.68,
+    "fiber": 3.6,
+    "sugars": 0.3,
+    "calcium": 2.0,
+    "iron": 0.53,
+    "magnesium": 19.0,
+    "phosphorus": 111.0,
+    "potassium": 326.0,
+    "sodium": 5.0,
+    "zinc": 0.96,
+    "copper": 0.163,
+    "selenium": 6.3,
+    "vitC": 0.0,
+    "riboflavin": 0.274,
+    "niacin": 3.87,
+    "pantothenic": 1.36,
+    "b6": 0.174,
+    "folate": 14.0,
+    "choline": 59.4,
+    "vitD": 0.5,
+    "kcal": 39.0
+   },
+   "portions": [
+    {
+     "label": "1 piece whole",
+     "g": 19.0
+    },
+    {
+     "label": "1 cup sliced",
+     "g": 97.0
+    },
+    {
+     "label": "1 cup whole",
+     "g": 89.0
+    }
+   ]
+  },
+  {
+   "fdcId": 168582,
+   "description": "Mushrooms, straw, canned, drained solids",
+   "dataType": "SR Legacy",
+   "published": "2019-04-01",
+   "type": "straw",
+   "form": "canned, drained",
+   "uv": false,
+   "kcalBasis": "usda",
+   "n": {
+    "water": 89.88,
+    "protein": 3.83,
+    "fat": 0.68,
+    "carbs": 4.64,
+    "fiber": 2.5,
+    "calcium": 10.0,
+    "iron": 1.43,
+    "magnesium": 7.0,
+    "phosphorus": 61.0,
+    "potassium": 78.0,
+    "sodium": 384.0,
+    "zinc": 0.67,
+    "copper": 0.133,
+    "selenium": 15.2,
+    "vitC": 0.0,
+    "riboflavin": 0.07,
+    "niacin": 0.224,
+    "pantothenic": 0.412,
+    "b6": 0.014,
+    "folate": 38.0,
+    "kcal": 32.0
+   },
+   "portions": [
+    {
+     "label": "1 piece",
+     "g": 5.5
+    },
+    {
+     "label": "1 cup",
+     "g": 182.0
+    }
+   ]
+  },
+  {
+   "fdcId": 169251,
+   "description": "Mushrooms, white, raw",
+   "dataType": "SR Legacy",
+   "published": "2019-04-01",
+   "type": "white",
+   "form": "raw",
+   "uv": false,
+   "kcalBasis": "usda",
+   "n": {
+    "water": 92.45,
+    "protein": 3.09,
+    "fat": 0.34,
+    "carbs": 3.26,
+    "fiber": 1.0,
+    "sugars": 1.98,
+    "calcium": 3.0,
+    "iron": 0.5,
+    "magnesium": 9.0,
+    "phosphorus": 86.0,
+    "potassium": 318.0,
+    "sodium": 5.0,
+    "zinc": 0.52,
+    "copper": 0.318,
+    "selenium": 9.3,
+    "vitC": 2.1,
+    "riboflavin": 0.402,
+    "niacin": 3.607,
+    "pantothenic": 1.497,
+    "b6": 0.104,
+    "folate": 17.0,
+    "choline": 17.3,
+    "vitD": 0.2,
+    "kcal": 22.0
+   },
+   "portions": [
+    {
+     "label": "1 small",
+     "g": 10.0
+    },
+    {
+     "label": "1 cup, pieces or slices",
+     "g": 70.0
+    },
+    {
+     "label": "1 slice",
+     "g": 6.0
+    },
+    {
+     "label": "1 cup, whole",
+     "g": 96.0
+    },
+    {
+     "label": "1 medium",
+     "g": 18.0
+    },
+    {
+     "label": "1 large",
+     "g": 23.0
+    },
+    {
+     "label": "0.5 cup pieces",
+     "g": 35.0
+    }
+   ]
+  },
+  {
+   "fdcId": 1999629,
+   "description": "Mushrooms, white button",
+   "dataType": "Foundation",
+   "published": "2021-10-28",
+   "type": "white",
+   "form": "raw",
+   "uv": false,
+   "kcalBasis": "specific",
+   "n": {
+    "water": 91.83,
+    "protein": 2.891,
+    "fat": 0.371,
+    "carbs": 4.079,
+    "fiber": 1.717,
+    "betaGlucan": 0.75,
+    "calcium": 5.465,
+    "iron": 0.227,
+    "magnesium": 10.16,
+    "phosphorus": 93.05,
+    "potassium": 373.0,
+    "sodium": 6.443,
+    "zinc": 0.511,
+    "copper": 0.389,
+    "selenium": 20.05,
+    "riboflavin": 0.444,
+    "niacin": 3.883,
+    "b6": 0.077,
+    "folate": 34.76,
+    "vitD": 0.022,
+    "ergothioneine": 4.25,
+    "kcal": 24.9
+   },
+   "portions": []
+  },
+  {
+   "fdcId": 169376,
+   "description": "Mushroom, white, exposed to ultraviolet light, raw",
+   "dataType": "SR Legacy",
+   "published": "2019-04-01",
+   "type": "white",
+   "form": "raw",
+   "uv": true,
+   "kcalBasis": "usda",
+   "n": {
+    "water": 92.45,
+    "protein": 3.09,
+    "fat": 0.34,
+    "carbs": 3.26,
+    "fiber": 1.0,
+    "sugars": 1.98,
+    "calcium": 3.0,
+    "iron": 0.5,
+    "magnesium": 9.0,
+    "phosphorus": 86.0,
+    "potassium": 318.0,
+    "sodium": 5.0,
+    "zinc": 0.52,
+    "copper": 0.318,
+    "selenium": 9.3,
+    "vitC": 2.1,
+    "riboflavin": 0.402,
+    "niacin": 3.607,
+    "pantothenic": 1.497,
+    "b6": 0.104,
+    "folate": 17.0,
+    "choline": 17.3,
+    "vitD": 26.2,
+    "kcal": 22.0
+   },
+   "portions": [
+    {
+     "label": "1 slice",
+     "g": 6.0
+    },
+    {
+     "label": "1 small",
+     "g": 10.0
+    },
+    {
+     "label": "1 cup whole",
+     "g": 96.0
+    },
+    {
+     "label": "1 large",
+     "g": 23.0
+    },
+    {
+     "label": "1 cup pieces or slices",
+     "g": 70.0
+    },
+    {
+     "label": "1 medium",
+     "g": 18.0
+    }
+   ]
+  },
+  {
+   "fdcId": 169252,
+   "description": "Mushrooms, white, cooked, boiled, drained, without salt",
+   "dataType": "SR Legacy",
+   "published": "2019-04-01",
+   "type": "white",
+   "form": "boiled",
+   "uv": false,
+   "kcalBasis": "usda",
+   "n": {
+    "water": 91.08,
+    "protein": 2.17,
+    "fat": 0.47,
+    "carbs": 5.29,
+    "fiber": 2.2,
+    "sugars": 2.34,
+    "calcium": 6.0,
+    "iron": 1.74,
+    "magnesium": 12.0,
+    "phosphorus": 87.0,
+    "potassium": 356.0,
+    "sodium": 2.0,
+    "zinc": 0.87,
+    "copper": 0.504,
+    "selenium": 11.9,
+    "vitC": 4.0,
+    "riboflavin": 0.3,
+    "niacin": 4.46,
+    "pantothenic": 2.16,
+    "b6": 0.095,
+    "folate": 18.0,
+    "choline": 20.4,
+    "vitD": 0.2,
+    "kcal": 28.0
+   },
+   "portions": [
+    {
+     "label": "1 cup pieces",
+     "g": 156.0
+    },
+    {
+     "label": "1 mushroom",
+     "g": 12.0
+    },
+    {
+     "label": "1 tbsp",
+     "g": 9.8
+    }
+   ]
+  },
+  {
+   "fdcId": 169402,
+   "description": "Mushrooms, white, microwaved",
+   "dataType": "SR Legacy",
+   "published": "2019-04-01",
+   "type": "white",
+   "form": "microwaved",
+   "uv": false,
+   "kcalBasis": "usda",
+   "n": {
+    "water": 88.52,
+    "protein": 3.91,
+    "fat": 0.46,
+    "carbs": 6.04,
+    "fiber": 2.5,
+    "sugars": 0.0,
+    "calcium": 6.0,
+    "iron": 0.33,
+    "magnesium": 14.0,
+    "phosphorus": 127.0,
+    "potassium": 488.0,
+    "sodium": 17.0,
+    "zinc": 0.73,
+    "copper": 0.37,
+    "selenium": 18.0,
+    "vitC": 0.0,
+    "riboflavin": 0.431,
+    "niacin": 5.35,
+    "pantothenic": 1.96,
+    "b6": 0.049,
+    "folate": 16.0,
+    "choline": 30.3,
+    "vitD": 0.3,
+    "kcal": 35.0
+   },
+   "portions": []
+  },
+  {
+   "fdcId": 169253,
+   "description": "Mushrooms, white, stir-fried",
+   "dataType": "SR Legacy",
+   "published": "2019-04-01",
+   "type": "white",
+   "form": "stir-fried",
+   "uv": false,
+   "kcalBasis": "usda",
+   "n": {
+    "water": 91.1,
+    "protein": 3.58,
+    "fat": 0.33,
+    "carbs": 4.04,
+    "fiber": 1.8,
+    "sugars": 0.0,
+    "calcium": 4.0,
+    "iron": 0.25,
+    "magnesium": 11.0,
+    "phosphorus": 105.0,
+    "potassium": 396.0,
+    "sodium": 12.0,
+    "zinc": 0.57,
+    "copper": 0.291,
+    "selenium": 13.9,
+    "vitC": 0.0,
+    "riboflavin": 0.463,
+    "niacin": 3.987,
+    "pantothenic": 1.45,
+    "b6": 0.042,
+    "folate": 20.0,
+    "choline": 21.9,
+    "vitD": 0.2,
+    "kcal": 26.0
+   },
+   "portions": [
+    {
+     "label": "1 cup sliced",
+     "g": 108.0
+    }
+   ]
+  }
+ ]
+}

@@ -1,4 +1,8 @@
 import { NextResponse, type NextRequest } from 'next/server'
+import schedule from '@/lib/data/tool-schedule.json'
+
+/** Tool pages with a publish time (lib/tools.ts). Before that time the page answers 404 like any unknown address. */
+const PUBLISH_AT = schedule as Record<string, string>
 
 /**
  * Next 13.5 self-hosted ISR bug: when a cached page is (re)generated during a
@@ -11,6 +15,9 @@ import { NextResponse, type NextRequest } from 'next/server'
  * 200 with the full page; pages are still cached by Next's ISR on the server.
  */
 export function middleware(req: NextRequest) {
+  const at = PUBLISH_AT[req.nextUrl.pathname.replace(/\/$/, '')]
+  // Hidden in production only, so a scheduled page can be checked on a local dev server before its date.
+  if (at && process.env.NODE_ENV === 'production' && Date.parse(at) > Date.now()) return NextResponse.rewrite(new URL('/page-not-published-yet', req.url))
   if (!req.headers.has('if-none-match') && !req.headers.has('if-modified-since')) return NextResponse.next()
   const headers = new Headers(req.headers)
   headers.delete('if-none-match')
