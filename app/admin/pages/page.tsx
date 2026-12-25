@@ -16,6 +16,8 @@ interface Post {
   region: string; views: number; created_at: string; updated_at: string;
   scheduled_at: string | null; published_at: string | null;
   content: string;
+  /** A tool or data page that lives in the site code (lib/tools.ts): shown here, not editable here. */
+  tool?: boolean
   /** Search Console, last 28 days, for this page's URL. */
   gsc?: { impressions: number; clicks: number; ctr: number; position: number } | null
 }
@@ -44,7 +46,7 @@ interface PostsResponse {
 }
 
 function buildPostsUrl(p: number, filter: StatusFilter, sort: SortKey | null, dir: SortDir, perPage: PerPage): string {
-  const qs = new URLSearchParams({ page: String(p), limit: String(perPage) })
+  const qs = new URLSearchParams({ page: String(p), limit: String(perPage), tools: '1' })
   if (filter !== 'all') qs.set('status', filter)
   // Sorting is done on the server across every page of the list.
   if (sort) { qs.set('sort', sort); qs.set('dir', dir) }
@@ -330,6 +332,11 @@ export default function AdminPagesPage() {
                       }`}>
                         {post.status}
                       </span>
+                      {post.tool && (
+                        <span className="text-[10px] px-2 py-0.5 rounded-lg font-semibold bg-violet-500/10 text-violet-500 ring-1 ring-violet-500/20" title="Calculator, map or data page built in the site code. Goes live by itself at its time.">
+                          tool page
+                        </span>
+                      )}
                     </div>
                   </td>
                   <td className="px-4 py-3.5 hidden md:table-cell">
@@ -358,6 +365,7 @@ export default function AdminPagesPage() {
                   </td>
                   <td className="px-4 py-3.5 hidden md:table-cell">
                     {(() => {
+                      if (post.tool) return <span className="text-[12px]" style={{ color: dark ? '#334155' : '#cbd5e1' }}>—</span>
                       const count = countInternalLinks(post.content)
                       return (
                         <span className={`inline-flex items-center gap-1 text-[11px] px-2 py-0.5 rounded-lg font-semibold ${
@@ -381,10 +389,11 @@ export default function AdminPagesPage() {
                         rel="noopener noreferrer"
                         className="p-2 rounded-lg transition-colors"
                         style={{ color: dark ? '#64748b' : '#94a3b8' }}
-                        title="View live page"
+                        title={post.status === 'scheduled' ? 'Opens once the page is live' : 'View live page'}
                       >
                         <ExternalLink className="w-4 h-4" />
                       </a>
+                      {!post.tool && (<>
                       <Link
                         href={`/admin/pages/edit?id=${post.id}`}
                         className="p-2 rounded-lg transition-colors"
@@ -405,6 +414,7 @@ export default function AdminPagesPage() {
                           : <Trash2 className="w-4 h-4" />
                         }
                       </button>
+                      </>)}
                     </div>
                   </td>
                 </tr>

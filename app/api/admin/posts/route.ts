@@ -6,6 +6,7 @@ import { createAdminClient as createAdmin } from '@/lib/db'
 import { resolveFeaturedImage } from '@/lib/content-helpers'
 import { google } from 'googleapis'
 import { googleAuth, searchConsoleProperty } from '@/lib/google-auth'
+import { TOOL_PAGES, isLive } from '@/lib/tools'
 
 // Search Console numbers per page (last 28 days), keyed by pathname, so the
 // Pages table can show impressions and CTR next to views. Cached an hour.
@@ -58,6 +59,26 @@ async function getAdmin() {
   return createAdmin()
 }
 
+/**
+ * Tool and data pages (lib/tools.ts) live in the site code, so they have no row in
+ * blog_posts. The Pages screen asks for them with tools=1 and shows them next to the
+ * posts, read-only: no edit or delete, because there is no post behind them.
+ * Ids are negative so they can never match a real post.
+ */
+function toolRows(views: Map<string, number>) {
+  return TOOL_PAGES.map((t, i) => ({ t, id: -(i + 1) }))
+    .filter(({ t }) => t.slug !== '/mushroom-identification-quiz')
+    .map(({ t, id }) => {
+      const live = isLive(t)
+      return {
+        id, tool: true, title: t.title, slug: t.slug, status: live ? 'published' : 'scheduled',
+        is_premium: false, category: t.group ?? 'Tools', views: views.get(t.slug) ?? 0, content: '',
+        created_at: new Date(t.publishAt && !live ? '2026-12-25' : t.publishAt ?? t.updated).toISOString(),
+        scheduled_at: live ? null : t.publishAt ?? null, published_at: live ? t.publishAt ?? null : null,
+      }
+    })
+}
+
 // GET — list all posts (admin sees all including drafts)
 export async function GET(req: NextRequest) {
   const admin = await getAdmin()
@@ -96,6 +117,45 @@ export async function GET(req: NextRequest) {
   const sort = ['views', 'links', 'impressions', 'ctr'].includes(sortParam || '') ? (sortParam as string) : 'date'
   const desc = url.searchParams.get('dir') !== 'asc'
   const statusOk = status === 'published' || status === 'draft' || status === 'scheduled'
+
+  // Posts and code-based tool pages in one list (the Pages screen).
+  if (url.searchParams.get('tools') === '1') {
+    const [gsc, light, viewRows] = await Promise.all([
+      gscPageMetrics(),
+      // Bodies are only needed here to count links; otherwise the visible rows are loaded in full below.
+      admin.from('blog_posts').select(sort === 'links' ? 'id, slug, status, views, created_at, scheduled_at, content' : 'id, slug, status, views, created_at, scheduled_at'),
+      admin.from('page_views').select('slug, views').in('slug', TOOL_PAGES.map((t) => t.slug)),
+    ])
+    if (light.error) return NextResponse.json({ error: light.error.message }, { status: 500 })
+    const tools = toolRows(new Map((viewRows.data ?? []).map((v: any) => [v.slug, Number(v.views) || 0])))
+    const all: any[] = [...(light.data ?? []), ...tools]
+    const count = (st: string) => all.filter((p) => p.status === st).length
+    const rows = statusOk ? all.filter((p) => p.status === status) : all
+    const g = (p: any) => gsc.get(pathOf(p.slug || ''))
+    const metric = (p: any) =>
+      sort === 'views' ? Number(p.views) || 0
+        : sort === 'links' ? countInternalLinks(p.content)
+          : sort === 'impressions' ? g(p)?.impressions ?? 0
+            : sort === 'ctr' ? g(p)?.ctr ?? 0
+              : Date.parse(p.created_at) || 0
+    // The Scheduled list opens with the page that goes live next.
+    const queue = status === 'scheduled' && !sortParam
+    rows.sort((a, b) => queue
+      ? (Date.parse(a.scheduled_at) || Number.MAX_SAFE_INTEGER) - (Date.parse(b.scheduled_at) || Number.MAX_SAFE_INTEGER)
+      : (desc ? -1 : 1) * (metric(a) - metric(b)) || Date.parse(b.created_at) - Date.parse(a.created_at))
+    const cut = rows.slice(offset, offset + limit)
+    const ids = cut.filter((p) => !p.tool).map((p) => p.id)
+    const full = ids.length ? await admin.from('blog_posts').select('*').in('id', ids) : { data: [] }
+    const byId = new Map((full.data ?? []).map((p: any) => [p.id, p]))
+    return NextResponse.json({
+      posts: cut.map((p) => ({ ...(p.tool ? p : byId.get(p.id) ?? p), gsc: g(p) ?? null })),
+      gscAvailable: gsc.size > 0,
+      total: rows.length,
+      publishedCount: count('published'), draftCount: count('draft'), scheduledCount: count('scheduled'),
+      page, totalPages: Math.max(1, Math.ceil(rows.length / limit)), limit: limitParam === 'all' ? 'all' : limit,
+      status: status ?? 'all', sort, dir: desc ? 'desc' : 'asc',
+    })
+  }
 
   const gsc = await gscPageMetrics()
   const gscOf = (p: any) => gsc.get(pathOf(p.slug || ''))
