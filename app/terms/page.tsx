@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   description: 'Read the MushroomIdentifiers.com Terms of Service. Using our AI mushroom identification service means you agree to terms on accounts, credits, and liability.',
 }
 
-const LAST_UPDATED = 'March 31, 2026'
+const LAST_UPDATED = 'December 29, 2026'
 
 function Section({ title, children }: { title: string; children: React.ReactNode }) {
   return (
@@ -63,7 +63,7 @@ export default function TermsOfServicePage() {
 
           <Section title="3. User Accounts">
             <p>
-              You may use limited features without an account (up to 3 free lifetime identifications per device). To subscribe to a monthly plan and access premium features, you must create an account.
+              You may use limited features without an account (1 free identification). A free account includes 30 credits, enough for 3 identifications. To subscribe to a monthly plan and access premium features, you must create an account.
             </p>
             <p>When creating an account, you agree to:</p>
             <ul className="list-disc pl-5 space-y-1">

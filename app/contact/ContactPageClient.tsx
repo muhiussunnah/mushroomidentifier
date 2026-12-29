@@ -18,7 +18,7 @@ const FAQ_ITEMS = [
   },
   {
     q: 'Is the mushroom identifier free to use?',
-    a: 'Yes. Every user gets 3 free identification scans per day with no account required. Premium plans offer unlimited daily scans, batch identification, and advanced species detail reports.',
+    a: 'Yes. Your first scan is free with no account. A free account gives you 30 credits, enough for 3 more scans. Premium plans offer unlimited daily scans, batch identification, and advanced species detail reports.',
   },
   {
     q: 'Can I use the identifier to decide what to eat?',

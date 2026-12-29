@@ -81,7 +81,7 @@ export async function POST(request: NextRequest) {
     // as guest scans. On the cap, return `signup_required` so the
     // existing client-side handler shows the "Sign up for 30 free
     // credits" prompt without any new wiring.
-    const GUEST_FREE_SCANS = 2;
+    const GUEST_FREE_SCANS = 1;
     let isGuest = false;
     let profile: any = null;
 
@@ -132,7 +132,7 @@ export async function POST(request: NextRequest) {
     // Model selection: guests + free plan → Haiku (fast & cheap), paid
     // plans → Sonnet (accurate).
     const isPaid = !!(profile && profile.plan && profile.plan !== "free");
-    const model = isPaid ? "claude-sonnet-4-5" : "claude-haiku-4-5-20251001";
+    const model = isPaid ? "claude-sonnet-5-6" : "claude-haiku-4-5-20251001";
 
     // Check cache first
     const { data: cachedResult } = await supabase
@@ -147,7 +147,9 @@ export async function POST(request: NextRequest) {
 
     const message = await anthropic.messages.create({
       model,
-      max_tokens: 2000,
+      // Sonnet 5.6 always thinks first, and thinking counts toward max_tokens.
+      max_tokens: isPaid ? 16000 : 2000,
+      ...(isPaid ? { output_config: { effort: "medium" as const } } : {}),
       messages: [
         {
           role: "user",
@@ -166,8 +168,14 @@ export async function POST(request: NextRequest) {
       ],
     });
 
+    // The text is not always the first block: a thinking block can come before it.
     const rawText =
-      message.content[0].type === "text" ? message.content[0].text : "";
+      message.content.find(
+        (b): b is Anthropic.TextBlock => b.type === "text",
+      )?.text ?? "";
+    if (!rawText) {
+      throw new Error(`The model returned no answer (${message.stop_reason})`);
+    }
     const responseText = rawText
       .replace(/^```(?:json)?\s*/i, "")
       .replace(/\s*```\s*$/, "")

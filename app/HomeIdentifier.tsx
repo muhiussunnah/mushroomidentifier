@@ -284,7 +284,7 @@ export default function HomeIdentifier({ introHtml }: HomeIdentifierProps = {}) 
         )}
 
         {/* Guest signup wall — appears only when an anonymous visitor
-            has burned through their 2 free scans (server returns
+            has used the 1 free scan (server returns
             `signup_required`). Logged-in users obviously never see it.
             Skipping the persistent always-visible wall lets first-time
             visitors actually try the tool before being asked to sign up. */}
@@ -295,7 +295,7 @@ export default function HomeIdentifier({ introHtml }: HomeIdentifierProps = {}) 
               Sign Up to Get More Free Credits
             </h3>
             <p className="text-sm mb-5" style={{ color: 'var(--text-muted)' }}>
-              You've used your 2 free guest scans. Sign up to get <strong style={{ color: 'var(--accent)' }}>30 free credits</strong> — identify 3 more mushrooms instantly. No credit card required.
+              You've used your free guest scan. Sign up to get <strong style={{ color: 'var(--accent)' }}>30 free credits</strong> and identify 3 more mushrooms right away. No credit card required.
             </p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center">
               <Link href="/signup"

@@ -48,7 +48,7 @@ const schemaData = {
           name: 'Is the mushroom identifier free to use?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Yes. Every user receives 3 free identification scans per day with no account required. Premium plans offer unlimited scans and advanced features.',
+            text: 'Yes. Your first scan is free with no account. A free account gives you 30 credits, enough for 3 more scans. Premium plans offer unlimited scans and advanced features.',
           },
         },
         {

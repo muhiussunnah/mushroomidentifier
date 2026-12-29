@@ -507,7 +507,7 @@ export default function PricingClient() {
               },
               {
                 q: 'Is there a free tier?',
-                a: 'Yes — 3 free lifetime identifications, no signup, no credit card. Great for trying us out before you subscribe. Paid plans give you 120–1200 fresh credits every month + priority AI model + more features.',
+                a: 'Yes. You get 1 free identification without signup, and 3 more when you create a free account. No credit card. Great for trying us out before you subscribe. Paid plans give you 120–1200 fresh credits every month + priority AI model + more features.',
               },
               {
                 q: 'Can I change plans?',

@@ -132,7 +132,7 @@ const VALUES = [
     color: '#22c55e',
     bg: '#22c55e15',
     title: 'Accessible to Everyone',
-    desc: 'Expert mycological knowledge shouldn\'t cost a premium. Three free scans, no login required, no paywall on safety information. Identification should be a right, not a subscription.',
+    desc: 'Expert mycological knowledge shouldn\'t cost a premium. Your first scan needs no login, a free account adds three more, and safety information has no paywall. Identification should be a right, not a subscription.',
   },
   {
     icon: BookOpen,
@@ -377,7 +377,7 @@ export default function AboutPage() {
               Ready to Identify Your Find?
             </h2>
             <p className="text-lg mb-8" style={{ color: 'var(--text-muted)' }}>
-              Upload a photo and get an AI-powered species match in under 60 seconds — free, no account needed.
+              Upload a photo and get an AI-powered species match in under 60 seconds. Your first scan is free, with no account needed.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link
