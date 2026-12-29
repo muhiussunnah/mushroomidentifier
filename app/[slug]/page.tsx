@@ -26,7 +26,7 @@ import ViewTracker from '@/components/blog/ViewTracker'
 import { BLOG_HIDDEN_SLUGS } from '@/lib/blog-hidden-slugs'
 import { resolveFeaturedImage, dedupeProductHeadings } from '@/lib/content-helpers'
 import { getNofollowRules, applyNofollowRules } from '@/lib/external-links'
-import { affiliateContextFor, injectAffiliateBoxes, addGrowGuides } from '@/lib/affiliate'
+import { affiliateContextFor, injectAffiliateBoxes, addGrowGuides, PICKS_ONLY_PAGES } from '@/lib/affiliate'
 import { addChartLinks, getChartLinks } from '@/lib/chart-links'
 
 /* ── Supabase admin client — uses Next.js fetch cache (60s revalidate) so
@@ -243,8 +243,13 @@ export default async function DynamicPostPage({
     topPicks = undefined
   }
 
+  // A picks-only page is re-checked by hand, and its schema carries the date of that
+  // check. Show the same date under "Updated".
+  const checkedOn = PICKS_ONLY_PAGES.has(slug)
+    ? post.custom_schema?.match(/"dateModified"\s*:\s*"([^"]+)"/)?.[1]
+    : undefined
   const publishedDate = post.published_at
-    ? new Date(post.published_at).toLocaleDateString('en-US', {
+    ? new Date(checkedOn || post.published_at).toLocaleDateString('en-US', {
         month: 'short',
         day: 'numeric',
         year: 'numeric',

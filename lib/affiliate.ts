@@ -108,6 +108,13 @@ export function affiliateKitHtml(): string {
   return `<aside class="mi-aff mi-aff-kit"><div class="mi-aff-head"><span class="mi-aff-eyebrow">Forager’s kit</span><strong class="mi-aff-title">Three things worth carrying</strong></div><ul class="mi-aff-list">${items.map((p) => `<li class="mi-aff-item">${p.image ? `<a class="mi-aff-thumb" href="${amazonUrl(p, 'sidebar-kit')}" target="_blank" rel="sponsored nofollow noopener" tabindex="-1"><img src="${p.image}" alt="" width="56" height="72" loading="lazy"></a>` : ''}<div class="mi-aff-text"><strong>${esc(p.title)}</strong><span class="mi-aff-note">${esc(p.note)}</span></div><a class="mi-aff-btn" href="${amazonUrl(p, 'sidebar-kit')}" target="_blank" rel="sponsored nofollow noopener">Amazon</a></li>`).join('')}</ul><p class="mi-aff-foot"><a href="${BOUNTY.prime}" target="_blank" rel="sponsored nofollow noopener">Try Prime free for 30 days</a> for fast shipping. <a href="/mushroom-identifier-book">Compare field guides by region</a>. ${DISCLOSURE}</p></aside>`
 }
 
+/**
+ * Pages where the product picks are the whole point, so nothing else is advertised:
+ * no Prime banner here, and Ezoic ads are off in Ezoic > Ads > Ad restrictions >
+ * Page and placement rules (one URL rule per page). To bring ads back, change both.
+ */
+export const PICKS_ONLY_PAGES = new Set(['mushroom-grow-kit-for-beginners'])
+
 /** Prime free-trial link. The subtag separates the bar from the banners in reports. */
 export function primeUrl(sub: string): string {
   return `${BOUNTY.prime}&ascsubtag=${encodeURIComponent(sub)}`
@@ -173,6 +180,7 @@ function addBanners(html: string, tag: string, slug: string): string {
   const midCard = mid > 0 ? slotCardHtml('mid', slug, tag, html) : ''
   let out = html + slotCardHtml('end', slug, tag, html + midCard)
   if (mid > 0) out = out.slice(0, mid) + midCard + out.slice(mid)
+  if (PICKS_ONLY_PAGES.has(slug)) return out
   const top = primeBannerHtml(`top-${tag}`.slice(0, 40))
   return first > 0 ? out.slice(0, first) + top + out.slice(first) : top + out
 }
