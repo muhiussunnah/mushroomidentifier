@@ -9,7 +9,6 @@ import BlogSidebar from '@/components/blog/BlogSidebar'
 import PrimeBanner from '@/components/blog/PrimeBanner'
 import ChartLinks from '@/components/blog/ChartLinks'
 import BlogComments from '@/components/blog/BlogComments'
-import LiveViewCount from '@/components/blog/LiveViewCount'
 import ViewTracker from '@/components/blog/ViewTracker'
 
 // Re-render every 10 minutes so new chart links appear once their pages go live.
@@ -116,8 +115,7 @@ export default function OmphalotusIlludensPage() {
                 <h1 className="font-playfair text-3xl md:text-5xl font-bold leading-tight mb-4" style={{ color: 'var(--text-primary)' }}>
                   <em>Omphalotus illudens</em> (Jack-o&apos;-Lantern Mushroom)
                 </h1>
-                <AuthorBlock updatedAt="Apr 11, 2026" />
-                <LiveViewCount slug="/omphalotus-illudens" className="mb-2" />
+                <AuthorBlock updatedAt="Apr 11, 2026" slug="/omphalotus-illudens" />
               </div>
 
               {/* ── What is Omphalotus illudens? ── */}

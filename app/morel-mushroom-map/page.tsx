@@ -6,7 +6,6 @@ import PrimeBanner from '@/components/blog/PrimeBanner'
 import ChartLinks from '@/components/blog/ChartLinks'
 import RelatedPosts from '@/components/blog/RelatedPosts'
 import BlogComments from '@/components/blog/BlogComments'
-import LiveViewCount from '@/components/blog/LiveViewCount'
 import ViewTracker from '@/components/blog/ViewTracker'
 import IdentifyBanner from '@/components/blog/IdentifyBanner'
 import MorelMapClient from './MorelMapClient'
@@ -174,8 +173,7 @@ export default function MorelMushroomMapPage() {
                 <h1 className="font-playfair text-3xl md:text-5xl font-bold leading-tight mb-4" style={{ color: 'var(--text-primary)' }}>
                   Morel Mushroom Map {SEASON}: Sightings and Season by State
                 </h1>
-                <AuthorBlock updatedAt="Dec 23, 2026" />
-                <LiveViewCount slug={SLUG} className="mb-2" />
+                <AuthorBlock updatedAt="Dec 23, 2026" slug={SLUG} />
                 <P>
                   <B>Morels show up first in {list(earliest.map((r) => r.s.name))} in mid-March and reach the northern states by late May.</B>{' '}
                   This morel mushroom map plots {fmt(total)} photo records from iNaturalist by state and by week. Across {trend.n} states east of the Rockies, the middle of the season arrives about {trend.daysPerDegree.toFixed(1)} days later for each degree of latitude, which is roughly {Math.round(trend.milesPerDay)} miles a day. Drag the slider, tap your state, then check the newest records in the live feed.

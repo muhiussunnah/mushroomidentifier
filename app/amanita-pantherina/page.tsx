@@ -8,7 +8,6 @@ import AuthorBlock from '@/components/blog/AuthorBlock'
 import BlogSidebar from '@/components/blog/BlogSidebar'
 import PrimeBanner from '@/components/blog/PrimeBanner'
 import BlogComments from '@/components/blog/BlogComments'
-import LiveViewCount from '@/components/blog/LiveViewCount'
 import ViewTracker from '@/components/blog/ViewTracker'
 
 // Re-render every 10 minutes so the date-based banner switches without a deploy.
@@ -114,8 +113,7 @@ export default function AmanitaPantherinaPage() {
                 <h1 className="font-playfair text-3xl md:text-5xl font-bold leading-tight mb-4" style={{ color: 'var(--text-primary)' }}>
                   <em>Amanita pantherina</em>: Identification, Features, Habitat &amp; Safety Guide (Amanita Lookalike Danger)
                 </h1>
-                <AuthorBlock updatedAt="Apr 10, 2026" />
-                <LiveViewCount slug="/amanita-pantherina" className="mb-2" />
+                <AuthorBlock updatedAt="Apr 10, 2026" slug="/amanita-pantherina" />
                 <p className="text-base leading-relaxed" style={{ color: 'var(--text-muted)' }}>
                   <em>Amanita pantherina</em>, commonly known as the Panther Cap, is a toxic Amanita species known for its brown cap with white spots and strong potential for misidentification. It contains psychoactive compounds similar to <em>Amanita muscaria</em>, but is considered more dangerous due to stronger toxicity and unpredictable effects. This mushroom is often mistaken for edible species, making it a major amanita lookalike danger. Accurate identification requires examining cap, gills, stem, ring, volva, and habitat, or using a{' '}
                   <Link href="/" className="hover:underline font-medium" style={{ color: 'var(--accent)' }}>

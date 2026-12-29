@@ -8,7 +8,6 @@ import AuthorBlock from '@/components/blog/AuthorBlock'
 import BlogSidebar from '@/components/blog/BlogSidebar'
 import PrimeBanner from '@/components/blog/PrimeBanner'
 import BlogComments from '@/components/blog/BlogComments'
-import LiveViewCount from '@/components/blog/LiveViewCount'
 import ViewTracker from '@/components/blog/ViewTracker'
 
 // Re-render every 10 minutes so the date-based banner switches without a deploy.
@@ -105,8 +104,7 @@ export default function DestroyingAngelPage() {
             <h1 className="font-playfair text-3xl md:text-5xl font-bold leading-tight mb-4" style={{ color: 'var(--text-primary)' }}>
               <em>Amanita bisporigera</em> (Destroying Angel): Identification, Features, Habitat &amp; Safety Guide
             </h1>
-            <AuthorBlock updatedAt="Mar 31, 2026" />
-            <LiveViewCount slug="/amanita-bisporigera-destroying-angel" className="mb-2" />
+            <AuthorBlock updatedAt="Mar 31, 2026" slug="/amanita-bisporigera-destroying-angel" />
             <p className="text-base leading-relaxed" style={{ color: 'var(--text-muted)' }}>
               <em>Amanita bisporigera</em>, commonly known as the Destroying Angel, is one of the most dangerous
               toxic mushrooms in North America. It contains the same deadly amatoxins found in <a href="/death-cap-mushroom-identification" style={{ color: 'var(--accent)' }} className="hover:underline"><em>Amanita phalloides</em> (Death Cap)</a> and the European <a href="/amanita-virosa-mushroom" style={{ color: 'var(--accent)' }} className="hover:underline"><em>Amanita virosa</em></a>. Because it closely resembles edible white mushrooms, accurate destroying angel

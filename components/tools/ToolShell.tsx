@@ -7,7 +7,6 @@ import PrimeBanner from '@/components/blog/PrimeBanner'
 import ChartLinks from '@/components/blog/ChartLinks'
 import RelatedPosts from '@/components/blog/RelatedPosts'
 import BlogComments from '@/components/blog/BlogComments'
-import LiveViewCount from '@/components/blog/LiveViewCount'
 import ViewTracker from '@/components/blog/ViewTracker'
 
 type Props = {
@@ -56,8 +55,7 @@ export default function ToolShell({ slug, h1, crumb, badges, updated, schema, ch
                 ))}
               </div>
               <h1 className="font-playfair text-3xl md:text-5xl font-bold leading-tight mb-4" style={{ color: 'var(--text-primary)' }}>{h1}</h1>
-              <AuthorBlock updatedAt={updated} />
-              <LiveViewCount slug={slug} className="mb-2" />
+              <AuthorBlock updatedAt={updated} slug={slug} />
               {withMidCard(children, sub)}
               <ChartLinks slug={slug} />
               <PrimeBanner sub={`end-${sub}`} />

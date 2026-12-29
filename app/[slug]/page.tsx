@@ -19,7 +19,6 @@ import { ArrowRight } from 'lucide-react'
 import AuthorBlock from '@/components/blog/AuthorBlock'
 import BlogSidebar, { type TopPick } from '@/components/blog/BlogSidebar'
 import BlogComments from '@/components/blog/BlogComments'
-import LiveViewCount from '@/components/blog/LiveViewCount'
 import ArticleContent from '@/components/blog/ArticleContent'
 import PremiumGate from '@/components/PremiumGate'
 import ViewTracker from '@/components/blog/ViewTracker'
@@ -441,8 +440,7 @@ export default async function DynamicPostPage({
                   {post.title}
                 </h1>
 
-                <AuthorBlock updatedAt={publishedDate} name={post.author_name || undefined} role={post.author_role || undefined} />
-                <LiveViewCount slug={post.slug} className="mb-2" />
+                <AuthorBlock updatedAt={publishedDate} name={post.author_name || undefined} slug={post.slug} />
                 {/* Excerpt + featured-image hero intentionally removed
                     from the individual article page — both were
                     duplicating the article's own opening paragraph and

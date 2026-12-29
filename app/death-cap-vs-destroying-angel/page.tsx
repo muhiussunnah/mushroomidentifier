@@ -9,7 +9,6 @@ import AuthorBlock from '@/components/blog/AuthorBlock'
 import BlogSidebar from '@/components/blog/BlogSidebar'
 import PrimeBanner from '@/components/blog/PrimeBanner'
 import BlogComments from '@/components/blog/BlogComments'
-import LiveViewCount from '@/components/blog/LiveViewCount'
 import ViewTracker from '@/components/blog/ViewTracker'
 import AffiliateBox from '@/components/blog/AffiliateBox'
 
@@ -152,8 +151,7 @@ export default function DeathCapVsDestroyingAngelPage() {
             >
               Death Cap vs Destroying Angel: Key Differences, Identification &amp; Safety Guide
             </h1>
-            <AuthorBlock updatedAt="Mar 31, 2026" />
-            <LiveViewCount slug="/death-cap-vs-destroying-angel" className="mb-2" />
+            <AuthorBlock updatedAt="Mar 31, 2026" slug="/death-cap-vs-destroying-angel" />
             <p className="text-base leading-relaxed" style={{ color: 'var(--text-muted)' }}>
               The difference between the <a href="/death-cap-mushroom-identification" style={{ color: 'var(--accent)' }} className="hover:underline"><strong style={{ color: 'var(--accent)' }}>Death Cap</strong></a> (<em>Amanita phalloides</em>) and the <a href="/amanita-bisporigera-destroying-angel" style={{ color: 'var(--accent)' }} className="hover:underline"><strong style={{ color: 'var(--accent)' }}>Destroying Angel</strong></a> (<em>Amanita bisporigera</em>, <em>Amanita virosa</em>) comes down to cap color, shape, and subtle structural features — but both are among the most deadly toxic mushrooms in the world.
             </p>

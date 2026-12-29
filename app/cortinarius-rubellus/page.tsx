@@ -8,7 +8,6 @@ import AuthorBlock from '@/components/blog/AuthorBlock'
 import BlogSidebar from '@/components/blog/BlogSidebar'
 import PrimeBanner from '@/components/blog/PrimeBanner'
 import BlogComments from '@/components/blog/BlogComments'
-import LiveViewCount from '@/components/blog/LiveViewCount'
 import ViewTracker from '@/components/blog/ViewTracker'
 
 // Re-render every 10 minutes so the date-based banner switches without a deploy.
@@ -97,8 +96,7 @@ export default function CortinariusRubellusPage() {
             <h1 className="font-playfair text-3xl md:text-5xl font-bold leading-tight mb-4" style={{ color: 'var(--text-primary)' }}>
               <em>Cortinarius rubellus</em> (Deadly Cortinarius) &ndash; Identification, Toxicity &amp; Lookalikes
             </h1>
-            <AuthorBlock updatedAt="Apr 11, 2026" />
-            <LiveViewCount slug="/cortinarius-rubellus" className="mb-2" />
+            <AuthorBlock updatedAt="Apr 11, 2026" slug="/cortinarius-rubellus" />
             <p className="text-base leading-relaxed" style={{ color: 'var(--text-muted)' }}>
               <em>Cortinarius rubellus</em>, commonly known as the deadly cortinarius or deadly webcap, is one of
               the most dangerous poisonous mushrooms in the world. It contains orellanine, a toxin that causes

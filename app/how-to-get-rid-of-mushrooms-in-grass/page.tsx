@@ -8,7 +8,6 @@ import AuthorBlock from '@/components/blog/AuthorBlock'
 import BlogSidebar from '@/components/blog/BlogSidebar'
 import PrimeBanner from '@/components/blog/PrimeBanner'
 import BlogComments from '@/components/blog/BlogComments'
-import LiveViewCount from '@/components/blog/LiveViewCount'
 import ViewTracker from '@/components/blog/ViewTracker'
 
 // Re-render every 10 minutes so the date-based banner switches without a deploy.
@@ -199,8 +198,7 @@ export default function MushroomsInGrassPage() {
             <h1 className="font-playfair text-3xl md:text-5xl font-bold leading-tight mb-4" style={{ color: 'var(--text-primary)' }}>
               How Do I Get Rid of Mushrooms in My Grass? (Complete Lawn Guide)
             </h1>
-            <AuthorBlock updatedAt="Apr 4, 2026" />
-            <LiveViewCount slug="/how-to-get-rid-of-mushrooms-in-grass" className="mb-2" />
+            <AuthorBlock updatedAt="Apr 4, 2026" slug="/how-to-get-rid-of-mushrooms-in-grass" />
             <p className="text-base leading-relaxed" style={{ color: 'var(--text-muted)' }}>
               Mushrooms in grass are caused by underground fungal networks called mycelium, which thrive in moist soil rich in organic matter. If you are wondering <a href="/why-are-mushrooms-growing-in-my-yard" className="font-semibold underline underline-offset-2" style={{ color: 'var(--accent)' }}>why mushrooms are growing in your yard</a>, the answer starts underground. To get rid of them effectively, you need to remove visible mushrooms, reduce moisture, improve soil drainage, and eliminate decaying material like roots and thatch. Simply removing mushrooms is not enough—long-term control comes from changing the lawn conditions that allow fungi to grow.
             </p>

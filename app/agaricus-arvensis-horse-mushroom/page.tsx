@@ -8,7 +8,6 @@ import AuthorBlock from '@/components/blog/AuthorBlock'
 import BlogSidebar from '@/components/blog/BlogSidebar'
 import PrimeBanner from '@/components/blog/PrimeBanner'
 import BlogComments from '@/components/blog/BlogComments'
-import LiveViewCount from '@/components/blog/LiveViewCount'
 import ViewTracker from '@/components/blog/ViewTracker'
 
 // Re-render every 10 minutes so the date-based banner switches without a deploy.
@@ -81,8 +80,7 @@ export default function HorseMushroomPage() {
             <h1 className="font-playfair text-3xl md:text-5xl font-bold leading-tight mb-4" style={{ color: 'var(--text-primary)' }}>
               Horse Mushroom (<em>Agaricus arvensis</em>): Identification, Features, Habitat &amp; Safety Guide
             </h1>
-            <AuthorBlock updatedAt="Mar 31, 2026" />
-            <LiveViewCount slug="/agaricus-arvensis-horse-mushroom" className="mb-2" />
+            <AuthorBlock updatedAt="Mar 31, 2026" slug="/agaricus-arvensis-horse-mushroom" />
             <p className="text-base leading-relaxed" style={{ color: 'var(--text-muted)' }}>
               The <strong style={{ color: 'var(--text-primary)' }}>Horse Mushroom (<em>Agaricus arvensis</em>)</strong> is a large, edible mushroom commonly found in grasslands and pastures. It is known for its white cap, pink-to-brown gills, strong anise-like smell, and prominent ring on the stem. While it is considered edible and popular among foragers, it closely resembles toxic look-alikes such as <a href="/agaricus-xanthodermus" style={{ color: 'var(--accent)' }} className="hover:underline"><em>Agaricus xanthodermus</em> (Yellow Stainer)</a>. Correct identification requires examining cap, <a href="/mushroom-parts-explained" style={{ color: 'var(--accent)' }} className="hover:underline">gills, stem, and other mushroom parts</a>, smell, habitat, and growth pattern, which tools like a{' '}
               <Link href="/" style={{ color: 'var(--accent)' }} className="hover:underline">mushroom identifier</Link> can help analyze using AI and image recognition.

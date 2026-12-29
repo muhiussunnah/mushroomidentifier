@@ -6,7 +6,6 @@ import PrimeBanner from '@/components/blog/PrimeBanner'
 import ChartLinks from '@/components/blog/ChartLinks'
 import RelatedPosts from '@/components/blog/RelatedPosts'
 import BlogComments from '@/components/blog/BlogComments'
-import LiveViewCount from '@/components/blog/LiveViewCount'
 import ViewTracker from '@/components/blog/ViewTracker'
 import IdentifyBanner from '@/components/blog/IdentifyBanner'
 import MorelPriceClient from './MorelPriceClient'
@@ -243,8 +242,7 @@ export default function MorelMushroomPricePage() {
                 <h1 className="font-playfair text-3xl md:text-5xl font-bold leading-tight mb-4" style={{ color: 'var(--text-primary)' }}>
                   Morel Mushroom Price per Pound: Price Check and Calculator
                 </h1>
-                <AuthorBlock updatedAt={checkedShort} />
-                <LiveViewCount slug={SLUG} className="mb-2" />
+                <AuthorBlock updatedAt={checkedShort} slug={SLUG} />
                 <P>
                   <B>On {checked}, {lead} at {sellers} US specialty sellers.</B>{' '}
                   We read {prices.retail.length} listings from the sellers&apos; own pages and worked each one out per pound.{local ? ` Dated reports from stores and festival markets put fresh morels at ${span(local)} a pound.` : ''} The calculator below turns any weight into a price range, and every number links to its source.

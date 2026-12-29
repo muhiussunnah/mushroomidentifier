@@ -7,7 +7,6 @@ import RelatedPosts from '@/components/blog/RelatedPosts'
 import AuthorBlock from '@/components/blog/AuthorBlock'
 import BlogSidebar from '@/components/blog/BlogSidebar'
 import PrimeBanner from '@/components/blog/PrimeBanner'
-import LiveViewCount from '@/components/blog/LiveViewCount'
 import ViewTracker from '@/components/blog/ViewTracker'
 import AffiliateBox from '@/components/blog/AffiliateBox'
 
@@ -75,8 +74,7 @@ export default async function MushroomPartsExplainedPage() {
             <h1 className="font-playfair text-3xl md:text-5xl font-bold leading-tight mb-4" style={{ color: 'var(--text-primary)' }}>
               Parts of a Mushroom: Labeled Diagram and What Each Part Does
             </h1>
-            <AuthorBlock updatedAt="Mar 31, 2026" />
-            <LiveViewCount slug="/mushroom-parts-explained" className="mb-2" />
+            <AuthorBlock updatedAt="Mar 31, 2026" slug="/mushroom-parts-explained" />
             <p className="text-base leading-relaxed" style={{ color: 'var(--text-muted)' }}>
               Understanding mushroom anatomy is the foundation of accurate mushroom identification. A mushroom is not the entire organism — it is the visible <strong style={{ color: 'var(--text-primary)' }}>fruiting body</strong> of fungi within the Kingdom Fungi.
             </p>

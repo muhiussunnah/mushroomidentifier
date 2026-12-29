@@ -7,7 +7,6 @@ import AuthorBlock from '@/components/blog/AuthorBlock'
 import BlogSidebar from '@/components/blog/BlogSidebar'
 import PrimeBanner from '@/components/blog/PrimeBanner'
 import BlogComments from '@/components/blog/BlogComments'
-import LiveViewCount from '@/components/blog/LiveViewCount'
 import ViewTracker from '@/components/blog/ViewTracker'
 
 // Re-render every 10 minutes so the date-based banner switches without a deploy.
@@ -144,8 +143,7 @@ export default function LeccinumPage() {
                 <h1 className="font-playfair text-3xl md:text-5xl font-bold leading-tight mb-4" style={{ color: 'var(--text-primary)' }}>
                   Are There Any Deadly Leccinum Mushrooms?
                 </h1>
-                <AuthorBlock updatedAt="Apr 5, 2026" />
-                <LiveViewCount slug="/are-there-any-deadly-leccinum-mushrooms" className="mb-2" />
+                <AuthorBlock updatedAt="Apr 5, 2026" slug="/are-there-any-deadly-leccinum-mushrooms" />
                 <p className="text-base leading-relaxed" style={{ color: 'var(--text-muted)' }}>
                   There are no confirmed deadly species in the genus <em>Leccinum</em>. However, that does not
                   automatically make them safe. Several Leccinum mushrooms have been linked to gastrointestinal

@@ -8,7 +8,6 @@ import AuthorBlock from '@/components/blog/AuthorBlock'
 import BlogSidebar from '@/components/blog/BlogSidebar'
 import PrimeBanner from '@/components/blog/PrimeBanner'
 import BlogComments from '@/components/blog/BlogComments'
-import LiveViewCount from '@/components/blog/LiveViewCount'
 import ViewTracker from '@/components/blog/ViewTracker'
 
 // Re-render every 10 minutes so the date-based banner switches without a deploy.
@@ -121,8 +120,7 @@ export default function AgaricusCampestrisPage() {
                 <h1 className="font-playfair text-3xl md:text-5xl font-bold leading-tight mb-4" style={{ color: 'var(--text-primary)' }}>
                   <em>Agaricus campestris</em> (Meadow Mushroom) &ndash; Identification, Edibility &amp; Lookalikes
                 </h1>
-                <AuthorBlock updatedAt="Apr 11, 2026" />
-                <LiveViewCount slug="/agaricus-campestris" className="mb-2" />
+                <AuthorBlock updatedAt="Apr 11, 2026" slug="/agaricus-campestris" />
               </div>
 
               {/* ── What is Agaricus campestris? ── */}

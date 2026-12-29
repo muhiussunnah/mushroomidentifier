@@ -8,7 +8,6 @@ import AuthorBlock from '@/components/blog/AuthorBlock'
 import BlogSidebar from '@/components/blog/BlogSidebar'
 import PrimeBanner from '@/components/blog/PrimeBanner'
 import BlogComments from '@/components/blog/BlogComments'
-import LiveViewCount from '@/components/blog/LiveViewCount'
 import ViewTracker from '@/components/blog/ViewTracker'
 
 // Re-render every 10 minutes so the date-based banner switches without a deploy.
@@ -97,8 +96,7 @@ export default function LepiotaBrunneoincarnataPage() {
             <h1 className="font-playfair text-3xl md:text-5xl font-bold leading-tight mb-4" style={{ color: 'var(--text-primary)' }}>
               <em>Lepiota brunneoincarnata</em> (Toxic Small White Mushroom) &ndash; Identification, Risks &amp; Lookalikes
             </h1>
-            <AuthorBlock updatedAt="Apr 11, 2026" />
-            <LiveViewCount slug="/lepiota-brunneoincarnata" className="mb-2" />
+            <AuthorBlock updatedAt="Apr 11, 2026" slug="/lepiota-brunneoincarnata" />
             <p className="text-base leading-relaxed" style={{ color: 'var(--text-muted)' }}>
               <em>Lepiota brunneoincarnata</em>, commonly known as a toxic small white mushroom or deadly dapperling,
               is a highly poisonous species responsible for severe and sometimes fatal mushroom poisoning. It belongs

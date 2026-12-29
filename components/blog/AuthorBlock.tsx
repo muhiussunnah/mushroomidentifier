@@ -1,45 +1,40 @@
-import Image from 'next/image'
 import Link from 'next/link'
+import LiveViewCount from './LiveViewCount'
 
 interface AuthorBlockProps {
   updatedAt?: string
   name?: string
-  role?: string
+  /** Page path. When given, the live view count shows before the author. */
+  slug?: string
 }
 
+/** One small line under the title: updated date, views, author. */
 export default function AuthorBlock({
   updatedAt,
   name = 'Mushroom Identifiers Editorial Team',
-  role = 'Field Guides & Mushroom Safety',
+  slug,
 }: AuthorBlockProps = {}) {
+  const dot = <span aria-hidden="true" className="mx-1.5">·</span>
   return (
-    <div
-      className="flex items-center gap-3 my-6 px-4 py-3 rounded-xl"
-      style={{ background: 'var(--accent-bg)', border: '1px solid var(--border-hover)' }}
-    >
-      <div className="flex-shrink-0 rounded-full overflow-hidden" style={{ width: 72, height: 72 }}>
-        <Image
-          src="/author-team.webp"
-          alt="Basket of wild mushrooms in a forest"
-          width={72}
-          height={72}
-          className="w-full h-full object-cover"
-        />
-      </div>
-      <div className="flex-1">
-        <Link href="/editorial-policy" className="font-semibold text-sm leading-tight hover:underline" style={{ color: 'var(--text-primary)' }}>
-          {name}
-        </Link>
-        <p className="text-xs mt-0.5" style={{ color: 'var(--text-muted)' }}>
-          {role}
-        </p>
-      </div>
+    <p className="text-sm leading-6 mb-5" style={{ color: 'var(--text-muted)' }}>
       {updatedAt && (
-        <div className="text-right flex-shrink-0">
-          <p className="text-xs" style={{ color: 'var(--text-faint)' }}>Updated</p>
-          <p className="text-xs font-medium" style={{ color: 'var(--text-muted)' }}>{updatedAt}</p>
-        </div>
+        <>
+          <span className="whitespace-nowrap">
+            Updated on <strong className="font-semibold" style={{ color: 'var(--text-primary)' }}>{updatedAt}</strong>
+          </span>
+          {dot}
+        </>
       )}
-    </div>
+      {slug && (
+        <>
+          <LiveViewCount slug={slug} className="align-middle whitespace-nowrap" />
+          {dot}
+        </>
+      )}
+      {/team$/i.test(name) ? 'By the ' : 'By '}
+      <Link href="/editorial-policy" className="underline underline-offset-2 hover:no-underline" style={{ color: 'var(--text-primary)' }}>
+        {name}
+      </Link>
+    </p>
   )
 }

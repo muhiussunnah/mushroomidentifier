@@ -8,7 +8,6 @@ import AuthorBlock from '@/components/blog/AuthorBlock'
 import BlogSidebar from '@/components/blog/BlogSidebar'
 import PrimeBanner from '@/components/blog/PrimeBanner'
 import BlogComments from '@/components/blog/BlogComments'
-import LiveViewCount from '@/components/blog/LiveViewCount'
 import ViewTracker from '@/components/blog/ViewTracker'
 
 // Re-render every 10 minutes so the date-based banner switches without a deploy.
@@ -177,8 +176,7 @@ export default function AmanitaOcreatePage() {
                 <h1 className="font-playfair text-3xl md:text-5xl font-bold leading-tight mb-4" style={{ color: 'var(--text-primary)' }}>
                   <em>Amanita ocreata</em>: Identification, Features, Habitat &amp; Safety Guide (Toxic Amanita Species)
                 </h1>
-                <AuthorBlock updatedAt="Apr 10, 2026" />
-                <LiveViewCount slug="/amanita-ocreata" className="mb-2" />
+                <AuthorBlock updatedAt="Apr 10, 2026" slug="/amanita-ocreata" />
                 <p className="text-base leading-relaxed" style={{ color: 'var(--text-muted)' }}>
                   <em>Amanita ocreata</em>, commonly known as the Western Destroying Angel, is a highly toxic Amanita
                   species found in North America. It contains deadly amatoxins that can cause severe liver and kidney

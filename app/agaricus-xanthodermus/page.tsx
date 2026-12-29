@@ -8,7 +8,6 @@ import AuthorBlock from '@/components/blog/AuthorBlock'
 import BlogSidebar from '@/components/blog/BlogSidebar'
 import PrimeBanner from '@/components/blog/PrimeBanner'
 import BlogComments from '@/components/blog/BlogComments'
-import LiveViewCount from '@/components/blog/LiveViewCount'
 import ViewTracker from '@/components/blog/ViewTracker'
 
 // Re-render every 10 minutes so the date-based banner switches without a deploy.
@@ -97,8 +96,7 @@ export default function AgaricusXanthodermusPage() {
             <h1 className="font-playfair text-3xl md:text-5xl font-bold leading-tight mb-4" style={{ color: 'var(--text-primary)' }}>
               <em>Agaricus xanthodermus</em> (Yellow Stainer Mushroom) &ndash; Identification, Toxicity &amp; Lookalikes
             </h1>
-            <AuthorBlock updatedAt="Apr 11, 2026" />
-            <LiveViewCount slug="/agaricus-xanthodermus" className="mb-2" />
+            <AuthorBlock updatedAt="Apr 11, 2026" slug="/agaricus-xanthodermus" />
             <p className="text-base leading-relaxed" style={{ color: 'var(--text-muted)' }}>
               <em>Agaricus xanthodermus</em>, commonly called the yellow stainer, is a widespread toxic mushroom
               often mistaken for edible species in the same genus, such as <em>Agaricus bisporus</em>. It is known

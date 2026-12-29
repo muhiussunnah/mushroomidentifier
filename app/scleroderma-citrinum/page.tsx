@@ -8,7 +8,6 @@ import AuthorBlock from '@/components/blog/AuthorBlock'
 import BlogSidebar from '@/components/blog/BlogSidebar'
 import PrimeBanner from '@/components/blog/PrimeBanner'
 import BlogComments from '@/components/blog/BlogComments'
-import LiveViewCount from '@/components/blog/LiveViewCount'
 import ViewTracker from '@/components/blog/ViewTracker'
 
 // Re-render every 10 minutes so the date-based banner switches without a deploy.
@@ -97,8 +96,7 @@ export default function SclerodermaClitrinumPage() {
             <h1 className="font-playfair text-3xl md:text-5xl font-bold leading-tight mb-4" style={{ color: 'var(--text-primary)' }}>
               <em>Scleroderma citrinum</em> (Earthball Mushroom) &ndash; Identification, Toxicity &amp; Lookalikes
             </h1>
-            <AuthorBlock updatedAt="Apr 11, 2026" />
-            <LiveViewCount slug="/scleroderma-citrinum" className="mb-2" />
+            <AuthorBlock updatedAt="Apr 11, 2026" slug="/scleroderma-citrinum" />
             <p className="text-base leading-relaxed" style={{ color: 'var(--text-muted)' }}>
               <em>Scleroderma citrinum</em>, commonly known as the earthball mushroom, is a toxic, puffball-like
               fungus found in woodlands, gardens, and sandy soils across many parts of the world. Unlike true

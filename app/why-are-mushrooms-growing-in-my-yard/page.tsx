@@ -9,7 +9,6 @@ import BlogSidebar from '@/components/blog/BlogSidebar'
 import PrimeBanner from '@/components/blog/PrimeBanner'
 import ChartLinks from '@/components/blog/ChartLinks'
 import BlogComments from '@/components/blog/BlogComments'
-import LiveViewCount from '@/components/blog/LiveViewCount'
 import ViewTracker from '@/components/blog/ViewTracker'
 
 // Re-render every 10 minutes so new chart links appear once their pages go live.
@@ -205,8 +204,7 @@ export default function WhyMushroomsInYardPage() {
             <h1 className="font-playfair text-3xl md:text-5xl font-bold leading-tight mb-4" style={{ color: 'var(--text-primary)' }}>
               Why Are Mushrooms Growing in My Yard? (Expert Investigation Guide)
             </h1>
-            <AuthorBlock updatedAt="Apr 4, 2026" />
-            <LiveViewCount slug="/why-are-mushrooms-growing-in-my-yard" className="mb-2" />
+            <AuthorBlock updatedAt="Apr 4, 2026" slug="/why-are-mushrooms-growing-in-my-yard" />
             <p className="text-base leading-relaxed" style={{ color: 'var(--text-muted)' }}>
               Mushrooms grow in your yard because underground fungi (mycelium) are actively breaking down organic matter in moist, shaded soil. When conditions like high moisture, decaying roots, and low sunlight are present, fungi produce visible mushrooms (fruiting bodies). They are not random—they&apos;re a sign your soil ecosystem is active, but sometimes unbalanced. If you want to take action, see our companion guide on <a href="/how-to-get-rid-of-mushrooms-in-grass" className="font-semibold underline underline-offset-2" style={{ color: 'var(--accent)' }}>how to get rid of mushrooms in grass</a>.
             </p>
