@@ -1008,6 +1008,36 @@ article details[open] summary span:last-child { transform: rotate(45deg); displa
 .mi-grid a.mi-grid-btn:hover { filter: brightness(1.15); }
 @media (max-width: 640px) { .mi-grid ol.mi-grid-list, .rich-content .mi-grid ol.mi-grid-list { grid-template-columns: minmax(0, 1fr); } }
 
+/* ── Remaining picks under the three cards: one compact row each, the whole row is the link ── */
+.mi-grid ol.mi-rows, .rich-content .mi-grid ol.mi-rows { list-style: none; margin: 16px 0 0; padding: 0; border: 1px solid var(--border); border-radius: 12px; background: var(--bg-card); overflow: hidden; }
+.mi-grid li.mi-rows-item, .rich-content .mi-grid li.mi-rows-item { margin: 0; padding: 0; line-height: 1.35; }
+.mi-grid li.mi-rows-item + li.mi-rows-item { border-top: 1px solid var(--border); }
+.mi-grid li.mi-rows-item::marker { content: none; }
+.mi-grid a.mi-row, .rich-content .mi-grid a.mi-row { display: grid; grid-template-columns: 24px 88px minmax(0, 1fr) auto; align-items: center; gap: 14px; padding: 10px 14px; text-decoration: none !important; transition: background 0.15s ease; }
+.mi-row .mi-row-rank, .rich-content .mi-row .mi-row-rank { display: inline-flex; align-items: center; justify-content: center; width: 24px; height: 24px; border-radius: 50%; background: #1c3829; color: #fff !important; font-size: 12px !important; font-weight: 700 !important; }
+.mi-row-img { display: flex; align-items: center; justify-content: center; width: 88px; height: 66px; border-radius: 8px; background: #fff; overflow: hidden; }
+.mi-row-img img, .rich-content .mi-row-img img { max-width: 100% !important; max-height: 100% !important; width: auto !important; height: auto !important; object-fit: contain; margin: 0 !important; border: 0 !important; border-radius: 0 !important; box-shadow: none !important; }
+.mi-row-text { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+.mi-row .mi-row-name, .rich-content .mi-row .mi-row-name { color: var(--text-primary) !important; font-size: 15px !important; font-weight: 700 !important; line-height: 1.3 !important; text-decoration: underline; text-underline-offset: 2px; }
+.mi-row .mi-row-by, .mi-row .mi-row-score, .rich-content .mi-row .mi-row-by, .rich-content .mi-row .mi-row-score { color: var(--text-muted) !important; font-size: 13px !important; line-height: 1.35 !important; }
+.mi-row .mi-row-short { display: none; }
+.mi-row .mi-row-btn, .rich-content .mi-row .mi-row-btn { padding: 9px 16px; border-radius: 8px; background: #1c3829; color: #fff !important; font-size: 14px !important; font-weight: 700 !important; line-height: 1.2 !important; white-space: nowrap; transition: background 0.15s ease; }
+.mi-grid a.mi-row:hover, .rich-content .mi-grid a.mi-row:hover { background: rgba(21, 107, 40, 0.08); }
+.mi-grid a.mi-row:hover .mi-row-btn { background: #156b28; }
+.mi-grid a.mi-row:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+.mi-grid .mi-rows-foot, .rich-content .mi-grid .mi-rows-foot { display: block; margin-top: 8px; color: var(--text-muted) !important; font-size: 11.5px !important; line-height: 1.5 !important; }
+@media (max-width: 640px) {
+  .mi-grid a.mi-row, .rich-content .mi-grid a.mi-row { position: relative; grid-template-columns: 76px minmax(0, 1fr) auto; gap: 10px; padding: 10px; }
+  .mi-row .mi-row-rank, .rich-content .mi-row .mi-row-rank { position: absolute; top: 5px; left: 5px; width: 20px; height: 20px; font-size: 11px !important; }
+  .mi-row-img { width: 76px; height: 62px; }
+  .mi-row .mi-row-name, .rich-content .mi-row .mi-row-name { font-size: 14px !important; }
+  .mi-row .mi-row-by, .rich-content .mi-row .mi-row-by { font-size: 12.5px !important; }
+  .mi-row .mi-row-name:not(.mi-row-short), .mi-row .mi-row-score { display: none; }
+  .mi-row .mi-row-short { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; }
+  .mi-row .mi-row-btn, .rich-content .mi-row .mi-row-btn { padding: 8px 10px; font-size: 13px !important; }
+}
+@media (prefers-reduced-motion: reduce) { .mi-grid a.mi-row, .mi-row .mi-row-btn { transition: none; } }
+
 /* ── Sidebar "Our top picks" list on roundups ── */
 .mi-toplist { padding: 14px; border: 1px solid var(--border); border-radius: 14px; background: var(--bg-card); max-height: calc(100vh - 120px); overflow-y: auto; }
 .mi-toplist-title { margin: 0 0 12px; color: var(--text-primary); font-size: 15px; font-weight: 700; }

@@ -167,6 +167,46 @@ export function picksGridHtml(context: AffiliateContext, slug = ''): string {
 }
 
 /**
+ * Roundups show three cards after the intro. This adds every other reviewed product as a
+ * compact row under them, so the whole list is on the first screens. Name, "Best for"
+ * line, score and link are read from each product's own box further down the page (the
+ * `entry-` links), so the rows can never disagree with the review. Phones show the short
+ * name from the sidebar list where there is one. The subtag of a row starts with `rows-`.
+ */
+export function addPickRows(html: string): string {
+  const data = html.match(/<!--MI-PICKS:(\[[\s\S]*?\])-->/)
+  const gridAt = html.indexOf('<aside class="mi-grid">')
+  if (!data || gridAt < 0 || html.includes('mi-rows-foot')) return html
+  const asinOf = (text = '') => text.match(/\/dp\/([A-Z0-9]{10})/)?.[1] || ''
+  const short = new Map<string, string>()
+  try {
+    for (const p of JSON.parse(data[1]) as { n: string; u: string }[]) short.set(asinOf(p.u), p.n)
+  } catch {
+    return html
+  }
+  const gridEnd = html.indexOf('</aside>', gridAt)
+  const cards = html.slice(gridAt, gridEnd).match(/<li class="mi-grid-item">[\s\S]*?<\/li>/g) || []
+  const seen = new Set(cards.map(asinOf))
+  const rows: string[] = []
+  for (const box of html.slice(gridEnd).match(/<aside class="mi-aff">[\s\S]*?<\/aside>/g) || []) {
+    const pick = (re: RegExp) => box.match(re)?.[1] || ''
+    const asin = asinOf(box)
+    const href = pick(/href="([^"]*ascsubtag=entry-[^"]*)"/).replace('ascsubtag=entry-', 'ascsubtag=rows-')
+    const name = pick(/<strong>([\s\S]*?)<\/strong>/)
+    const image = pick(/<img src="([^"]+)"/)
+    if (!asin || seen.has(asin) || !href || !name || !image) continue
+    seen.add(asin)
+    const by = pick(/mi-aff-by">([\s\S]*?)<\/span>/)
+    const score = pick(/mi-aff-note">Our score: ([\d.]+)\/10/)
+    const small = short.has(asin) ? esc(short.get(asin) as string) : name
+    rows.push(`<li class="mi-rows-item"><a class="mi-row" href="${href}" target="_blank" rel="sponsored nofollow noopener"><span class="mi-row-rank">${cards.length + rows.length + 1}</span><span class="mi-row-img"><img src="${image}" alt="" width="88" height="66" loading="lazy"></span><span class="mi-row-text"><span class="mi-row-name">${name}</span><span class="mi-row-name mi-row-short">${small}</span><span class="mi-row-by">${by}${score ? `<span class="mi-row-score"> · Our score ${score}/10</span>` : ''}</span></span><span class="mi-row-btn">Check it</span></a></li>`)
+  }
+  const list = rows.length ? `<ol class="mi-rows" start="${cards.length + 1}">${rows.join('')}</ol>` : ''
+  const foot = '<span class="mi-rows-foot">As an Amazon Associate, we earn from qualifying purchases. Gear pictures show the product type.</span>'
+  return html.slice(0, gridEnd) + list + foot + html.slice(gridEnd)
+}
+
+/**
  * Prime banner after the intro, then two product cards matched to the page: before
  * the section nearest the middle, and at the end. The subtag shows which place earns.
  */
@@ -193,6 +233,7 @@ function addBanners(html: string, tag: string, slug: string): string {
  */
 export function injectAffiliateBoxes(html: string, context: AffiliateContext, slug = ''): string {
   if (!html) return html
+  html = addPickRows(html)
   const hasGrid = html.includes('class="mi-grid')
   const handPlaced = hasGrid || html.includes('class="mi-aff')
   const tag = context.replace(/[^a-z0-9-]/gi, '')
