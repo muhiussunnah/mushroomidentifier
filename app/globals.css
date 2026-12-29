@@ -968,6 +968,27 @@ article details[open] summary span:last-child { transform: rotate(45deg); displa
   .mi-prime a.mi-prime-btn, .rich-content .mi-prime a.mi-prime-btn { flex: 1 0 calc(100% - 24px); margin: 0 12px 12px; text-align: center; }
 }
 
+/* ── Page-matched product cards (middle and end of the article): the whole tile is the link ── */
+.mi-slot, .rich-content .mi-slot { display: block; margin: 28px 0; padding: 18px; border: 1px solid var(--border); border-radius: 16px; background: var(--bg-card); }
+.mi-slot .mi-slot-title, .rich-content .mi-slot .mi-slot-title { display: block; margin: 0 0 12px; color: var(--text-primary) !important; font-size: 17px !important; font-weight: 700 !important; line-height: 1.3 !important; }
+.mi-slot-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.mi-slot a.mi-slot-card, .rich-content .mi-slot a.mi-slot-card { display: grid; grid-template-columns: 104px minmax(0, 1fr); grid-template-rows: 1fr auto; gap: 12px 14px; padding: 12px; border: 1px solid var(--border); border-radius: 12px; background: var(--bg-card); text-decoration: none !important; transition: border-color 0.18s ease, box-shadow 0.18s ease, transform 0.18s ease; }
+.mi-slot-img { display: flex; align-items: center; justify-content: center; width: 104px; height: 104px; border-radius: 8px; background: #fff; overflow: hidden; }
+.mi-slot-img img, .rich-content .mi-slot-img img { max-width: 100% !important; max-height: 100% !important; width: auto !important; height: auto !important; object-fit: contain; margin: 0 !important; border: 0 !important; border-radius: 0 !important; box-shadow: none !important; transition: transform 0.25s ease; }
+.mi-slot-gear img, .rich-content .mi-slot-gear img { width: 100% !important; height: 100% !important; object-fit: cover; }
+.mi-slot-text { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+.mi-slot .mi-slot-name, .rich-content .mi-slot .mi-slot-name { color: var(--text-primary) !important; font-size: 15px !important; font-weight: 700 !important; line-height: 1.3 !important; }
+.mi-slot .mi-slot-by, .rich-content .mi-slot .mi-slot-by { color: var(--text-muted) !important; font-size: 12px !important; font-weight: 600 !important; line-height: 1.35 !important; }
+.mi-slot .mi-slot-note, .rich-content .mi-slot .mi-slot-note { color: var(--text-muted) !important; font-size: 13px !important; font-weight: 400 !important; line-height: 1.45 !important; }
+.mi-slot .mi-slot-btn, .rich-content .mi-slot .mi-slot-btn { grid-column: 1 / -1; display: block; padding: 10px 12px; border-radius: 8px; background: #156b28; color: #fff !important; font-size: 14px !important; font-weight: 700 !important; line-height: 1.2 !important; text-align: center; transition: background 0.18s ease; }
+.mi-slot a.mi-slot-card:hover, .rich-content .mi-slot a.mi-slot-card:hover { border-color: #156b28; box-shadow: 0 8px 20px var(--shadow); transform: translateY(-2px); }
+.mi-slot a.mi-slot-card:hover .mi-slot-img img { transform: scale(1.05); }
+.mi-slot a.mi-slot-card:hover .mi-slot-btn { background: #0f4f1d; }
+.mi-slot a.mi-slot-card:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.mi-slot .mi-slot-foot, .rich-content .mi-slot .mi-slot-foot { display: block; margin-top: 10px; color: var(--text-muted) !important; font-size: 11.5px !important; line-height: 1.5 !important; }
+@media (max-width: 720px) { .mi-slot, .rich-content .mi-slot { padding: 14px; } .mi-slot-row { grid-template-columns: minmax(0, 1fr); gap: 12px; } .mi-slot a.mi-slot-card, .rich-content .mi-slot a.mi-slot-card { grid-template-columns: 84px minmax(0, 1fr); } .mi-slot-img { width: 84px; height: 84px; } }
+@media (prefers-reduced-motion: reduce) { .mi-slot a.mi-slot-card, .mi-slot-img img { transition: none; } .mi-slot a.mi-slot-card:hover, .mi-slot a.mi-slot-card:hover .mi-slot-img img { transform: none; } }
+
 /* ── Our picks at a glance: three cards after the intro ── */
 .mi-grid, .rich-content .mi-grid { margin: 26px 0 8px; }
 .rich-content .mi-grid .mi-grid-title, .mi-grid-title { margin: 0 0 14px; color: var(--text-primary) !important; font-size: 20px !important; font-weight: 700 !important; }

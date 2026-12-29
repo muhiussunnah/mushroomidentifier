@@ -1,6 +1,8 @@
+import { Children, isValidElement } from 'react'
 import Link from 'next/link'
 import AuthorBlock from '@/components/blog/AuthorBlock'
 import BlogSidebar from '@/components/blog/BlogSidebar'
+import { affiliateContextFor } from '@/lib/affiliate'
 import PrimeBanner from '@/components/blog/PrimeBanner'
 import ChartLinks from '@/components/blog/ChartLinks'
 import RelatedPosts from '@/components/blog/RelatedPosts'
@@ -17,6 +19,18 @@ type Props = {
   updated: string
   schema: object
   children: React.ReactNode
+}
+
+/**
+ * Tool pages only had products in the last block. This adds the middle card one
+ * section after the top banner, unless the page already places its own.
+ */
+function withMidCard(children: React.ReactNode, sub: string): React.ReactNode {
+  const parts = Children.toArray(children)
+  const banner = (place: string) => parts.findIndex((c) => isValidElement<{ sub?: string }>(c) && c.type === PrimeBanner && c.props.sub?.startsWith(`${place}-`))
+  const top = banner('top')
+  if (top < 0 || banner('mid') >= 0 || top + 2 >= parts.length) return children
+  return [...parts.slice(0, top + 2), <PrimeBanner key="mid-card" sub={`mid-${sub}`} />, ...parts.slice(top + 2)]
 }
 
 /** Frame every tool and data page shares: breadcrumb, badges, title, author box, then the page, then the usual article footer blocks. */
@@ -44,14 +58,14 @@ export default function ToolShell({ slug, h1, crumb, badges, updated, schema, ch
               <h1 className="font-playfair text-3xl md:text-5xl font-bold leading-tight mb-4" style={{ color: 'var(--text-primary)' }}>{h1}</h1>
               <AuthorBlock updatedAt={updated} />
               <LiveViewCount slug={slug} className="mb-2" />
-              {children}
+              {withMidCard(children, sub)}
               <ChartLinks slug={slug} />
               <PrimeBanner sub={`end-${sub}`} />
               <RelatedPosts currentSlug={slug} />
               <ViewTracker slug={slug} />
               <BlogComments slug={slug} />
             </article>
-            <BlogSidebar />
+            <BlogSidebar affiliateContext={affiliateContextFor(slug)} />
           </div>
         </div>
       </div>

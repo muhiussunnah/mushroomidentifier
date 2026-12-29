@@ -65,7 +65,7 @@ export default function FarmsPage({ slug }: { slug: string }) {
           <li><B>Ask about used blocks.</B> Spent grow blocks make good garden mulch.</li>
           <li><B>Allergies or asthma?</B> Tell the farm. Grow rooms are full of spores.</li>
         </Bullets>
-        <P>Heading to the mushroom capital? Read our guide to <A href="/mushroom-farms-in-kennett-square-pa">mushroom farms in Kennett Square, PA</A>.</P>
+        <P>Heading to the mushroom capital? Read our guide to <A href="/mushroom-farms-in-kennett-square-pa">mushroom farms in Kennett Square, PA</A>. No farm nearby? Compare the <A href="/mushroom-grow-kits">best mushroom growing kits</A>.</P>
       </Section>
       <Section>
         <H2 id="method">How Was the List Made?</H2>

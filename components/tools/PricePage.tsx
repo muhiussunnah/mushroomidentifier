@@ -103,6 +103,13 @@ const Listing = ({ kind, form }: { kind: string; form: Form }) => (
   </Table>
 )
 
+/** Prices with a grow kit guide of their own. */
+const KITS: [string, string, string][] = [
+  ['lions-mane', '/lions-mane-mushroom-grow-kit', 'lion’s mane mushroom grow kit guide'],
+  ['shiitake', '/shiitake-mushroom-grow-kit', 'shiitake mushroom grow kit guide'],
+  ['oyster', '/oyster-mushroom-grow-kit', 'oyster mushroom grow kit guide'],
+]
+
 export default function PricePage({ topic, slug }: { topic: Topic; slug: string }) {
   const d = build(topic, slug)
   const { t, sum } = d
@@ -115,6 +122,7 @@ export default function PricePage({ topic, slug }: { topic: Topic; slug: string 
   const label = (k: string, f: Form) => `${KIND[k].name}, ${f}`
   const single = sum.filter((x) => x.r.sellers === 1)
 
+  const kit = KITS.find(([word]) => slug.includes(word))
   return (
     <ToolShell slug={slug} h1={d.title} crumb={t.crumb} badges={['Price Check', `Checked ${shortDate(priceData.checked)}`]} updated={shortDate(priceData.checked)} schema={schema}>
       <P><B>{d.lead}</B> We read {d.rows.length} listed prices from {d.sellers} sellers&apos; own pages and worked each one out per ounce and per pound. The calculator turns any weight into a price range.</P>
@@ -204,7 +212,7 @@ export default function PricePage({ topic, slug }: { topic: Topic; slug: string 
         </Section>
       )}
 
-      <PrimeBanner sub={`mid-${slug.slice(1)}`} />
+      {kit && <P>Eat them often? You can grow your own. See our <A href={kit[1]}>{kit[2]}</A>.</P>}
 
       <Section>
         <H2 id="method">How Was This Price Check Done?</H2>

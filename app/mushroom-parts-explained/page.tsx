@@ -181,6 +181,7 @@ export default async function MushroomPartsExplainedPage() {
 
           <Divider />
 
+          <PrimeBanner sub="high-mushroom-parts-explained" />
           {/* ── SECTION 3: Cap ── */}
           <Section>
             <H2>Mushroom Cap (Pileus): Shape, Surface Texture, and Identification Features</H2>

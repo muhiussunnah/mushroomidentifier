@@ -68,7 +68,7 @@ export default function LogsPage({ slug }: { slug: string }) {
       <Section>
         <H2 id="plugs">Plug Spawn or Sawdust Spawn?</H2>
         <Table head={['', 'Plugs', 'Sawdust']}>{[['Best for', 'A few logs', '20 logs or more'], ['Tool', 'Hammer', 'Brass inoculation tool'], ['First shiitake', '12 to 24 months', '9 to 12 months'], ['How much', '40 to 50 per log', 'One 5 lb bag for 20 to 25 logs'], ['Drill bit', '5/16 inch', '7/16 inch']].map((r) => (<Row key={r[0]}><td className={td} style={strong}>{r[0]}</td><td className={td}>{r[1]}</td><td className={td}>{r[2]}</td></Row>))}</Table>
-        <P>Growing indoors on blocks instead? The <To slug="/mushroom-growing-temperature-chart">mushroom growing temperature chart</To> shows which kinds suit your room.</P>
+        <P>Growing indoors on blocks instead? The <To slug="/mushroom-growing-temperature-chart">mushroom growing temperature chart</To> shows which kinds suit your room, and our <A href="/mushroom-grow-kits">mushroom growing kit list</A> covers ready blocks.</P>
       </Section>
       <Section>
         <H2 id="method">Sources</H2>

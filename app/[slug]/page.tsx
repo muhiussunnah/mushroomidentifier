@@ -233,7 +233,7 @@ export default async function DynamicPostPage({
   const affCtx = affiliateContextFor(post.slug, post.category)
   const growGuides = affCtx === 'grow' ? await getGrowGuides(post.slug) : []
   const chartLinks = await getChartLinks(post.slug)
-  const articleHtml = addChartLinks(addGrowGuides(injectAffiliateBoxes(processedContent, affCtx), growGuides), chartLinks)
+  const articleHtml = addChartLinks(addGrowGuides(injectAffiliateBoxes(processedContent, affCtx, post.slug), growGuides), chartLinks)
   // Roundups carry their pick list in a comment for the sticky sidebar list.
   let topPicks: TopPick[] | undefined
   try {

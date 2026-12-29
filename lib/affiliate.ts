@@ -9,9 +9,10 @@
  * disclosure line on every box.
  */
 
-export const AMAZON_TAG = 'mushroomidentifiers-20'
+import { AMAZON_TAG, BOOKS, GEAR, amazonUrl, esc, type Product } from '@/lib/affiliate-products'
+import { introItems, slotCardHtml, type SlotPlace } from '@/lib/affiliate-slots'
 
-export type Product = { title: string; by: string; note: string; dp?: string; search?: string; image?: string }
+export { amazonUrl, type Product }
 
 export type AffiliateContext =
   | 'psychedelic'
@@ -19,6 +20,7 @@ export type AffiliateContext =
   | 'midwest'
   | 'pnw'
   | 'rockies'
+  | 'west'
   | 'southeast'
   | 'wood'
   | 'edible'
@@ -31,38 +33,6 @@ export type AffiliateContext =
   | 'confirm'
   | 'default'
 
-const BOOKS = {
-  stamets: { title: 'Psilocybin Mushrooms of the World', by: 'Paul Stamets', note: 'The standard identification key for this group, with the spore print and bruising checks this guide describes.', dp: '0898158397', image: '/affiliate/stamets.webp' },
-  demystified: { title: 'Mushrooms Demystified', by: 'David Arora', note: 'The big reference key for North America. Heavy, but it settles arguments the pocket guides cannot.', dp: '0898151694', image: '/affiliate/demystified.webp' },
-  rain: { title: 'All That the Rain Promises and More', by: 'David Arora', note: 'The pocket guide for western mushrooms, small enough to carry.', dp: '0898153883', image: '/affiliate/rain.webp' },
-  audubon: { title: 'National Audubon Society Field Guide to North American Mushrooms', by: 'Gary Lincoff', note: 'Photo guide covering the whole continent. The best first book for a beginner.', dp: '0394519922', image: '/affiliate/audubon.webp' },
-  upperMidwest: { title: 'Mushrooms of the Upper Midwest', by: 'Teresa Marrone and Kathy Yerich', note: 'Simple photo guide to the common species of Minnesota, Wisconsin, Michigan and Iowa.', dp: '1591934176', image: '/affiliate/upperMidwest.webp' },
-  midwest: { title: 'Mushrooms of the Midwest', by: 'Michael Kuo and Andrew Methven', note: 'Deeper regional guide to Midwest species.', dp: '0252079760', image: '/affiliate/midwest.webp' },
-  northeast: { title: 'Mushrooms of the Northeast', by: 'Teresa Marrone and Walt Sturgeon', note: 'Simple photo guide to the common species from Pennsylvania to Maine.', dp: '1591935911', image: '/affiliate/northeast.webp' },
-  baroni: { title: 'Mushrooms of the Northeastern United States and Eastern Canada', by: 'Timothy Baroni', note: 'Timber Press field guide with full descriptions and look-alikes.', dp: '1604696346', image: '/affiliate/baroni.webp' },
-  pnw: { title: 'Mushrooms of the Pacific Northwest, Revised Edition', by: 'Steve Trudell', note: 'Timber Press field guide for Washington, Oregon, Idaho and British Columbia.', dp: '1643260863', image: '/affiliate/pnw.webp' },
-  rockies: { title: 'Mushrooms of the Rocky Mountain Region', by: 'Vera Stucky Evenson', note: 'Timber Press field guide for Colorado, Utah, New Mexico and the mountain West.', dp: '1604695765', image: '/affiliate/rockies.webp' },
-  southeast: { title: 'Mushrooms of the Southeast', by: 'Todd Elliott and Steven Stephenson', note: 'Timber Press field guide for Georgia, the Carolinas and the Gulf states.', dp: '160469730X', image: '/affiliate/southeast.webp' },
-} satisfies Record<string, Product>
-
-const GEAR = {
-  loupe: { title: '10x jeweler’s loupe', by: 'Glass 10x hand lens', note: 'Lets you see gill edges, pore size and surface hairs that separate look-alikes.', dp: 'B018V46B4A', image: '/affiliate/loupe.webp' },
-  knife: { title: 'Opinel No. 08 mushroom knife', by: 'Curved stainless blade with a boar-bristle brush', note: 'Cuts cleanly and brushes soil off caps so you can see the base and the ring.', dp: 'B000KIMSG6', image: '/affiliate/knife.webp' },
-  bag: { title: 'Foldable mesh foraging bag', by: 'Mesh, not plastic', note: 'Keeps finds dry and lets spores fall as you walk. Plastic bags turn mushrooms to mush.', dp: 'B0FPF1J14D', image: '/affiliate/bag.webp' },
-  dehydrator: { title: 'Food dehydrator', by: 'Any tray dehydrator with a thermostat', note: 'The simplest way to store a good find. Dried mushrooms keep for a year.', search: 'food dehydrator', image: '/affiliate/dehydrator.webp' },
-  oysterKit: { title: 'Oyster mushroom grow kit', by: 'Countertop kit', note: 'Grow the real thing at home and learn its gills and smell before you forage it.', search: 'oyster mushroom grow kit', image: '/affiliate/oysterKit.webp' },
-  lionsManeKit: { title: 'Lion’s mane grow kit', by: 'Countertop kit', note: 'A safe way to know this species by sight before you look for it on trees.', search: 'lions mane mushroom grow kit', image: '/affiliate/lionsManeKit.webp' },
-  bttrOyster: { title: 'Back to the Roots Organic Oyster Mushroom Grow Kit', by: 'Back to the Roots', note: 'Organic countertop kit. Open it, mist it daily, and the listing promises oyster mushrooms in about 10 days.', dp: 'B00CD0KZ78', image: '/affiliate/oysterKit.webp' },
-  nsBlueOyster: { title: 'North Spore Blue Oyster Mushroom Grow Kit, 4 lb', by: 'North Spore', note: 'Larger 4 lb kit with a spray bottle. The listing gives 0.5 to 1.5 lb on the first harvest, with more flushes after.', dp: 'B076VWP33D', image: '/affiliate/blueKit.webp' },
-  goldenOyster: { title: 'Organic 4 lb Golden Oyster Mushroom Growing Kit', by: 'Double-sided fruiting kit', note: 'Golden oysters grow in warm rooms and fruit from two sides of the block, per the listing.', dp: 'B0F3JLNN8X', image: '/affiliate/goldKit.webp' },
-  inbloomLions: { title: 'inbloom Lion’s Mane Mushroom Growing Kit, 4 lb', by: 'inbloom', note: 'A 4 lb kit with a spray bottle for growing lion’s mane on the counter.', dp: 'B0HFSF6HCK', image: '/affiliate/lionsManeKit.webp' },
-  cosori5ss: { title: 'Cosori 5-Tray Stainless Steel Food Dehydrator', by: 'Cosori', note: '3.1 sq ft of drying space on stainless trays. One of the most-reviewed dehydrators on Amazon.', dp: 'B0CHRWLM5Z', image: '/affiliate/dehydrator.webp' },
-  cosori10: { title: 'Cosori 10-Tray Stainless Steel Food Dehydrator', by: 'Cosori', note: '7.4 sq ft of drying space for a large harvest or a full season of mushrooms.', dp: 'B0H3PDPV1L', image: '/affiliate/dehydrator.webp' },
-  cosoriBudget: { title: 'Cosori 5-Tray BPA-Free Food Dehydrator', by: 'Cosori', note: 'Lower-cost model with temperature control up to 165 F. Enough for a few baskets of mushrooms.', dp: 'B09GFVL7QX', image: '/affiliate/dehydrator.webp' },
-  prestoCanner: { title: 'Presto 23-Quart Pressure Canner and Cooker', by: 'Presto', note: 'The kind of pressure canner that National Center for Home Food Preservation guidance calls for when canning mushrooms.', dp: 'B0000BYCFU', image: '/affiliate/canner.webp' },
-  microscope: { title: 'AmScope 40X-1000X Compound Microscope', by: 'AmScope', note: 'Magnifies enough to see spores. Some look-alikes can only be separated under a microscope.', dp: 'B00AM5XB5O', image: '/affiliate/microscope.webp' },
-} satisfies Record<string, Product>
-
 type Box = { eyebrow: string; heading: string; items: Product[] }
 
 const BOXES: Record<AffiliateContext, Box> = {
@@ -71,6 +41,7 @@ const BOXES: Record<AffiliateContext, Box> = {
   midwest: { eyebrow: 'Field guides for this region', heading: 'Books that cover these species', items: [BOOKS.upperMidwest, BOOKS.midwest, GEAR.knife] },
   pnw: { eyebrow: 'Field guides for this region', heading: 'Books that cover these species', items: [BOOKS.pnw, BOOKS.rain, GEAR.knife] },
   rockies: { eyebrow: 'Field guides for this region', heading: 'Books that cover these species', items: [BOOKS.rockies, BOOKS.rain, GEAR.knife] },
+  west: { eyebrow: 'Field guides for this region', heading: 'Books that cover these species', items: [BOOKS.rain, BOOKS.demystified, GEAR.knife] },
   southeast: { eyebrow: 'Field guides for this region', heading: 'Books that cover these species', items: [BOOKS.southeast, BOOKS.audubon, GEAR.knife] },
   wood: { eyebrow: 'Gear for wood-growing species', heading: 'Tools that make this identification easier', items: [GEAR.loupe, GEAR.oysterKit, GEAR.dehydrator] },
   edible: { eyebrow: 'Foraging kit', heading: 'What experienced foragers carry', items: [GEAR.knife, GEAR.bag, BOOKS.audubon] },
@@ -84,13 +55,17 @@ const BOXES: Record<AffiliateContext, Box> = {
   default: { eyebrow: 'Forager’s kit', heading: 'Books and tools for identification', items: [BOOKS.audubon, GEAR.loupe, GEAR.knife] },
 }
 
+/** States follow the area each book says it covers. Texas is in none of them, so it keeps the general picks. */
 const REGION: Array<[RegExp, AffiliateContext]> = [
-  [/-in-(pa|maryland|michigan-?north|new-york|new-jersey|ohio)$/, 'northeast'],
-  [/-in-(michigan|minnesota|wisconsin|illinois|indiana|iowa|missouri)$|poisonous-mushrooms-iowa/, 'midwest'],
-  [/pacific-northwest|-in-(alaska|washington|oregon)|washington-state/, 'pnw'],
-  [/-in-(utah|new-mexico|colorado|idaho|montana)/, 'rockies'],
-  [/-in-(georgia|florida|texas|north-carolina|south-carolina|alabama|tennessee)/, 'southeast'],
+  [/-(pa|pennsylvania|new-york|new-jersey|ohio|massachusetts|connecticut|maine|vermont|new-hampshire|delaware)$/, 'northeast'],
+  [/-(michigan|minnesota|wisconsin|illinois|indiana|iowa|missouri)$|poisonous-mushrooms-iowa/, 'midwest'],
+  [/pacific-northwest|-(alaska|washington|oregon)$|washington-state/, 'pnw'],
+  [/-(utah|new-mexico|colorado|idaho|montana|wyoming)$/, 'rockies'],
+  [/-(georgia|florida|north-carolina|south-carolina|alabama|tennessee|virginia|kentucky|louisiana|arkansas|mississippi|maryland)$/, 'southeast'],
+  [/-california$/, 'west'],
 ]
+
+const regionFor = (slug: string): AffiliateContext | undefined => REGION.find(([re]) => re.test(slug))?.[1]
 
 export function affiliateContextFor(slug: string, category?: string | null): AffiliateContext {
   const s = slug.replace(/^\//, '').toLowerCase()
@@ -100,18 +75,13 @@ export function affiliateContextFor(slug: string, category?: string | null): Aff
   if (/dry-mushrooms|dehydrat|preserv|freeze-dr|store-mushrooms/.test(s)) return 'preserve'
   if (/microscope|spore-print|spores-under/.test(s)) return 'scope'
   if (/psychedelic|psilocyb/.test(s)) return 'psychedelic'
-  for (const [re, ctx] of REGION) if (re.test(s)) return ctx
+  const region = regionFor(s)
+  if (region) return region
   if (/tree|turkey|trametes|oyster|pleurotus|hericium|lions-mane|reishi|ganoderma|chaga|inonotus|laetiporus|lentinus|hypholoma|galerina|honey-mushroom|stinkhorn/.test(s)) return 'wood'
   if (/chanterelle|cantharellus|boletus|morchella|morel|puffball|inky-cap|agaricus-campestris|agaricus-arvensis|edible|wild-mushroom|how-to-identify|photograph|parts-explained|gills/.test(s)) return 'edible'
   if (/death-cap|amanita|poison|toxic|dog-ate|white-poisonous|small-brown|gyromitra|cortinarius|lepiota|chlorophyllum|omphalotus|scleroderma|can-two|deadly|safely/.test(s)) return 'safety'
   if (category === 'Safety') return 'safety'
   return 'default'
-}
-
-export function amazonUrl(p: Product, subtag: string): string {
-  const base = p.dp ? `https://www.amazon.com/dp/${p.dp}` : `https://www.amazon.com/s?k=${encodeURIComponent(p.search || p.title)}`
-  const sep = base.includes('?') ? '&' : '?'
-  return `${base}${sep}tag=${AMAZON_TAG}&linkCode=ll2&ascsubtag=${encodeURIComponent(subtag)}`
 }
 
 export const BOUNTY = {
@@ -120,7 +90,6 @@ export const BOUNTY = {
   kindleUnlimited: `https://www.amazon.com/kindle-dbs/hz/signup?tag=${AMAZON_TAG}`,
 }
 
-const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;')
 const DISCLOSURE = 'As an Amazon Associate, Mushroom Identifiers earns from qualifying purchases. Prices and availability are shown on Amazon. Gear pictures are illustrations of the product type; book covers are the real covers.'
 
 function item(p: Product, subtag: string): string {
@@ -165,8 +134,13 @@ function blackFridayBannerHtml(sub: string): string {
   return `<aside class="mi-prime mi-bf"><a class="mi-prime-img mi-bf-badge" href="${u}" target="_blank" rel="sponsored nofollow noopener" tabindex="-1"><span class="mi-bf-badge-top">Black Friday</span><span class="mi-bf-badge-mid">Deals</span><span class="mi-bf-badge-tag">Limited time</span></a><div class="mi-prime-text"><span class="mi-prime-eyebrow"><span class="mi-bf-dot"></span>Black Friday deals are live on Amazon</span><strong class="mi-prime-title">Hurry, grab them before they’re gone</strong><span class="mi-prime-sub">Limited-time discounts. See today’s prices on kits and gear.</span></div><a class="mi-prime-btn" href="${u}" target="_blank" rel="sponsored nofollow noopener">Grab the deals</a></aside>`
 }
 
-/** In-content landscape banner, 728x90 on desktop. Part of the article flow. */
+/**
+ * In-content landscape banner, 728x90 on desktop. Part of the article flow. Only the
+ * top place shows Prime: a `mid-` or `end-` sub returns a product card for that page.
+ */
 export function primeBannerHtml(sub: string): string {
+  const place = sub.match(/^(high|mid|end)-(.+)$/)
+  if (place) return slotCardHtml(place[1] as SlotPlace, place[2], affiliateContextFor(place[2]))
   if (isBlackFriday()) return blackFridayBannerHtml(sub)
   const u = primeUrl(sub)
   return `<aside class="mi-prime"><a class="mi-prime-img" href="${u}" target="_blank" rel="sponsored nofollow noopener" tabindex="-1"><img src="/affiliate/prime.webp" alt="" width="160" height="90" loading="lazy"></a><div class="mi-prime-text"><span class="mi-prime-eyebrow">Free for 30 days</span><strong class="mi-prime-title">Try Amazon Prime free</strong><span class="mi-prime-sub">Fast delivery on field guides, kits and gear.</span></div><a class="mi-prime-btn" href="${u}" target="_blank" rel="sponsored nofollow noopener">Start free trial</a></aside>`
@@ -178,57 +152,60 @@ function gridItem(p: Product, rank: number, sub: string): string {
 }
 
 /** Three-card "Our picks at a glance" row, placed right after the intro. */
-export function picksGridHtml(context: AffiliateContext): string {
-  const box = BOXES[context] || BOXES.default
+export function picksGridHtml(context: AffiliateContext, slug = ''): string {
+  const items = (context === 'wood' || context === 'edible' || context === 'default') && introItems(slug)
+  const list = items || (BOXES[context] || BOXES.default).items
   const sub = `intro-${context}`.replace(/[^a-z0-9-]/gi, '').slice(0, 40)
-  return `<aside class="mi-grid"><p class="mi-grid-title">Our picks at a glance</p><ol class="mi-grid-list">${box.items.slice(0, 3).map((p, i) => gridItem(p, i + 1, sub)).join('')}</ol></aside>`
+  return `<aside class="mi-grid"><p class="mi-grid-title">Our picks at a glance</p><ol class="mi-grid-list">${list.slice(0, 3).map((p, i) => gridItem(p, i + 1, sub)).join('')}</ol></aside>`
 }
 
 /**
- * Puts the Prime banner in three places: after the intro, before the section
- * nearest the middle, and at the end. The subtag shows which place earns.
+ * Prime banner after the intro, then two product cards matched to the page: before
+ * the section nearest the middle, and at the end. The subtag shows which place earns.
  */
-function addPrimeBanners(html: string, tag: string): string {
-  const banner = (place: string) => primeBannerHtml(`${place}-${tag}`.slice(0, 40))
+function addBanners(html: string, tag: string, slug: string): string {
   const first = html.search(/<h[23][\s>]/i)
   const faq = html.search(/<h2[^>]*>[^<]*Frequently Asked Questions/i)
   const stop = faq > 0 ? faq : html.length
   const centre = (Math.max(first, 0) + stop) / 2
   const heads = [...html.matchAll(/<h2[\s>]/g)].map((m) => m.index as number).filter((i) => i > first && i < stop)
   const mid = heads.length ? heads.reduce((a, b) => (Math.abs(b - centre) < Math.abs(a - centre) ? b : a)) : -1
-  let out = html + banner('end')
-  if (mid > 0) out = out.slice(0, mid) + banner('mid') + out.slice(mid)
-  return first > 0 ? out.slice(0, first) + banner('top') + out.slice(first) : banner('top') + out
+  const midCard = mid > 0 ? slotCardHtml('mid', slug, tag, html) : ''
+  let out = html + slotCardHtml('end', slug, tag, html + midCard)
+  if (mid > 0) out = out.slice(0, mid) + midCard + out.slice(mid)
+  const top = primeBannerHtml(`top-${tag}`.slice(0, 40))
+  return first > 0 ? out.slice(0, first) + top + out.slice(first) : top + out
 }
 
 /**
  * Article placements. Right after the intro: the picks grid, then the Prime
- * banner. Long articles add one box before the FAQ. Poison and safety pages
+ * banner. Two product cards follow, in the middle and at the end. Long articles add one box before the FAQ. Poison and safety pages
  * keep the products lower down, so the warning comes first. Pages with
  * hand-placed cards keep those and only gain what they lack.
  */
-export function injectAffiliateBoxes(html: string, context: AffiliateContext): string {
+export function injectAffiliateBoxes(html: string, context: AffiliateContext, slug = ''): string {
   if (!html) return html
   const hasGrid = html.includes('class="mi-grid')
   const handPlaced = hasGrid || html.includes('class="mi-aff')
   const tag = context.replace(/[^a-z0-9-]/gi, '')
+  const page = slug.replace(/^\//, '').toLowerCase() || tag
   const h2s = [...html.matchAll(/<h2[\s>]/g)].map((m) => m.index as number)
 
   if (context === 'safety' || context === 'health') {
-    if (handPlaced) return addPrimeBanners(html, tag)
+    if (handPlaced) return addBanners(html, tag, page)
     const main = affiliateBoxHtml(context, 'article')
-    if (h2s.length < 4) return addPrimeBanners(html + main, tag)
-    return addPrimeBanners(html.slice(0, h2s[2]) + main + html.slice(h2s[2]), tag)
+    if (h2s.length < 4) return addBanners(html + main, tag, page)
+    return addBanners(html.slice(0, h2s[2]) + main + html.slice(h2s[2]), tag, page)
   }
 
   const first = html.search(/<h[23][\s>]/i)
-  const grid = hasGrid ? '' : picksGridHtml(context)
+  const grid = hasGrid ? '' : picksGridHtml(context, page)
   let out = first > 0 ? html.slice(0, first) + grid + html.slice(first) : grid + html
   if (!handPlaced && h2s.length >= 8) {
     const faq = out.search(/<h2[^>]*>[^<]*(Frequently Asked Questions|Final Safety)/i)
     if (faq > 0) out = out.slice(0, faq) + affiliateBoxHtml(context === 'edible' ? 'default' : 'edible', 'article-end') + out.slice(faq)
   }
-  return addPrimeBanners(out, tag)
+  return addBanners(out, tag, page)
 }
 
 /** List of the other grow pages, placed before the FAQ. The pillar comes first. */
@@ -248,6 +225,7 @@ const PICK: Record<AffiliateContext, { product: Product; tag: string; image: str
   midwest: { product: BOOKS.upperMidwest, tag: 'Field guide for your region', image: '/affiliate-pick-books.webp', alt: 'Stack of mushroom field guides with a hand lens, illustration' },
   pnw: { product: BOOKS.pnw, tag: 'Field guide for your region', image: '/affiliate-pick-books.webp', alt: 'Stack of mushroom field guides with a hand lens, illustration' },
   rockies: { product: BOOKS.rockies, tag: 'Field guide for your region', image: '/affiliate-pick-books.webp', alt: 'Stack of mushroom field guides with a hand lens, illustration' },
+  west: { product: BOOKS.rain, tag: 'Pocket guide for the West', image: '/affiliate-pick-books.webp', alt: 'Stack of mushroom field guides with a hand lens, illustration' },
   southeast: { product: BOOKS.southeast, tag: 'Field guide for your region', image: '/affiliate-pick-books.webp', alt: 'Stack of mushroom field guides with a hand lens, illustration' },
   wood: { product: GEAR.knife, tag: 'The one tool every forager carries', image: '/affiliate-pick-knife.webp', alt: 'Curved mushroom knife with a brush beside a basket of mushrooms, illustration' },
   edible: { product: GEAR.knife, tag: 'The one tool every forager carries', image: '/affiliate-pick-knife.webp', alt: 'Curved mushroom knife with a brush beside a basket of mushrooms, illustration' },

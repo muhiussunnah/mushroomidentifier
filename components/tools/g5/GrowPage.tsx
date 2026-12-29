@@ -52,7 +52,7 @@ export default function GrowPage({ slug }: { slug: string }) {
       <Section>
         <H2 id="wrong">What Wrong Conditions Look Like</H2>
         <Table head={['Sign', 'Likely cause', 'Try this']}>{[['Long stems, tiny caps', 'Too much CO2', 'Fan or open the tent more often'], ['Dry, cracked caps', 'Humidity too low', 'Mist the walls, not the mushrooms'], ['No pins after two weeks', 'Too warm or too dry', 'Drop 5 to 10 degrees and raise humidity'], ['Fuzzy white feet', 'Too little fresh air', 'More air changes'], ['Green patches', 'Mold', 'Move the block outside and start again']].map((r) => (<Row key={r[0]}><td className={td} style={strong}>{r[0]}</td><td className={td}>{r[1]}</td><td className={td}>{r[2]}</td></Row>))}</Table>
-        <P>Growing outside on wood instead? Use the <To slug="/mushroom-logs">mushroom log calculator</To>.</P>
+        <P>Growing outside on wood instead? Use the <To slug="/mushroom-logs">mushroom log calculator</To>. Starting with a ready block? Compare <A href="/mushroom-grow-kits">mushroom growing kits</A>.</P>
       </Section>
       <Section>
         <H2 id="method">Sources</H2>
