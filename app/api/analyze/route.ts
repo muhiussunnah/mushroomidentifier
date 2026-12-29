@@ -132,7 +132,7 @@ export async function POST(request: NextRequest) {
     // Model selection: guests + free plan → Haiku (fast & cheap), paid
     // plans → Sonnet (accurate).
     const isPaid = !!(profile && profile.plan && profile.plan !== "free");
-    const model = isPaid ? "claude-sonnet-5-6" : "claude-haiku-4-5-20251001";
+    const model = isPaid ? "claude-sonnet-5-6" : "claude-haiku-5-5";
 
     // Check cache first
     const { data: cachedResult } = await supabase
@@ -147,9 +147,9 @@ export async function POST(request: NextRequest) {
 
     const message = await anthropic.messages.create({
       model,
-      // Sonnet 5.6 always thinks first, and thinking counts toward max_tokens.
-      max_tokens: isPaid ? 16000 : 2000,
-      ...(isPaid ? { output_config: { effort: "medium" as const } } : {}),
+      // Both models think before they answer, and thinking counts toward max_tokens.
+      max_tokens: 16000,
+      output_config: { effort: "medium" },
       messages: [
         {
           role: "user",
