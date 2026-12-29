@@ -1,5 +1,6 @@
 import { createAdminClient as createClient } from '@/lib/db'
 import { BLOG_HIDDEN_SLUGS } from '@/lib/blog-hidden-slugs'
+import { autoMonth } from '@/lib/title-month'
 
 // Rebuilt from the database at most every 5 minutes (publish routes also
 // call revalidatePath('/feed.xml')).
@@ -52,7 +53,7 @@ export async function GET() {
     const pubDate = new Date(post.published_at || post.created_at).toUTCString()
     const link = `${SITE_URL}${post.slug.startsWith('/') ? '' : '/blog/'}${post.slug}`
     return `    <item>
-      <title><![CDATA[${post.title}]]></title>
+      <title><![CDATA[${autoMonth(post.title)}]]></title>
       <link>${link}</link>
       <guid isPermaLink="true">${link}</guid>
       <pubDate>${pubDate}</pubDate>

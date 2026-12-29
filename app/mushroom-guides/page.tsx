@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import { createCachedClient } from '@/lib/db'
 import { BLOG_HIDDEN_SLUGS } from '@/lib/blog-hidden-slugs'
+import { autoMonth } from '@/lib/title-month'
 import { liveTools } from '@/lib/tools'
 
 // Every guide on one page, in plain links, so readers and crawlers can reach
@@ -48,7 +49,7 @@ async function getGuides(): Promise<Guide[]> {
       .from('blog_posts')
       .select('slug, title, category')
       .eq('status', 'published')
-    const posts = ((data ?? []) as Guide[]).filter((p) => !BLOG_HIDDEN_SLUGS.has(p.slug))
+    const posts = ((data ?? []) as Guide[]).filter((p) => !BLOG_HIDDEN_SLUGS.has(p.slug)).map((p) => ({ ...p, title: autoMonth(p.title) }))
     const inCms = new Set(posts.map((p) => p.slug))
     return [...toolGuides(), ...posts, ...STATIC_GUIDES.filter((g) => !inCms.has(g.slug))]
   } catch (err) {

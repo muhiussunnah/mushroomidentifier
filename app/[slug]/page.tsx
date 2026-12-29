@@ -23,9 +23,10 @@ import ArticleContent from '@/components/blog/ArticleContent'
 import PremiumGate from '@/components/PremiumGate'
 import ViewTracker from '@/components/blog/ViewTracker'
 import { BLOG_HIDDEN_SLUGS } from '@/lib/blog-hidden-slugs'
+import { autoMonth, withAutoMonth } from '@/lib/title-month'
 import { resolveFeaturedImage, dedupeProductHeadings } from '@/lib/content-helpers'
 import { getNofollowRules, applyNofollowRules } from '@/lib/external-links'
-import { affiliateContextFor, injectAffiliateBoxes, addGrowGuides, PICKS_ONLY_PAGES } from '@/lib/affiliate'
+import { affiliateContextFor, injectAffiliateBoxes, addGrowGuides } from '@/lib/affiliate'
 import { addChartLinks, getChartLinks } from '@/lib/chart-links'
 
 /* ── Supabase admin client — uses Next.js fetch cache (60s revalidate) so
@@ -71,7 +72,7 @@ async function getPost(slug: string) {
     .eq('slug', fullSlug)
     .eq('status', 'published')
     .single()
-  return data
+  return data ? withAutoMonth(data) : data
 }
 
 /* ── Published grow pages for the cluster list; a scheduled page joins once it is live ── */
@@ -101,6 +102,7 @@ async function getRelatedPosts(currentSlug: string, category?: string) {
       .slice(0, 3)
       .map((p) => ({
         ...p,
+        title: autoMonth(p.title),
         featured_image: p.featured_image || '',
       }))
 
@@ -242,11 +244,10 @@ export default async function DynamicPostPage({
     topPicks = undefined
   }
 
-  // A picks-only page is re-checked by hand, and its schema carries the date of that
-  // check. Show the same date under "Updated".
-  const checkedOn = PICKS_ONLY_PAGES.has(slug)
-    ? post.custom_schema?.match(/"dateModified"\s*:\s*"([^"]+)"/)?.[1]
-    : undefined
+  // A page that was re-checked by hand carries the date of that check in its schema.
+  // Show the same date under "Updated", so readers and search engines see one date.
+  const modified = post.custom_schema?.match(/"dateModified"\s*:\s*"([^"]+)"/)?.[1]
+  const checkedOn = modified && Date.parse(modified) > Date.parse(post.published_at) ? modified : undefined
   const publishedDate = post.published_at
     ? new Date(checkedOn || post.published_at).toLocaleDateString('en-US', {
         month: 'short',

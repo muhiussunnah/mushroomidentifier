@@ -1,6 +1,7 @@
 import { NextResponse } from 'next/server'
 import { createAdminClient as createClient } from '@/lib/db'
 import { BLOG_HIDDEN_SLUGS } from '@/lib/blog-hidden-slugs'
+import { autoMonth } from '@/lib/title-month'
 
 // Cache for 5 minutes (ISR). This used to be force-dynamic + revalidate 0,
 // which re-queried Supabase on EVERY call AND pulled every post's full HTML
@@ -36,7 +37,7 @@ export async function GET() {
     .filter(p => !BLOG_HIDDEN_SLUGS.has(p.slug))
     .map(p => ({
     id: p.id + 1000, // offset to avoid collision with hardcoded IDs
-    title: p.title,
+    title: autoMonth(p.title),
     excerpt: p.excerpt || '',
     category: p.category || 'Guide',
     riskLevel: p.risk_level || 'General',

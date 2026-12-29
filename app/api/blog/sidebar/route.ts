@@ -1,6 +1,7 @@
 import { NextResponse } from 'next/server'
 import { createAdminClient as createClient } from '@/lib/db'
 import { BLOG_HIDDEN_SLUGS } from '@/lib/blog-hidden-slugs'
+import { autoMonth } from '@/lib/title-month'
 
 // Cache 5 min. Was force-dynamic + selected full `content` for 20 posts on
 // every sidebar render — heavy database egress for nothing but thumbnails.
@@ -34,7 +35,7 @@ export async function GET() {
 
   return NextResponse.json({
     popular: visiblePopular.map(p => ({
-      title: p.title,
+      title: autoMonth(p.title),
       slug: p.slug,
       // Use the same fallback logic as the /blog grid: explicit
       // featured_image first, then auto-extract first <img> from content.
@@ -44,7 +45,7 @@ export async function GET() {
       views: p.views || 0,
     })),
     recent: visibleRecent.map(p => ({
-      title: p.title,
+      title: autoMonth(p.title),
       slug: p.slug,
       image: p.featured_image || '',
       date: new Date(p.published_at || p.created_at).toLocaleDateString('en-US', {

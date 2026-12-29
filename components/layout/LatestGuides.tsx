@@ -1,5 +1,6 @@
 import { createCachedClient } from '@/lib/db'
 import { BLOG_HIDDEN_SLUGS } from '@/lib/blog-hidden-slugs'
+import { autoMonth } from '@/lib/title-month'
 import { newestTools } from '@/lib/tools'
 
 const SHOWN = 12
@@ -41,7 +42,7 @@ export default async function LatestGuides() {
         <ul>
           {posts.map((p) => (
             <li key={p.slug}>
-              <a href={p.slug}>{p.title.replace(/\s*\(.*?\)\s*$/, '')}</a>
+              <a href={p.slug}>{autoMonth(p.title).replace(/\s*\(.*?\)\s*$/, '')}</a>
             </li>
           ))}
         </ul>

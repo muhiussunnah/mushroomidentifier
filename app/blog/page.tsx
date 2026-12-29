@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { createAdminClient as createClient } from '@/lib/db'
 import BlogPageClient from './BlogPageClient'
 import { BLOG_HIDDEN_SLUGS } from '@/lib/blog-hidden-slugs'
+import { autoMonth } from '@/lib/title-month'
 
 // Revalidate every 60s. Previously this used `force-dynamic` + `revalidate=0`,
 // which forced the origin to re-render the page on EVERY request and was the
@@ -57,7 +58,7 @@ async function getDbPosts() {
       const excerpt = p.excerpt || ''
       return {
       id: p.id + 1000,
-      title: p.title,
+      title: autoMonth(p.title),
       excerpt,
       category: p.category || 'Guide',
       riskLevel: p.risk_level || 'General',
