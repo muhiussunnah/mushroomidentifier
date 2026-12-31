@@ -1,0 +1,563 @@
+{
+ "read": "2027-01-01",
+ "fdaUpdated": "2026-11-06",
+ "disclaimer": "Do not rely on openFDA to make decisions regarding medical care. While we make every effort to ensure that data is accurate, you should assume all results are unvalidated. We may limit or otherwise restrict your access to the API in line with our Terms of Service. Submission of an adverse event report does not constitute an admission that a product caused or contributed to an event. The information in these reports has not been scientifically or otherwise verified as to a cause and effect relationship and cannot be used to estimate incidence (occurrence rate) or to estimate risk.",
+ "groups": [
+  [
+   "Nerves, mood or sleep",
+   10
+  ],
+  [
+   "Stomach and gut",
+   9
+  ],
+  [
+   "Liver",
+   7
+  ],
+  [
+   "Tiredness or feeling ill",
+   6
+  ],
+  [
+   "Allergy, skin or swelling",
+   5
+  ],
+  [
+   "Heart, blood pressure or fainting",
+   5
+  ]
+ ],
+ "brands": [
+  [
+   "RYZE",
+   13
+  ],
+  [
+   "Older ganoderma (reishi) coffees",
+   6
+  ],
+  [
+   "Other or unnamed mushroom coffee",
+   4
+  ],
+  [
+   "MUD\\WTR",
+   2
+  ],
+  [
+   "Four Sigmatic",
+   1
+  ]
+ ],
+ "years": [
+  [
+   "2005",
+   1
+  ],
+  [
+   "2011",
+   1
+  ],
+  [
+   "2012",
+   3
+  ],
+  [
+   "2017",
+   1
+  ],
+  [
+   "2022",
+   2
+  ],
+  [
+   "2024",
+   4
+  ],
+  [
+   "2025",
+   7
+  ],
+  [
+   "2026",
+   7
+  ]
+ ],
+ "rows": [
+  {
+   "id": "2026-CFS-010117",
+   "date": "2026-06-24",
+   "p": "RYZE mushroom coffee",
+   "others": 0,
+   "r": [
+    "liver injury"
+   ],
+   "g": [
+    "Liver"
+   ],
+   "hosp": false,
+   "life": false,
+   "old": false
+  },
+  {
+   "id": "2026-CFS-004705",
+   "date": "2026-04-01",
+   "p": "MUD WTR Original coffee alternative",
+   "others": 0,
+   "r": [
+    "anxiety",
+    "blood pressure increased",
+    "panic attack"
+   ],
+   "g": [
+    "Heart, blood pressure or fainting",
+    "Nerves, mood or sleep"
+   ],
+   "hosp": false,
+   "life": false,
+   "old": false
+  },
+  {
+   "id": "2026-CFS-004683",
+   "date": "2026-03-29",
+   "p": "RYZE mushroom coffee",
+   "others": 1,
+   "r": [
+    "belly discomfort",
+    "bacterial infection",
+    "dark urine",
+    "cough",
+    "diarrhea",
+    "dizziness",
+    "fatigue",
+    "stomach noises",
+    "headache",
+    "allergic reaction",
+    "muscle spasms",
+    "sore throat",
+    "rash",
+    "skin reaction",
+    "swollen tongue",
+    "throat irritation"
+   ],
+   "g": [
+    "Stomach and gut",
+    "Tiredness or feeling ill",
+    "Allergy, skin or swelling",
+    "Nerves, mood or sleep"
+   ],
+   "hosp": false,
+   "life": false,
+   "old": false
+  },
+  {
+   "id": "2026-CFS-003001",
+   "date": "2026-02-27",
+   "p": "Four Sigmatic Original mushroom coffee",
+   "others": 0,
+   "r": [
+    "fatigue",
+    "headache",
+    "liver mass",
+    "nausea",
+    "vomiting",
+    "weight decreased"
+   ],
+   "g": [
+    "Stomach and gut",
+    "Tiredness or feeling ill",
+    "Nerves, mood or sleep"
+   ],
+   "hosp": false,
+   "life": false,
+   "old": false
+  },
+  {
+   "id": "2026-CFS-000891",
+   "date": "2026-01-20",
+   "p": "RYZE coffee",
+   "others": 0,
+   "r": [
+    "hepatotoxicity",
+    "hospital stay"
+   ],
+   "g": [
+    "Liver"
+   ],
+   "hosp": true,
+   "life": false,
+   "old": false
+  },
+  {
+   "id": "2026-CFS-000662",
+   "date": "2026-01-12",
+   "p": "RYZE coffee",
+   "others": 1,
+   "r": [
+    "drug-induced liver injury",
+    "liver injury"
+   ],
+   "g": [
+    "Liver"
+   ],
+   "hosp": true,
+   "life": false,
+   "old": false
+  },
+  {
+   "id": "2026-CFS-000392",
+   "date": "2026-01-07",
+   "p": "RYZE mushroom coffee",
+   "others": 0,
+   "r": [
+    "belly pain",
+    "acute hepatic failure",
+    "raised liver enzymes",
+    "abnormal liver function",
+    "jaundice",
+    "nausea",
+    "vomiting"
+   ],
+   "g": [
+    "Liver",
+    "Stomach and gut"
+   ],
+   "hosp": true,
+   "life": true,
+   "old": false
+  },
+  {
+   "id": "2025-CFS-019638",
+   "date": "2025-12-16",
+   "p": "RYZE mushroom coffee",
+   "others": 2,
+   "r": [
+    "belly discomfort",
+    "drug-induced liver injury",
+    "nausea"
+   ],
+   "g": [
+    "Liver",
+    "Stomach and gut"
+   ],
+   "hosp": false,
+   "life": false,
+   "old": false
+  },
+  {
+   "id": "2025-CFS-018219",
+   "date": "2025-11-17",
+   "p": "RYZE mushroom coffee",
+   "others": 0,
+   "r": [
+    "abnormal dreams"
+   ],
+   "g": [
+    "Nerves, mood or sleep"
+   ],
+   "hosp": false,
+   "life": false,
+   "old": false
+  },
+  {
+   "id": "2025-CFS-015334",
+   "date": "2025-09-21",
+   "p": "Mushroom Coffee Cuppa",
+   "others": 0,
+   "r": [
+    "dark urine",
+    "drug-induced liver injury",
+    "fatigue",
+    "injury",
+    "jaundice",
+    "swelling"
+   ],
+   "g": [
+    "Liver",
+    "Tiredness or feeling ill",
+    "Allergy, skin or swelling"
+   ],
+   "hosp": false,
+   "life": false,
+   "old": false
+  },
+  {
+   "id": "2025-CFS-014845",
+   "date": "2025-09-13",
+   "p": "RYZE (product not named)",
+   "others": 0,
+   "r": [
+    "diarrhea",
+    "allergic reaction",
+    "nausea",
+    "pain"
+   ],
+   "g": [
+    "Stomach and gut",
+    "Allergy, skin or swelling"
+   ],
+   "hosp": false,
+   "life": false,
+   "old": false
+  },
+  {
+   "id": "2025-CFS-013555",
+   "date": "2025-08-19",
+   "p": "RYZE mushroom coffee",
+   "others": 8,
+   "r": [
+    "chills",
+    "blood in urine",
+    "migraine",
+    "protein in urine",
+    "fever",
+    "urinary tract infection"
+   ],
+   "g": [
+    "Nerves, mood or sleep"
+   ],
+   "hosp": true,
+   "life": false,
+   "old": false
+  },
+  {
+   "id": "2025-CFS-011193",
+   "date": "2025-07-17",
+   "p": "RYZE mushroom chicory coffee",
+   "others": 0,
+   "r": [
+    "diarrhea",
+    "dizziness",
+    "fatigue",
+    "allergic reaction",
+    "nausea",
+    "vomiting"
+   ],
+   "g": [
+    "Stomach and gut",
+    "Tiredness or feeling ill",
+    "Allergy, skin or swelling",
+    "Nerves, mood or sleep"
+   ],
+   "hosp": false,
+   "life": false,
+   "old": false
+  },
+  {
+   "id": "2025-CFS-005388",
+   "date": "2025-04-10",
+   "p": "RYZE mushroom coffee",
+   "others": 0,
+   "r": [
+    "blood pressure increased",
+    "palpitations",
+    "tingling mouth"
+   ],
+   "g": [
+    "Heart, blood pressure or fainting"
+   ],
+   "hosp": true,
+   "life": false,
+   "old": false
+  },
+  {
+   "id": "2024-CFS-015576",
+   "date": "2024-12-05",
+   "p": "Venture Pal 12 mushroom coffee powder",
+   "others": 0,
+   "r": [
+    "upper belly pain",
+    "short breath",
+    "allergic reaction",
+    "rash",
+    "toothache"
+   ],
+   "g": [
+    "Stomach and gut",
+    "Allergy, skin or swelling"
+   ],
+   "hosp": false,
+   "life": false,
+   "old": false
+  },
+  {
+   "id": "2024-CFS-014876",
+   "date": "2024-11-25",
+   "p": "Max Fit Ten mushroom coffee",
+   "others": 0,
+   "r": [
+    "diarrhea",
+    "nausea",
+    "pain",
+    "vomiting"
+   ],
+   "g": [
+    "Stomach and gut"
+   ],
+   "hosp": false,
+   "life": false,
+   "old": false
+  },
+  {
+   "id": "2024-CFS-009869",
+   "date": "2024-07-17",
+   "p": "RYZE mushroom coffee",
+   "others": 3,
+   "r": [
+    "cholestatic hepatitis"
+   ],
+   "g": [
+    "Liver"
+   ],
+   "hosp": true,
+   "life": true,
+   "old": false
+  },
+  {
+   "id": "2024-CFS-005987",
+   "date": "2024-06-13",
+   "p": "RYZE mushroom coffee",
+   "others": 0,
+   "r": [
+    "weakness",
+    "fatigue",
+    "feeling unwell"
+   ],
+   "g": [
+    "Tiredness or feeling ill"
+   ],
+   "hosp": false,
+   "life": false,
+   "old": false
+  },
+  {
+   "id": "2022-CFS-015295",
+   "date": "2022-10-21",
+   "p": "MUD\\WTR",
+   "others": 0,
+   "r": [
+    "cognitive disorder",
+    "poisoning"
+   ],
+   "g": [
+    "Nerves, mood or sleep"
+   ],
+   "hosp": false,
+   "life": true,
+   "old": false
+  },
+  {
+   "id": "2022-CFS-010945",
+   "date": "2022-07-13",
+   "p": "Mushroom coffee (no brand)",
+   "others": 0,
+   "r": [
+    "flu-like illness",
+    "feeling unwell"
+   ],
+   "g": [
+    "Tiredness or feeling ill"
+   ],
+   "hosp": false,
+   "life": false,
+   "old": false
+  },
+  {
+   "id": "2017-CFS-000902",
+   "date": "2017-10-10",
+   "p": "DXN Ganoderma black coffee",
+   "others": 0,
+   "r": [
+    "deep vein thrombosis",
+    "pain"
+   ],
+   "g": [
+    "Heart, blood pressure or fainting"
+   ],
+   "hosp": true,
+   "life": false,
+   "old": true
+  },
+  {
+   "id": "155167",
+   "date": "2012-08-06",
+   "p": "Gano (listed under coffee and tea)",
+   "others": 0,
+   "r": [
+    "dizziness",
+    "palpitations"
+   ],
+   "g": [
+    "Heart, blood pressure or fainting",
+    "Nerves, mood or sleep"
+   ],
+   "hosp": false,
+   "life": true,
+   "old": true
+  },
+  {
+   "id": "155226",
+   "date": "2012-08-06",
+   "p": "Gano (listed under coffee and tea)",
+   "others": 0,
+   "r": [
+    "heart defect present at birth"
+   ],
+   "g": [],
+   "hosp": false,
+   "life": true,
+   "old": true
+  },
+  {
+   "id": "153950",
+   "date": "2012-06-29",
+   "p": "Organic Gold coffee with ganoderma",
+   "others": 0,
+   "r": [
+    "fainting"
+   ],
+   "g": [
+    "Heart, blood pressure or fainting"
+   ],
+   "hosp": false,
+   "life": false,
+   "old": true
+  },
+  {
+   "id": "145791",
+   "date": "2011-11-17",
+   "p": "Organo Gold black coffee",
+   "others": 2,
+   "r": [
+    "hallucination",
+    "personality change"
+   ],
+   "g": [
+    "Nerves, mood or sleep"
+   ],
+   "hosp": true,
+   "life": false,
+   "old": true
+  },
+  {
+   "id": "79727",
+   "date": "2005-07-26",
+   "p": "Gano Cafe 3 in 1",
+   "others": 0,
+   "r": [
+    "confusional state",
+    "feeling jittery",
+    "stomach discomfort",
+    "tremor"
+   ],
+   "g": [
+    "Stomach and gut",
+    "Nerves, mood or sleep"
+   ],
+   "hosp": false,
+   "life": false,
+   "old": true
+  }
+ ]
+}

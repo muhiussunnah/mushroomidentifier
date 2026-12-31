@@ -6,7 +6,14 @@
   "/sauteed-mushroom-calories",
   "/fiber-in-mushrooms",
   "/mushroom-conversion-calculator",
-  "/glycemic-index-of-mushrooms"
+  "/glycemic-index-of-mushrooms",
+  "/can-you-freeze-mushrooms",
+  "/mushroom-substitute",
+  "/cream-of-mushroom-soup-substitute",
+  "/canned-mushrooms",
+  "/how-to-rehydrate-dried-mushrooms",
+  "/mushrooms-and-gout",
+  "/cream-of-mushroom-soup-calories"
  ],
  "/agaricus-campestris": [
   "/portobello-mushroom-nutrition-facts",
@@ -30,15 +37,22 @@
  "/edible-mushrooms-in-pa": [
   "/mushroom-festivals",
   "/morel-season-pennsylvania",
-  "/mushrooms-in-pennsylvania"
+  "/mushrooms-in-pennsylvania",
+  "/poisonous-mushrooms-in-pennsylvania"
  ],
  "/mushroom-habitat": [
   "/mushroom-hunting-near-me",
-  "/mushroom-season"
+  "/mushroom-season",
+  "/where-do-truffles-grow"
  ],
  "/wild-mushroom-identification-guide": [
   "/mushroom-hunting-near-me",
-  "/mushroom-season"
+  "/mushroom-season",
+  "/pink-mushrooms",
+  "/purple-mushrooms",
+  "/blue-mushrooms",
+  "/green-mushrooms",
+  "/black-mushrooms"
  ],
  "/how-to-identify-a-mushroom-you-found": [
   "/mushroom-hunting-near-me"
@@ -59,13 +73,15 @@
   "/mushroom-season"
  ],
  "/backyard-mushroom-identification-guide": [
-  "/mushroom-season"
+  "/mushroom-season",
+  "/lawn-mushrooms"
  ],
  "/mushrooms-growing-in-mulch": [
   "/mushroom-compost",
   "/mushroom-compost-near-me",
   "/mushroom-compost-for-vegetable-garden",
-  "/mushroom-compost-vs-manure"
+  "/mushroom-compost-vs-manure",
+  "/wine-cap-mushroom-spawn"
  ],
  "/garden-mushroom-identification": [
   "/mushroom-compost",
@@ -90,16 +106,19 @@
   "/chanterelle-season-missouri",
   "/chanterelle-season-ohio",
   "/chanterelle-season-oregon",
-  "/state-mushrooms"
+  "/state-mushrooms",
+  "/false-chanterelle-vs-chanterelle"
  ],
  "/edible-mushrooms-in-missouri": [
   "/morel-season-missouri",
   "/chanterelle-season-missouri",
-  "/mushrooms-in-missouri"
+  "/mushrooms-in-missouri",
+  "/poisonous-mushrooms-in-missouri"
  ],
  "/edible-mushrooms-in-indiana": [
   "/morel-season-indiana",
-  "/mushrooms-in-indiana"
+  "/mushrooms-in-indiana",
+  "/poisonous-mushrooms-in-indiana"
  ],
  "/edible-mushrooms-in-north-carolina": [
   "/morel-season-north-carolina",
@@ -108,7 +127,8 @@
  ],
  "/oyster-mushroom-identification-guide": [
   "/oyster-mushroom-nutrition-facts",
-  "/oyster-mushroom-price"
+  "/oyster-mushroom-price",
+  "/oyster-mushroom-look-alikes"
  ],
  "/oyster-mushroom-grow-kit": [
   "/oyster-mushroom-nutrition-facts"
@@ -116,18 +136,24 @@
  "/edible-mushrooms-in-oregon": [
   "/morel-season-oregon",
   "/mushrooms-in-oregon",
-  "/chanterelle-season-oregon"
+  "/chanterelle-season-oregon",
+  "/poisonous-mushrooms-in-oregon",
+  "/matsutake-mushroom",
+  "/matsutake-look-alikes"
  ],
  "/mushroom-grow-kits": [
   "/mushroom-logs",
-  "/mushroom-growing-temperature-chart"
+  "/mushroom-growing-temperature-chart",
+  "/mushroom-substrate",
+  "/grain-spawn"
  ],
  "/how-to-grow-turkey-tail-mushrooms": [
   "/mushroom-logs"
  ],
  "/edible-mushrooms-in-illinois": [
   "/morel-season-illinois",
-  "/mushrooms-in-illinois"
+  "/mushrooms-in-illinois",
+  "/poisonous-mushrooms-in-illinois"
  ],
  "/how-to-grow-enoki-mushrooms": [
   "/enoki-mushroom-nutrition-facts",
@@ -136,7 +162,8 @@
  ],
  "/20-edible-mushrooms-in-wisconsin": [
   "/morel-season-wisconsin",
-  "/mushrooms-in-wisconsin"
+  "/mushrooms-in-wisconsin",
+  "/poisonous-mushrooms-in-wisconsin"
  ],
  "/edible-mushrooms-in-tennessee": [
   "/morel-season-tennessee",
@@ -144,11 +171,14 @@
  ],
  "/why-are-mushrooms-growing-in-my-yard": [
   "/mushroom-compost-for-lawns",
-  "/mushrooms-toxic-to-dogs"
+  "/mushrooms-toxic-to-dogs",
+  "/lawn-mushrooms",
+  "/fairy-ring"
  ],
  "/white-mushrooms-in-yard": [
   "/mushroom-compost-for-lawns",
-  "/mushrooms-toxic-to-dogs"
+  "/mushrooms-toxic-to-dogs",
+  "/lawn-mushrooms"
  ],
  "/death-cap-mushroom-identification": [
   "/death-cap-map"
@@ -165,21 +195,32 @@
   "/poisonous-mushrooms-in-texas",
   "/poisonous-mushrooms-in-ohio",
   "/poisonous-mushrooms-in-north-carolina",
-  "/poisonous-mushrooms-in-georgia"
+  "/poisonous-mushrooms-in-georgia",
+  "/poisonous-mushrooms-in-pennsylvania",
+  "/poisonous-mushrooms-in-oregon",
+  "/poisonous-mushrooms-in-indiana",
+  "/poisonous-mushrooms-in-virginia",
+  "/poisonous-mushrooms-in-wisconsin",
+  "/poisonous-mushrooms-in-illinois",
+  "/poisonous-mushrooms-in-missouri",
+  "/poisonous-mushrooms-in-colorado",
+  "/poisonous-mushrooms-in-new-york"
  ],
  "/poisonous-mushrooms-in-california": [
   "/death-cap-map"
  ],
  "/edible-mushrooms-in-washington-state": [
   "/morel-season-washington",
-  "/mushrooms-in-washington"
+  "/mushrooms-in-washington",
+  "/matsutake-look-alikes"
  ],
  "/edible-mushrooms-in-iowa": [
   "/morel-season-iowa"
  ],
  "/edible-mushrooms-in-new-york": [
   "/morel-season-new-york",
-  "/mushrooms-in-new-york"
+  "/mushrooms-in-new-york",
+  "/poisonous-mushrooms-in-new-york"
  ],
  "/edible-mushrooms-in-kentucky": [
   "/morel-season-kentucky"
@@ -196,14 +237,17 @@
  "/hericium-erinaceus-lions-mane-mushroom": [
   "/lions-mane-price",
   "/lions-mane-mushroom-nutrition-facts",
-  "/mushroom-farms-near-me"
+  "/mushroom-farms-near-me",
+  "/lions-mane-coffee",
+  "/lions-mane-look-alikes"
  ],
  "/lions-mane-mushroom-grow-kit": [
   "/lions-mane-mushroom-nutrition-facts"
  ],
  "/omphalotus-illudens": [
   "/chanterelle-season-map",
-  "/bioluminescent-mushrooms"
+  "/bioluminescent-mushrooms",
+  "/false-chanterelle-vs-chanterelle"
  ],
  "/edible-mushrooms-in-texas": [
   "/mushrooms-in-texas",
@@ -211,7 +255,8 @@
  ],
  "/how-to-grow-king-oyster-mushrooms": [
   "/king-oyster-mushroom-nutrition-facts",
-  "/mushroom-growing-temperature-chart"
+  "/mushroom-growing-temperature-chart",
+  "/masters-mix"
  ],
  "/edible-mushrooms-in-georgia": [
   "/mushrooms-in-georgia",
@@ -223,41 +268,178 @@
  "/hen-of-the-woods-mushroom": [
   "/maitake-mushroom-nutrition-facts",
   "/mushroom-price-per-pound",
-  "/mushroom-pronunciation"
+  "/mushroom-pronunciation",
+  "/hen-of-the-woods-look-alikes",
+  "/hen-of-the-woods-vs-chicken-of-the-woods"
  ],
  "/laetiporus-sulphureus": [
-  "/chicken-of-the-woods-season-map"
+  "/chicken-of-the-woods-season-map",
+  "/chicken-of-the-woods-look-alikes",
+  "/hen-of-the-woods-vs-chicken-of-the-woods"
  ],
  "/edible-mushrooms-in-virginia": [
-  "/mushrooms-in-virginia"
+  "/mushrooms-in-virginia",
+  "/poisonous-mushrooms-in-virginia"
  ],
  "/edible-mushrooms-in-alabama": [
   "/mushrooms-in-alabama"
  ],
  "/poisonous-vs-edible-mushrooms": [
-  "/mushroom-recall"
+  "/mushroom-recall",
+  "/mushroom-look-alikes"
  ],
  "/edible-mushrooms-in-colorado": [
-  "/mushrooms-in-colorado"
+  "/mushrooms-in-colorado",
+  "/poisonous-mushrooms-in-colorado"
  ],
  "/how-to-grow-chestnut-mushrooms": [
-  "/mushroom-growing-temperature-chart"
+  "/mushroom-growing-temperature-chart",
+  "/mushroom-substrate"
  ],
  "/dog-ate-mushroom": [
-  "/mushrooms-toxic-to-dogs"
+  "/mushrooms-toxic-to-dogs",
+  "/can-cats-eat-mushrooms"
  ],
  "/can-mushroom-coffee-raise-blood-pressure": [
-  "/mushroom-coffee-caffeine"
+  "/mushroom-coffee-caffeine",
+  "/mushroom-coffee-benefits",
+  "/lions-mane-coffee",
+  "/mushroom-coffee-side-effects"
  ],
  "/honey-mushroom-identification-guide": [
   "/largest-mushroom-in-the-world",
-  "/bioluminescent-mushrooms"
+  "/bioluminescent-mushrooms",
+  "/honey-mushroom-look-alikes"
  ],
  "/puffball-mushroom": [
-  "/largest-mushroom-in-the-world"
+  "/largest-mushroom-in-the-world",
+  "/puffball-mushroom-look-alikes"
  ],
  "/edible-mushrooms-in-florida": [
   "/mushrooms-in-florida"
+ ],
+ "/wine-cap-mushroom": [
+  "/wine-cap-mushroom-spawn"
+ ],
+ "/medicinal-mushroom-identification": [
+  "/mushroom-coffee-benefits",
+  "/reishi-supplements",
+  "/types-of-edible-mushrooms",
+  "/mushroom-complex"
+ ],
+ "/can-two-mushrooms-look-identical-but-differ-in-toxicity": [
+  "/mushroom-look-alikes"
+ ],
+ "/beginner-mistakes-when-identifying-wild-mushrooms": [
+  "/mushroom-look-alikes"
+ ],
+ "/how-to-get-rid-of-mushrooms-in-grass": [
+  "/lawn-mushrooms",
+  "/fairy-ring"
+ ],
+ "/red-mushrooms": [
+  "/pink-mushrooms"
+ ],
+ "/orange-mushrooms": [
+  "/pink-mushrooms",
+  "/purple-mushrooms",
+  "/blue-mushrooms",
+  "/green-mushrooms",
+  "/black-mushrooms"
+ ],
+ "/all-in-one-mushroom-grow-bags": [
+  "/masters-mix",
+  "/mushroom-substrate",
+  "/grain-spawn"
+ ],
+ "/best-dehydrator-for-mushrooms": [
+  "/can-you-freeze-mushrooms",
+  "/how-to-rehydrate-dried-mushrooms"
+ ],
+ "/angel-wing-mushroom": [
+  "/oyster-mushroom-look-alikes"
+ ],
+ "/false-oyster-mushroom": [
+  "/oyster-mushroom-look-alikes"
+ ],
+ "/blewit-mushroom": [
+  "/purple-mushrooms"
+ ],
+ "/tree-mushroom-identification-chart": [
+  "/tree-fungus"
+ ],
+ "/bracket-fungus": [
+  "/tree-fungus"
+ ],
+ "/oak-tree-fungus-identification": [
+  "/tree-fungus"
+ ],
+ "/maple-tree-fungus-identification": [
+  "/tree-fungus"
+ ],
+ "/pine-tree-fungus-identification": [
+  "/tree-fungus"
+ ],
+ "/can-chickens-have-mushrooms": [
+  "/can-cats-eat-mushrooms"
+ ],
+ "/black-staining-polypore": [
+  "/hen-of-the-woods-look-alikes"
+ ],
+ "/boletus-edulis": [
+  "/mushroom-substitute"
+ ],
+ "/mushroom-color-changes-and-bruising-explained": [
+  "/blue-mushrooms"
+ ],
+ "/truffle-price": [
+  "/chanterelle-price",
+  "/shiitake-mushroom-price",
+  "/oyster-mushroom-price",
+  "/lions-mane-price",
+  "/mushroom-price-per-pound",
+  "/truffle-season",
+  "/where-do-truffles-grow"
+ ],
+ "/chlorophyllum-molybdites": [
+  "/green-mushrooms"
+ ],
+ "/mushroom-parts-explained": [
+  "/mushroom-life-cycle"
+ ],
+ "/spore-print": [
+  "/mushroom-life-cycle"
+ ],
+ "/mushroom-gills-function": [
+  "/mushroom-life-cycle"
+ ],
+ "/edible-mushroom-identification": [
+  "/how-long-to-cook-mushrooms",
+  "/types-of-edible-mushrooms"
+ ],
+ "/ganoderma-lucidum-group": [
+  "/reishi-supplements"
+ ],
+ "/is-reishi-mushroom-psychedelic": [
+  "/reishi-supplements"
+ ],
+ "/black-trumpet-mushroom": [
+  "/black-mushrooms"
+ ],
+ "/inky-cap-mushroom": [
+  "/black-mushrooms"
+ ],
+ "/scleroderma-citrinum": [
+  "/puffball-mushroom-look-alikes"
+ ],
+ "/galerina-marginata": [
+  "/honey-mushroom-look-alikes"
+ ],
+ "/best-mushroom-gummies": [
+  "/mushroom-complex"
+ ],
+ "/edible-mushrooms-in-the-pacific-northwest": [
+  "/matsutake-mushroom"
  ],
  "/mushroom-calories": [
   "/portobello-mushroom-nutrition-facts",
@@ -277,7 +459,9 @@
   "/potassium-in-mushrooms",
   "/sauteed-mushroom-calories",
   "/fiber-in-mushrooms",
-  "/glycemic-index-of-mushrooms"
+  "/glycemic-index-of-mushrooms",
+  "/mushrooms-and-gout",
+  "/cream-of-mushroom-soup-calories"
  ],
  "/portobello-mushroom-nutrition-facts": [
   "/carbs-in-mushrooms",
@@ -297,14 +481,9 @@
   "/sauteed-mushroom-calories",
   "/fiber-in-mushrooms",
   "/glycemic-index-of-mushrooms",
+  "/mushrooms-and-gout",
+  "/cream-of-mushroom-soup-calories",
   "/mushroom-calories"
- ],
- "/truffle-price": [
-  "/chanterelle-price",
-  "/shiitake-mushroom-price",
-  "/oyster-mushroom-price",
-  "/lions-mane-price",
-  "/mushroom-price-per-pound"
  ],
  "/mushroom-festivals": [],
  "/mushroom-hunting-near-me": [
@@ -318,7 +497,13 @@
   "/largest-mushroom-in-the-world",
   "/chanterelle-season-oregon",
   "/bioluminescent-mushrooms",
-  "/state-mushrooms"
+  "/state-mushrooms",
+  "/lawn-mushrooms",
+  "/fairy-ring",
+  "/tree-fungus",
+  "/truffle-season",
+  "/where-do-truffles-grow",
+  "/matsutake-mushroom"
  ],
  "/morel-season-california": [
   "/morel-mushroom-map",
@@ -357,6 +542,8 @@
   "/sauteed-mushroom-calories",
   "/fiber-in-mushrooms",
   "/glycemic-index-of-mushrooms",
+  "/mushrooms-and-gout",
+  "/cream-of-mushroom-soup-calories",
   "/mushroom-calories",
   "/portobello-mushroom-nutrition-facts"
  ],
@@ -399,6 +586,8 @@
   "/sauteed-mushroom-calories",
   "/fiber-in-mushrooms",
   "/glycemic-index-of-mushrooms",
+  "/mushrooms-and-gout",
+  "/cream-of-mushroom-soup-calories",
   "/mushroom-calories",
   "/portobello-mushroom-nutrition-facts",
   "/carbs-in-mushrooms"
@@ -414,6 +603,12 @@
   "/chanterelle-season-oregon",
   "/bioluminescent-mushrooms",
   "/state-mushrooms",
+  "/lawn-mushrooms",
+  "/fairy-ring",
+  "/tree-fungus",
+  "/truffle-season",
+  "/where-do-truffles-grow",
+  "/matsutake-mushroom",
   "/mushroom-hunting-near-me"
  ],
  "/white-mushroom-nutrition-facts": [
@@ -431,6 +626,8 @@
   "/sauteed-mushroom-calories",
   "/fiber-in-mushrooms",
   "/glycemic-index-of-mushrooms",
+  "/mushrooms-and-gout",
+  "/cream-of-mushroom-soup-calories",
   "/mushroom-calories",
   "/portobello-mushroom-nutrition-facts",
   "/carbs-in-mushrooms",
@@ -477,6 +674,8 @@
   "/sauteed-mushroom-calories",
   "/fiber-in-mushrooms",
   "/glycemic-index-of-mushrooms",
+  "/mushrooms-and-gout",
+  "/cream-of-mushroom-soup-calories",
   "/mushroom-calories",
   "/portobello-mushroom-nutrition-facts",
   "/carbs-in-mushrooms",
@@ -513,7 +712,14 @@
  "/how-long-do-mushrooms-last": [
   "/mushroom-pronunciation",
   "/mushroom-coffee-caffeine",
-  "/mushroom-conversion-calculator"
+  "/mushroom-conversion-calculator",
+  "/can-you-freeze-mushrooms",
+  "/mushroom-substitute",
+  "/cream-of-mushroom-soup-substitute",
+  "/how-long-to-cook-mushrooms",
+  "/types-of-edible-mushrooms",
+  "/canned-mushrooms",
+  "/how-to-rehydrate-dried-mushrooms"
  ],
  "/morel-season-missouri": [
   "/morel-mushroom-map",
@@ -548,6 +754,8 @@
   "/sauteed-mushroom-calories",
   "/fiber-in-mushrooms",
   "/glycemic-index-of-mushrooms",
+  "/mushrooms-and-gout",
+  "/cream-of-mushroom-soup-calories",
   "/mushroom-calories",
   "/portobello-mushroom-nutrition-facts",
   "/carbs-in-mushrooms",
@@ -614,6 +822,8 @@
   "/sauteed-mushroom-calories",
   "/fiber-in-mushrooms",
   "/glycemic-index-of-mushrooms",
+  "/mushrooms-and-gout",
+  "/cream-of-mushroom-soup-calories",
   "/mushroom-calories",
   "/portobello-mushroom-nutrition-facts",
   "/carbs-in-mushrooms",
@@ -643,7 +853,12 @@
   "/morel-season-north-carolina"
  ],
  "/mushroom-logs": [
-  "/mushroom-growing-temperature-chart"
+  "/mushroom-growing-temperature-chart",
+  "/wine-cap-mushroom-spawn",
+  "/masters-mix",
+  "/mushroom-substrate",
+  "/mushroom-life-cycle",
+  "/grain-spawn"
  ],
  "/shiitake-mushroom-price": [
   "/oyster-mushroom-price",
@@ -690,6 +905,8 @@
   "/sauteed-mushroom-calories",
   "/fiber-in-mushrooms",
   "/glycemic-index-of-mushrooms",
+  "/mushrooms-and-gout",
+  "/cream-of-mushroom-soup-calories",
   "/mushroom-calories",
   "/portobello-mushroom-nutrition-facts",
   "/carbs-in-mushrooms",
@@ -790,6 +1007,12 @@
   "/chanterelle-season-oregon",
   "/bioluminescent-mushrooms",
   "/state-mushrooms",
+  "/lawn-mushrooms",
+  "/fairy-ring",
+  "/tree-fungus",
+  "/truffle-season",
+  "/where-do-truffles-grow",
+  "/matsutake-mushroom",
   "/mushroom-hunting-near-me",
   "/mushroom-season"
  ],
@@ -823,6 +1046,8 @@
   "/sauteed-mushroom-calories",
   "/fiber-in-mushrooms",
   "/glycemic-index-of-mushrooms",
+  "/mushrooms-and-gout",
+  "/cream-of-mushroom-soup-calories",
   "/mushroom-calories",
   "/portobello-mushroom-nutrition-facts",
   "/carbs-in-mushrooms",
@@ -952,6 +1177,8 @@
   "/sauteed-mushroom-calories",
   "/fiber-in-mushrooms",
   "/glycemic-index-of-mushrooms",
+  "/mushrooms-and-gout",
+  "/cream-of-mushroom-soup-calories",
   "/mushroom-calories",
   "/portobello-mushroom-nutrition-facts",
   "/carbs-in-mushrooms",
@@ -1024,6 +1251,8 @@
   "/sauteed-mushroom-calories",
   "/fiber-in-mushrooms",
   "/glycemic-index-of-mushrooms",
+  "/mushrooms-and-gout",
+  "/cream-of-mushroom-soup-calories",
   "/mushroom-calories",
   "/portobello-mushroom-nutrition-facts",
   "/carbs-in-mushrooms",
@@ -1068,6 +1297,12 @@
   "/chanterelle-season-oregon",
   "/bioluminescent-mushrooms",
   "/state-mushrooms",
+  "/lawn-mushrooms",
+  "/fairy-ring",
+  "/tree-fungus",
+  "/truffle-season",
+  "/where-do-truffles-grow",
+  "/matsutake-mushroom",
   "/mushroom-hunting-near-me",
   "/mushroom-season",
   "/death-cap-map"
@@ -1102,6 +1337,8 @@
   "/sauteed-mushroom-calories",
   "/fiber-in-mushrooms",
   "/glycemic-index-of-mushrooms",
+  "/mushrooms-and-gout",
+  "/cream-of-mushroom-soup-calories",
   "/mushroom-calories",
   "/portobello-mushroom-nutrition-facts",
   "/carbs-in-mushrooms",
@@ -1187,6 +1424,8 @@
   "/sauteed-mushroom-calories",
   "/fiber-in-mushrooms",
   "/glycemic-index-of-mushrooms",
+  "/mushrooms-and-gout",
+  "/cream-of-mushroom-soup-calories",
   "/mushroom-calories",
   "/portobello-mushroom-nutrition-facts",
   "/carbs-in-mushrooms",
@@ -1232,6 +1471,12 @@
   "/chanterelle-season-oregon",
   "/bioluminescent-mushrooms",
   "/state-mushrooms",
+  "/lawn-mushrooms",
+  "/fairy-ring",
+  "/tree-fungus",
+  "/truffle-season",
+  "/where-do-truffles-grow",
+  "/matsutake-mushroom",
   "/mushroom-hunting-near-me",
   "/mushroom-season",
   "/death-cap-map",
@@ -1295,6 +1540,8 @@
   "/sauteed-mushroom-calories",
   "/fiber-in-mushrooms",
   "/glycemic-index-of-mushrooms",
+  "/mushrooms-and-gout",
+  "/cream-of-mushroom-soup-calories",
   "/mushroom-calories",
   "/portobello-mushroom-nutrition-facts",
   "/carbs-in-mushrooms",
@@ -1340,6 +1587,12 @@
   "/chanterelle-season-oregon",
   "/bioluminescent-mushrooms",
   "/state-mushrooms",
+  "/lawn-mushrooms",
+  "/fairy-ring",
+  "/tree-fungus",
+  "/truffle-season",
+  "/where-do-truffles-grow",
+  "/matsutake-mushroom",
   "/mushroom-hunting-near-me",
   "/mushroom-season",
   "/death-cap-map",
@@ -1350,6 +1603,8 @@
   "/sauteed-mushroom-calories",
   "/fiber-in-mushrooms",
   "/glycemic-index-of-mushrooms",
+  "/mushrooms-and-gout",
+  "/cream-of-mushroom-soup-calories",
   "/mushroom-calories",
   "/portobello-mushroom-nutrition-facts",
   "/carbs-in-mushrooms",
@@ -1374,6 +1629,12 @@
   "/chanterelle-season-oregon",
   "/bioluminescent-mushrooms",
   "/state-mushrooms",
+  "/lawn-mushrooms",
+  "/fairy-ring",
+  "/tree-fungus",
+  "/truffle-season",
+  "/where-do-truffles-grow",
+  "/matsutake-mushroom",
   "/mushroom-hunting-near-me",
   "/mushroom-season",
   "/death-cap-map",
@@ -1386,7 +1647,17 @@
   "/poisonous-mushrooms-in-texas",
   "/poisonous-mushrooms-in-ohio",
   "/poisonous-mushrooms-in-north-carolina",
-  "/poisonous-mushrooms-in-georgia"
+  "/poisonous-mushrooms-in-georgia",
+  "/poisonous-mushrooms-in-pennsylvania",
+  "/poisonous-mushrooms-in-oregon",
+  "/can-cats-eat-mushrooms",
+  "/poisonous-mushrooms-in-indiana",
+  "/poisonous-mushrooms-in-virginia",
+  "/poisonous-mushrooms-in-wisconsin",
+  "/poisonous-mushrooms-in-illinois",
+  "/poisonous-mushrooms-in-missouri",
+  "/poisonous-mushrooms-in-colorado",
+  "/poisonous-mushrooms-in-new-york"
  ],
  "/poisonous-mushrooms-in-michigan": [
   "/mushrooms-in-michigan",
@@ -1396,11 +1667,23 @@
   "/poisonous-mushrooms-in-ohio",
   "/poisonous-mushrooms-in-north-carolina",
   "/poisonous-mushrooms-in-georgia",
+  "/poisonous-mushrooms-in-pennsylvania",
+  "/poisonous-mushrooms-in-oregon",
+  "/can-cats-eat-mushrooms",
+  "/poisonous-mushrooms-in-indiana",
+  "/poisonous-mushrooms-in-virginia",
+  "/poisonous-mushrooms-in-wisconsin",
+  "/poisonous-mushrooms-in-illinois",
+  "/poisonous-mushrooms-in-missouri",
+  "/poisonous-mushrooms-in-colorado",
+  "/poisonous-mushrooms-in-new-york",
   "/mushroom-recall"
  ],
  "/sauteed-mushroom-calories": [
   "/fiber-in-mushrooms",
   "/glycemic-index-of-mushrooms",
+  "/mushrooms-and-gout",
+  "/cream-of-mushroom-soup-calories",
   "/mushroom-calories",
   "/portobello-mushroom-nutrition-facts",
   "/carbs-in-mushrooms",
@@ -1444,9 +1727,21 @@
  "/mushroom-pronunciation": [
   "/mushroom-coffee-caffeine",
   "/mushroom-conversion-calculator",
+  "/can-you-freeze-mushrooms",
+  "/mushroom-substitute",
+  "/cream-of-mushroom-soup-substitute",
+  "/how-long-to-cook-mushrooms",
+  "/types-of-edible-mushrooms",
+  "/canned-mushrooms",
+  "/how-to-rehydrate-dried-mushrooms",
   "/how-long-do-mushrooms-last"
  ],
  "/mushroom-growing-temperature-chart": [
+  "/wine-cap-mushroom-spawn",
+  "/masters-mix",
+  "/mushroom-substrate",
+  "/mushroom-life-cycle",
+  "/grain-spawn",
   "/mushroom-logs"
  ],
  "/mushrooms-in-pennsylvania": [
@@ -1477,6 +1772,16 @@
   "/poisonous-mushrooms-in-ohio",
   "/poisonous-mushrooms-in-north-carolina",
   "/poisonous-mushrooms-in-georgia",
+  "/poisonous-mushrooms-in-pennsylvania",
+  "/poisonous-mushrooms-in-oregon",
+  "/can-cats-eat-mushrooms",
+  "/poisonous-mushrooms-in-indiana",
+  "/poisonous-mushrooms-in-virginia",
+  "/poisonous-mushrooms-in-wisconsin",
+  "/poisonous-mushrooms-in-illinois",
+  "/poisonous-mushrooms-in-missouri",
+  "/poisonous-mushrooms-in-colorado",
+  "/poisonous-mushrooms-in-new-york",
   "/mushroom-recall",
   "/poisonous-mushrooms-in-michigan"
  ],
@@ -1487,6 +1792,12 @@
   "/chanterelle-season-oregon",
   "/bioluminescent-mushrooms",
   "/state-mushrooms",
+  "/lawn-mushrooms",
+  "/fairy-ring",
+  "/tree-fungus",
+  "/truffle-season",
+  "/where-do-truffles-grow",
+  "/matsutake-mushroom",
   "/mushroom-hunting-near-me",
   "/mushroom-season",
   "/death-cap-map",
@@ -1496,6 +1807,8 @@
  ],
  "/fiber-in-mushrooms": [
   "/glycemic-index-of-mushrooms",
+  "/mushrooms-and-gout",
+  "/cream-of-mushroom-soup-calories",
   "/mushroom-calories",
   "/portobello-mushroom-nutrition-facts",
   "/carbs-in-mushrooms",
@@ -1520,12 +1833,29 @@
   "/poisonous-mushrooms-in-ohio",
   "/poisonous-mushrooms-in-north-carolina",
   "/poisonous-mushrooms-in-georgia",
+  "/poisonous-mushrooms-in-pennsylvania",
+  "/poisonous-mushrooms-in-oregon",
+  "/can-cats-eat-mushrooms",
+  "/poisonous-mushrooms-in-indiana",
+  "/poisonous-mushrooms-in-virginia",
+  "/poisonous-mushrooms-in-wisconsin",
+  "/poisonous-mushrooms-in-illinois",
+  "/poisonous-mushrooms-in-missouri",
+  "/poisonous-mushrooms-in-colorado",
+  "/poisonous-mushrooms-in-new-york",
   "/mushroom-recall",
   "/poisonous-mushrooms-in-michigan",
   "/mushrooms-toxic-to-dogs"
  ],
  "/mushroom-coffee-caffeine": [
   "/mushroom-conversion-calculator",
+  "/can-you-freeze-mushrooms",
+  "/mushroom-substitute",
+  "/cream-of-mushroom-soup-substitute",
+  "/how-long-to-cook-mushrooms",
+  "/types-of-edible-mushrooms",
+  "/canned-mushrooms",
+  "/how-to-rehydrate-dried-mushrooms",
   "/how-long-do-mushrooms-last",
   "/mushroom-pronunciation"
  ],
@@ -1556,6 +1886,12 @@
   "/chanterelle-season-oregon",
   "/bioluminescent-mushrooms",
   "/state-mushrooms",
+  "/lawn-mushrooms",
+  "/fairy-ring",
+  "/tree-fungus",
+  "/truffle-season",
+  "/where-do-truffles-grow",
+  "/matsutake-mushroom",
   "/mushroom-hunting-near-me",
   "/mushroom-season",
   "/death-cap-map",
@@ -1566,6 +1902,13 @@
   "/chanterelle-season-ohio"
  ],
  "/mushroom-conversion-calculator": [
+  "/can-you-freeze-mushrooms",
+  "/mushroom-substitute",
+  "/cream-of-mushroom-soup-substitute",
+  "/how-long-to-cook-mushrooms",
+  "/types-of-edible-mushrooms",
+  "/canned-mushrooms",
+  "/how-to-rehydrate-dried-mushrooms",
   "/how-long-do-mushrooms-last",
   "/mushroom-pronunciation",
   "/mushroom-coffee-caffeine"
@@ -1598,6 +1941,12 @@
   "/mushrooms-in-oregon",
   "/bioluminescent-mushrooms",
   "/state-mushrooms",
+  "/lawn-mushrooms",
+  "/fairy-ring",
+  "/tree-fungus",
+  "/truffle-season",
+  "/where-do-truffles-grow",
+  "/matsutake-mushroom",
   "/mushroom-hunting-near-me",
   "/mushroom-season",
   "/death-cap-map",
@@ -1608,6 +1957,8 @@
   "/largest-mushroom-in-the-world"
  ],
  "/glycemic-index-of-mushrooms": [
+  "/mushrooms-and-gout",
+  "/cream-of-mushroom-soup-calories",
   "/mushroom-calories",
   "/portobello-mushroom-nutrition-facts",
   "/carbs-in-mushrooms",
@@ -1632,6 +1983,16 @@
   "/death-cap-map",
   "/poisonous-mushrooms-in-north-carolina",
   "/poisonous-mushrooms-in-georgia",
+  "/poisonous-mushrooms-in-pennsylvania",
+  "/poisonous-mushrooms-in-oregon",
+  "/can-cats-eat-mushrooms",
+  "/poisonous-mushrooms-in-indiana",
+  "/poisonous-mushrooms-in-virginia",
+  "/poisonous-mushrooms-in-wisconsin",
+  "/poisonous-mushrooms-in-illinois",
+  "/poisonous-mushrooms-in-missouri",
+  "/poisonous-mushrooms-in-colorado",
+  "/poisonous-mushrooms-in-new-york",
   "/mushroom-recall",
   "/poisonous-mushrooms-in-michigan",
   "/mushrooms-toxic-to-dogs",
@@ -1662,6 +2023,12 @@
  ],
  "/bioluminescent-mushrooms": [
   "/state-mushrooms",
+  "/lawn-mushrooms",
+  "/fairy-ring",
+  "/tree-fungus",
+  "/truffle-season",
+  "/where-do-truffles-grow",
+  "/matsutake-mushroom",
   "/mushroom-hunting-near-me",
   "/mushroom-season",
   "/death-cap-map",
@@ -1674,6 +2041,12 @@
   "/chanterelle-season-oregon"
  ],
  "/state-mushrooms": [
+  "/lawn-mushrooms",
+  "/fairy-ring",
+  "/tree-fungus",
+  "/truffle-season",
+  "/where-do-truffles-grow",
+  "/matsutake-mushroom",
   "/mushroom-hunting-near-me",
   "/mushroom-season",
   "/death-cap-map",
@@ -1713,6 +2086,16 @@
   "/mushrooms-in-north-carolina",
   "/death-cap-map",
   "/poisonous-mushrooms-in-georgia",
+  "/poisonous-mushrooms-in-pennsylvania",
+  "/poisonous-mushrooms-in-oregon",
+  "/can-cats-eat-mushrooms",
+  "/poisonous-mushrooms-in-indiana",
+  "/poisonous-mushrooms-in-virginia",
+  "/poisonous-mushrooms-in-wisconsin",
+  "/poisonous-mushrooms-in-illinois",
+  "/poisonous-mushrooms-in-missouri",
+  "/poisonous-mushrooms-in-colorado",
+  "/poisonous-mushrooms-in-new-york",
   "/mushroom-recall",
   "/poisonous-mushrooms-in-michigan",
   "/mushrooms-toxic-to-dogs",
@@ -1745,6 +2128,16 @@
  "/poisonous-mushrooms-in-georgia": [
   "/mushrooms-in-georgia",
   "/death-cap-map",
+  "/poisonous-mushrooms-in-pennsylvania",
+  "/poisonous-mushrooms-in-oregon",
+  "/can-cats-eat-mushrooms",
+  "/poisonous-mushrooms-in-indiana",
+  "/poisonous-mushrooms-in-virginia",
+  "/poisonous-mushrooms-in-wisconsin",
+  "/poisonous-mushrooms-in-illinois",
+  "/poisonous-mushrooms-in-missouri",
+  "/poisonous-mushrooms-in-colorado",
+  "/poisonous-mushrooms-in-new-york",
   "/mushroom-recall",
   "/poisonous-mushrooms-in-michigan",
   "/mushrooms-toxic-to-dogs",
@@ -1774,5 +2167,660 @@
   "/mushrooms-in-ohio",
   "/mushrooms-in-indiana",
   "/mushrooms-in-wisconsin"
+ ],
+ "/wine-cap-mushroom-spawn": [
+  "/masters-mix",
+  "/mushroom-substrate",
+  "/mushroom-life-cycle",
+  "/grain-spawn",
+  "/mushroom-logs",
+  "/mushroom-growing-temperature-chart"
+ ],
+ "/mushroom-coffee-benefits": [
+  "/lions-mane-coffee",
+  "/mushroom-coffee-side-effects",
+  "/reishi-supplements",
+  "/mushroom-complex"
+ ],
+ "/mushroom-look-alikes": [
+  "/chicken-of-the-woods-look-alikes",
+  "/oyster-mushroom-look-alikes",
+  "/hen-of-the-woods-look-alikes",
+  "/lions-mane-look-alikes",
+  "/false-chanterelle-vs-chanterelle",
+  "/hen-of-the-woods-vs-chicken-of-the-woods",
+  "/puffball-mushroom-look-alikes",
+  "/honey-mushroom-look-alikes",
+  "/matsutake-look-alikes"
+ ],
+ "/poisonous-mushrooms-in-pennsylvania": [
+  "/mushrooms-in-pennsylvania",
+  "/mushroom-look-alikes",
+  "/poisonous-mushrooms-in-oregon",
+  "/can-cats-eat-mushrooms",
+  "/poisonous-mushrooms-in-indiana",
+  "/poisonous-mushrooms-in-virginia",
+  "/poisonous-mushrooms-in-wisconsin",
+  "/poisonous-mushrooms-in-illinois",
+  "/poisonous-mushrooms-in-missouri",
+  "/poisonous-mushrooms-in-colorado",
+  "/poisonous-mushrooms-in-new-york",
+  "/mushroom-recall",
+  "/poisonous-mushrooms-in-michigan",
+  "/mushrooms-toxic-to-dogs",
+  "/poisonous-mushrooms-in-texas",
+  "/poisonous-mushrooms-in-ohio",
+  "/poisonous-mushrooms-in-north-carolina",
+  "/poisonous-mushrooms-in-georgia"
+ ],
+ "/lawn-mushrooms": [
+  "/fairy-ring",
+  "/tree-fungus",
+  "/truffle-season",
+  "/where-do-truffles-grow",
+  "/matsutake-mushroom",
+  "/mushroom-hunting-near-me",
+  "/mushroom-season",
+  "/death-cap-map",
+  "/chanterelle-season-map",
+  "/chicken-of-the-woods-season-map",
+  "/mushroom-farms-near-me",
+  "/chanterelle-season-missouri",
+  "/chanterelle-season-ohio",
+  "/largest-mushroom-in-the-world",
+  "/chanterelle-season-oregon",
+  "/bioluminescent-mushrooms",
+  "/state-mushrooms"
+ ],
+ "/pink-mushrooms": [
+  "/mushroom-season",
+  "/purple-mushrooms",
+  "/blue-mushrooms",
+  "/green-mushrooms",
+  "/black-mushrooms"
+ ],
+ "/masters-mix": [
+  "/mushroom-substrate",
+  "/mushroom-life-cycle",
+  "/grain-spawn",
+  "/mushroom-logs",
+  "/mushroom-growing-temperature-chart",
+  "/wine-cap-mushroom-spawn"
+ ],
+ "/chicken-of-the-woods-look-alikes": [
+  "/oyster-mushroom-look-alikes",
+  "/hen-of-the-woods-look-alikes",
+  "/lions-mane-look-alikes",
+  "/false-chanterelle-vs-chanterelle",
+  "/hen-of-the-woods-vs-chicken-of-the-woods",
+  "/puffball-mushroom-look-alikes",
+  "/honey-mushroom-look-alikes",
+  "/matsutake-look-alikes",
+  "/mushroom-look-alikes"
+ ],
+ "/fairy-ring": [
+  "/tree-fungus",
+  "/truffle-season",
+  "/where-do-truffles-grow",
+  "/matsutake-mushroom",
+  "/mushroom-hunting-near-me",
+  "/mushroom-season",
+  "/death-cap-map",
+  "/chanterelle-season-map",
+  "/chicken-of-the-woods-season-map",
+  "/mushroom-farms-near-me",
+  "/chanterelle-season-missouri",
+  "/chanterelle-season-ohio",
+  "/largest-mushroom-in-the-world",
+  "/chanterelle-season-oregon",
+  "/bioluminescent-mushrooms",
+  "/state-mushrooms",
+  "/lawn-mushrooms"
+ ],
+ "/can-you-freeze-mushrooms": [
+  "/mushroom-substitute",
+  "/cream-of-mushroom-soup-substitute",
+  "/how-long-to-cook-mushrooms",
+  "/types-of-edible-mushrooms",
+  "/canned-mushrooms",
+  "/how-to-rehydrate-dried-mushrooms",
+  "/how-long-do-mushrooms-last",
+  "/mushroom-pronunciation",
+  "/mushroom-coffee-caffeine",
+  "/mushroom-conversion-calculator"
+ ],
+ "/poisonous-mushrooms-in-oregon": [
+  "/mushrooms-in-oregon",
+  "/mushroom-look-alikes",
+  "/can-cats-eat-mushrooms",
+  "/poisonous-mushrooms-in-indiana",
+  "/poisonous-mushrooms-in-virginia",
+  "/poisonous-mushrooms-in-wisconsin",
+  "/poisonous-mushrooms-in-illinois",
+  "/poisonous-mushrooms-in-missouri",
+  "/poisonous-mushrooms-in-colorado",
+  "/poisonous-mushrooms-in-new-york",
+  "/mushroom-recall",
+  "/poisonous-mushrooms-in-michigan",
+  "/mushrooms-toxic-to-dogs",
+  "/poisonous-mushrooms-in-texas",
+  "/poisonous-mushrooms-in-ohio",
+  "/poisonous-mushrooms-in-north-carolina",
+  "/poisonous-mushrooms-in-georgia",
+  "/poisonous-mushrooms-in-pennsylvania"
+ ],
+ "/oyster-mushroom-look-alikes": [
+  "/hen-of-the-woods-look-alikes",
+  "/lions-mane-look-alikes",
+  "/false-chanterelle-vs-chanterelle",
+  "/hen-of-the-woods-vs-chicken-of-the-woods",
+  "/puffball-mushroom-look-alikes",
+  "/honey-mushroom-look-alikes",
+  "/matsutake-look-alikes",
+  "/mushroom-look-alikes",
+  "/chicken-of-the-woods-look-alikes"
+ ],
+ "/purple-mushrooms": [
+  "/mushroom-season",
+  "/blue-mushrooms",
+  "/green-mushrooms",
+  "/black-mushrooms",
+  "/pink-mushrooms"
+ ],
+ "/lions-mane-coffee": [
+  "/mushroom-coffee-side-effects",
+  "/reishi-supplements",
+  "/mushroom-complex",
+  "/mushroom-coffee-benefits"
+ ],
+ "/tree-fungus": [
+  "/truffle-season",
+  "/where-do-truffles-grow",
+  "/matsutake-mushroom",
+  "/mushroom-hunting-near-me",
+  "/mushroom-season",
+  "/death-cap-map",
+  "/chanterelle-season-map",
+  "/chicken-of-the-woods-season-map",
+  "/mushroom-farms-near-me",
+  "/chanterelle-season-missouri",
+  "/chanterelle-season-ohio",
+  "/largest-mushroom-in-the-world",
+  "/chanterelle-season-oregon",
+  "/bioluminescent-mushrooms",
+  "/state-mushrooms",
+  "/lawn-mushrooms",
+  "/fairy-ring"
+ ],
+ "/can-cats-eat-mushrooms": [
+  "/poisonous-mushrooms-in-indiana",
+  "/poisonous-mushrooms-in-virginia",
+  "/poisonous-mushrooms-in-wisconsin",
+  "/poisonous-mushrooms-in-illinois",
+  "/poisonous-mushrooms-in-missouri",
+  "/poisonous-mushrooms-in-colorado",
+  "/poisonous-mushrooms-in-new-york",
+  "/mushroom-recall",
+  "/poisonous-mushrooms-in-michigan",
+  "/mushrooms-toxic-to-dogs",
+  "/poisonous-mushrooms-in-texas",
+  "/poisonous-mushrooms-in-ohio",
+  "/poisonous-mushrooms-in-north-carolina",
+  "/poisonous-mushrooms-in-georgia",
+  "/poisonous-mushrooms-in-pennsylvania",
+  "/poisonous-mushrooms-in-oregon"
+ ],
+ "/poisonous-mushrooms-in-indiana": [
+  "/mushrooms-in-indiana",
+  "/mushroom-look-alikes",
+  "/poisonous-mushrooms-in-virginia",
+  "/poisonous-mushrooms-in-wisconsin",
+  "/poisonous-mushrooms-in-illinois",
+  "/poisonous-mushrooms-in-missouri",
+  "/poisonous-mushrooms-in-colorado",
+  "/poisonous-mushrooms-in-new-york",
+  "/mushroom-recall",
+  "/poisonous-mushrooms-in-michigan",
+  "/mushrooms-toxic-to-dogs",
+  "/poisonous-mushrooms-in-texas",
+  "/poisonous-mushrooms-in-ohio",
+  "/poisonous-mushrooms-in-north-carolina",
+  "/poisonous-mushrooms-in-georgia",
+  "/poisonous-mushrooms-in-pennsylvania",
+  "/poisonous-mushrooms-in-oregon",
+  "/can-cats-eat-mushrooms"
+ ],
+ "/hen-of-the-woods-look-alikes": [
+  "/lions-mane-look-alikes",
+  "/false-chanterelle-vs-chanterelle",
+  "/hen-of-the-woods-vs-chicken-of-the-woods",
+  "/puffball-mushroom-look-alikes",
+  "/honey-mushroom-look-alikes",
+  "/matsutake-look-alikes",
+  "/mushroom-look-alikes",
+  "/chicken-of-the-woods-look-alikes",
+  "/oyster-mushroom-look-alikes"
+ ],
+ "/mushroom-substitute": [
+  "/cream-of-mushroom-soup-substitute",
+  "/how-long-to-cook-mushrooms",
+  "/types-of-edible-mushrooms",
+  "/canned-mushrooms",
+  "/how-to-rehydrate-dried-mushrooms",
+  "/how-long-do-mushrooms-last",
+  "/mushroom-pronunciation",
+  "/mushroom-coffee-caffeine",
+  "/mushroom-conversion-calculator",
+  "/can-you-freeze-mushrooms"
+ ],
+ "/blue-mushrooms": [
+  "/mushroom-season",
+  "/green-mushrooms",
+  "/black-mushrooms",
+  "/pink-mushrooms",
+  "/purple-mushrooms"
+ ],
+ "/mushroom-substrate": [
+  "/mushroom-life-cycle",
+  "/grain-spawn",
+  "/mushroom-logs",
+  "/mushroom-growing-temperature-chart",
+  "/wine-cap-mushroom-spawn",
+  "/masters-mix"
+ ],
+ "/poisonous-mushrooms-in-virginia": [
+  "/mushrooms-in-virginia",
+  "/mushroom-look-alikes",
+  "/poisonous-mushrooms-in-wisconsin",
+  "/poisonous-mushrooms-in-illinois",
+  "/poisonous-mushrooms-in-missouri",
+  "/poisonous-mushrooms-in-colorado",
+  "/poisonous-mushrooms-in-new-york",
+  "/mushroom-recall",
+  "/poisonous-mushrooms-in-michigan",
+  "/mushrooms-toxic-to-dogs",
+  "/poisonous-mushrooms-in-texas",
+  "/poisonous-mushrooms-in-ohio",
+  "/poisonous-mushrooms-in-north-carolina",
+  "/poisonous-mushrooms-in-georgia",
+  "/poisonous-mushrooms-in-pennsylvania",
+  "/poisonous-mushrooms-in-oregon",
+  "/can-cats-eat-mushrooms",
+  "/poisonous-mushrooms-in-indiana"
+ ],
+ "/mushroom-coffee-side-effects": [
+  "/reishi-supplements",
+  "/mushroom-complex",
+  "/mushroom-coffee-benefits",
+  "/lions-mane-coffee"
+ ],
+ "/lions-mane-look-alikes": [
+  "/false-chanterelle-vs-chanterelle",
+  "/hen-of-the-woods-vs-chicken-of-the-woods",
+  "/puffball-mushroom-look-alikes",
+  "/honey-mushroom-look-alikes",
+  "/matsutake-look-alikes",
+  "/mushroom-look-alikes",
+  "/chicken-of-the-woods-look-alikes",
+  "/oyster-mushroom-look-alikes",
+  "/hen-of-the-woods-look-alikes"
+ ],
+ "/cream-of-mushroom-soup-substitute": [
+  "/how-long-to-cook-mushrooms",
+  "/types-of-edible-mushrooms",
+  "/canned-mushrooms",
+  "/how-to-rehydrate-dried-mushrooms",
+  "/how-long-do-mushrooms-last",
+  "/mushroom-pronunciation",
+  "/mushroom-coffee-caffeine",
+  "/mushroom-conversion-calculator",
+  "/can-you-freeze-mushrooms",
+  "/mushroom-substitute"
+ ],
+ "/poisonous-mushrooms-in-wisconsin": [
+  "/mushrooms-in-wisconsin",
+  "/mushroom-look-alikes",
+  "/poisonous-mushrooms-in-illinois",
+  "/poisonous-mushrooms-in-missouri",
+  "/poisonous-mushrooms-in-colorado",
+  "/poisonous-mushrooms-in-new-york",
+  "/mushroom-recall",
+  "/poisonous-mushrooms-in-michigan",
+  "/mushrooms-toxic-to-dogs",
+  "/poisonous-mushrooms-in-texas",
+  "/poisonous-mushrooms-in-ohio",
+  "/poisonous-mushrooms-in-north-carolina",
+  "/poisonous-mushrooms-in-georgia",
+  "/poisonous-mushrooms-in-pennsylvania",
+  "/poisonous-mushrooms-in-oregon",
+  "/can-cats-eat-mushrooms",
+  "/poisonous-mushrooms-in-indiana",
+  "/poisonous-mushrooms-in-virginia"
+ ],
+ "/truffle-season": [
+  "/where-do-truffles-grow",
+  "/matsutake-mushroom",
+  "/mushroom-hunting-near-me",
+  "/mushroom-season",
+  "/death-cap-map",
+  "/chanterelle-season-map",
+  "/chicken-of-the-woods-season-map",
+  "/mushroom-farms-near-me",
+  "/chanterelle-season-missouri",
+  "/chanterelle-season-ohio",
+  "/largest-mushroom-in-the-world",
+  "/chanterelle-season-oregon",
+  "/bioluminescent-mushrooms",
+  "/state-mushrooms",
+  "/lawn-mushrooms",
+  "/fairy-ring",
+  "/tree-fungus"
+ ],
+ "/green-mushrooms": [
+  "/mushroom-season",
+  "/black-mushrooms",
+  "/pink-mushrooms",
+  "/purple-mushrooms",
+  "/blue-mushrooms"
+ ],
+ "/mushroom-life-cycle": [
+  "/grain-spawn",
+  "/mushroom-logs",
+  "/mushroom-growing-temperature-chart",
+  "/wine-cap-mushroom-spawn",
+  "/masters-mix",
+  "/mushroom-substrate"
+ ],
+ "/false-chanterelle-vs-chanterelle": [
+  "/hen-of-the-woods-vs-chicken-of-the-woods",
+  "/puffball-mushroom-look-alikes",
+  "/honey-mushroom-look-alikes",
+  "/matsutake-look-alikes",
+  "/mushroom-look-alikes",
+  "/chicken-of-the-woods-look-alikes",
+  "/oyster-mushroom-look-alikes",
+  "/hen-of-the-woods-look-alikes",
+  "/lions-mane-look-alikes"
+ ],
+ "/how-long-to-cook-mushrooms": [
+  "/types-of-edible-mushrooms",
+  "/canned-mushrooms",
+  "/how-to-rehydrate-dried-mushrooms",
+  "/how-long-do-mushrooms-last",
+  "/mushroom-pronunciation",
+  "/mushroom-coffee-caffeine",
+  "/mushroom-conversion-calculator",
+  "/can-you-freeze-mushrooms",
+  "/mushroom-substitute",
+  "/cream-of-mushroom-soup-substitute"
+ ],
+ "/poisonous-mushrooms-in-illinois": [
+  "/mushrooms-in-illinois",
+  "/mushroom-look-alikes",
+  "/poisonous-mushrooms-in-missouri",
+  "/poisonous-mushrooms-in-colorado",
+  "/poisonous-mushrooms-in-new-york",
+  "/mushroom-recall",
+  "/poisonous-mushrooms-in-michigan",
+  "/mushrooms-toxic-to-dogs",
+  "/poisonous-mushrooms-in-texas",
+  "/poisonous-mushrooms-in-ohio",
+  "/poisonous-mushrooms-in-north-carolina",
+  "/poisonous-mushrooms-in-georgia",
+  "/poisonous-mushrooms-in-pennsylvania",
+  "/poisonous-mushrooms-in-oregon",
+  "/can-cats-eat-mushrooms",
+  "/poisonous-mushrooms-in-indiana",
+  "/poisonous-mushrooms-in-virginia",
+  "/poisonous-mushrooms-in-wisconsin"
+ ],
+ "/reishi-supplements": [
+  "/mushroom-complex",
+  "/mushroom-coffee-benefits",
+  "/lions-mane-coffee",
+  "/mushroom-coffee-side-effects"
+ ],
+ "/hen-of-the-woods-vs-chicken-of-the-woods": [
+  "/puffball-mushroom-look-alikes",
+  "/honey-mushroom-look-alikes",
+  "/matsutake-look-alikes",
+  "/mushroom-look-alikes",
+  "/chicken-of-the-woods-look-alikes",
+  "/oyster-mushroom-look-alikes",
+  "/hen-of-the-woods-look-alikes",
+  "/lions-mane-look-alikes",
+  "/false-chanterelle-vs-chanterelle"
+ ],
+ "/types-of-edible-mushrooms": [
+  "/canned-mushrooms",
+  "/how-to-rehydrate-dried-mushrooms",
+  "/how-long-do-mushrooms-last",
+  "/mushroom-pronunciation",
+  "/mushroom-coffee-caffeine",
+  "/mushroom-conversion-calculator",
+  "/can-you-freeze-mushrooms",
+  "/mushroom-substitute",
+  "/cream-of-mushroom-soup-substitute",
+  "/how-long-to-cook-mushrooms"
+ ],
+ "/grain-spawn": [
+  "/mushroom-logs",
+  "/mushroom-growing-temperature-chart",
+  "/wine-cap-mushroom-spawn",
+  "/masters-mix",
+  "/mushroom-substrate",
+  "/mushroom-life-cycle"
+ ],
+ "/poisonous-mushrooms-in-missouri": [
+  "/mushrooms-in-missouri",
+  "/mushroom-look-alikes",
+  "/poisonous-mushrooms-in-colorado",
+  "/poisonous-mushrooms-in-new-york",
+  "/mushroom-recall",
+  "/poisonous-mushrooms-in-michigan",
+  "/mushrooms-toxic-to-dogs",
+  "/poisonous-mushrooms-in-texas",
+  "/poisonous-mushrooms-in-ohio",
+  "/poisonous-mushrooms-in-north-carolina",
+  "/poisonous-mushrooms-in-georgia",
+  "/poisonous-mushrooms-in-pennsylvania",
+  "/poisonous-mushrooms-in-oregon",
+  "/can-cats-eat-mushrooms",
+  "/poisonous-mushrooms-in-indiana",
+  "/poisonous-mushrooms-in-virginia",
+  "/poisonous-mushrooms-in-wisconsin",
+  "/poisonous-mushrooms-in-illinois"
+ ],
+ "/black-mushrooms": [
+  "/mushroom-season",
+  "/pink-mushrooms",
+  "/purple-mushrooms",
+  "/blue-mushrooms",
+  "/green-mushrooms"
+ ],
+ "/canned-mushrooms": [
+  "/how-to-rehydrate-dried-mushrooms",
+  "/how-long-do-mushrooms-last",
+  "/mushroom-pronunciation",
+  "/mushroom-coffee-caffeine",
+  "/mushroom-conversion-calculator",
+  "/can-you-freeze-mushrooms",
+  "/mushroom-substitute",
+  "/cream-of-mushroom-soup-substitute",
+  "/how-long-to-cook-mushrooms",
+  "/types-of-edible-mushrooms"
+ ],
+ "/puffball-mushroom-look-alikes": [
+  "/honey-mushroom-look-alikes",
+  "/matsutake-look-alikes",
+  "/mushroom-look-alikes",
+  "/chicken-of-the-woods-look-alikes",
+  "/oyster-mushroom-look-alikes",
+  "/hen-of-the-woods-look-alikes",
+  "/lions-mane-look-alikes",
+  "/false-chanterelle-vs-chanterelle",
+  "/hen-of-the-woods-vs-chicken-of-the-woods"
+ ],
+ "/where-do-truffles-grow": [
+  "/matsutake-mushroom",
+  "/mushroom-hunting-near-me",
+  "/mushroom-season",
+  "/death-cap-map",
+  "/chanterelle-season-map",
+  "/chicken-of-the-woods-season-map",
+  "/mushroom-farms-near-me",
+  "/chanterelle-season-missouri",
+  "/chanterelle-season-ohio",
+  "/largest-mushroom-in-the-world",
+  "/chanterelle-season-oregon",
+  "/bioluminescent-mushrooms",
+  "/state-mushrooms",
+  "/lawn-mushrooms",
+  "/fairy-ring",
+  "/tree-fungus",
+  "/truffle-season"
+ ],
+ "/poisonous-mushrooms-in-colorado": [
+  "/mushrooms-in-colorado",
+  "/mushroom-look-alikes",
+  "/poisonous-mushrooms-in-new-york",
+  "/mushroom-recall",
+  "/poisonous-mushrooms-in-michigan",
+  "/mushrooms-toxic-to-dogs",
+  "/poisonous-mushrooms-in-texas",
+  "/poisonous-mushrooms-in-ohio",
+  "/poisonous-mushrooms-in-north-carolina",
+  "/poisonous-mushrooms-in-georgia",
+  "/poisonous-mushrooms-in-pennsylvania",
+  "/poisonous-mushrooms-in-oregon",
+  "/can-cats-eat-mushrooms",
+  "/poisonous-mushrooms-in-indiana",
+  "/poisonous-mushrooms-in-virginia",
+  "/poisonous-mushrooms-in-wisconsin",
+  "/poisonous-mushrooms-in-illinois",
+  "/poisonous-mushrooms-in-missouri"
+ ],
+ "/how-to-rehydrate-dried-mushrooms": [
+  "/how-long-do-mushrooms-last",
+  "/mushroom-pronunciation",
+  "/mushroom-coffee-caffeine",
+  "/mushroom-conversion-calculator",
+  "/can-you-freeze-mushrooms",
+  "/mushroom-substitute",
+  "/cream-of-mushroom-soup-substitute",
+  "/how-long-to-cook-mushrooms",
+  "/types-of-edible-mushrooms",
+  "/canned-mushrooms"
+ ],
+ "/honey-mushroom-look-alikes": [
+  "/matsutake-look-alikes",
+  "/mushroom-look-alikes",
+  "/chicken-of-the-woods-look-alikes",
+  "/oyster-mushroom-look-alikes",
+  "/hen-of-the-woods-look-alikes",
+  "/lions-mane-look-alikes",
+  "/false-chanterelle-vs-chanterelle",
+  "/hen-of-the-woods-vs-chicken-of-the-woods",
+  "/puffball-mushroom-look-alikes"
+ ],
+ "/mushroom-complex": [
+  "/mushroom-coffee-benefits",
+  "/lions-mane-coffee",
+  "/mushroom-coffee-side-effects",
+  "/reishi-supplements"
+ ],
+ "/mushrooms-and-gout": [
+  "/cream-of-mushroom-soup-calories",
+  "/mushroom-calories",
+  "/portobello-mushroom-nutrition-facts",
+  "/carbs-in-mushrooms",
+  "/protein-in-mushrooms",
+  "/white-mushroom-nutrition-facts",
+  "/shiitake-mushroom-nutrition-facts",
+  "/vitamin-d-in-mushrooms",
+  "/oyster-mushroom-nutrition-facts",
+  "/enoki-mushroom-nutrition-facts",
+  "/cremini-mushroom-nutrition-facts",
+  "/morel-mushroom-nutrition-facts",
+  "/lions-mane-mushroom-nutrition-facts",
+  "/king-oyster-mushroom-nutrition-facts",
+  "/maitake-mushroom-nutrition-facts",
+  "/chanterelle-mushroom-nutrition-facts",
+  "/potassium-in-mushrooms",
+  "/sauteed-mushroom-calories",
+  "/fiber-in-mushrooms",
+  "/glycemic-index-of-mushrooms"
+ ],
+ "/poisonous-mushrooms-in-new-york": [
+  "/mushrooms-in-new-york",
+  "/mushroom-look-alikes",
+  "/mushroom-recall",
+  "/poisonous-mushrooms-in-michigan",
+  "/mushrooms-toxic-to-dogs",
+  "/poisonous-mushrooms-in-texas",
+  "/poisonous-mushrooms-in-ohio",
+  "/poisonous-mushrooms-in-north-carolina",
+  "/poisonous-mushrooms-in-georgia",
+  "/poisonous-mushrooms-in-pennsylvania",
+  "/poisonous-mushrooms-in-oregon",
+  "/can-cats-eat-mushrooms",
+  "/poisonous-mushrooms-in-indiana",
+  "/poisonous-mushrooms-in-virginia",
+  "/poisonous-mushrooms-in-wisconsin",
+  "/poisonous-mushrooms-in-illinois",
+  "/poisonous-mushrooms-in-missouri",
+  "/poisonous-mushrooms-in-colorado"
+ ],
+ "/matsutake-mushroom": [
+  "/mushroom-hunting-near-me",
+  "/mushroom-season",
+  "/death-cap-map",
+  "/chanterelle-season-map",
+  "/chicken-of-the-woods-season-map",
+  "/mushroom-farms-near-me",
+  "/chanterelle-season-missouri",
+  "/chanterelle-season-ohio",
+  "/largest-mushroom-in-the-world",
+  "/chanterelle-season-oregon",
+  "/bioluminescent-mushrooms",
+  "/state-mushrooms",
+  "/lawn-mushrooms",
+  "/fairy-ring",
+  "/tree-fungus",
+  "/truffle-season",
+  "/where-do-truffles-grow"
+ ],
+ "/cream-of-mushroom-soup-calories": [
+  "/mushroom-calories",
+  "/portobello-mushroom-nutrition-facts",
+  "/carbs-in-mushrooms",
+  "/protein-in-mushrooms",
+  "/white-mushroom-nutrition-facts",
+  "/shiitake-mushroom-nutrition-facts",
+  "/vitamin-d-in-mushrooms",
+  "/oyster-mushroom-nutrition-facts",
+  "/enoki-mushroom-nutrition-facts",
+  "/cremini-mushroom-nutrition-facts",
+  "/morel-mushroom-nutrition-facts",
+  "/lions-mane-mushroom-nutrition-facts",
+  "/king-oyster-mushroom-nutrition-facts",
+  "/maitake-mushroom-nutrition-facts",
+  "/chanterelle-mushroom-nutrition-facts",
+  "/potassium-in-mushrooms",
+  "/sauteed-mushroom-calories",
+  "/fiber-in-mushrooms",
+  "/glycemic-index-of-mushrooms",
+  "/mushrooms-and-gout"
+ ],
+ "/matsutake-look-alikes": [
+  "/mushroom-look-alikes",
+  "/chicken-of-the-woods-look-alikes",
+  "/oyster-mushroom-look-alikes",
+  "/hen-of-the-woods-look-alikes",
+  "/lions-mane-look-alikes",
+  "/false-chanterelle-vs-chanterelle",
+  "/hen-of-the-woods-vs-chicken-of-the-woods",
+  "/puffball-mushroom-look-alikes",
+  "/honey-mushroom-look-alikes"
  ]
 }

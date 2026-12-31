@@ -1,0 +1,62 @@
+{
+ "checked": "2027-01-01",
+ "species": {
+  "winecap": {
+   "name": "Stropharia rugosoannulata",
+   "id": 119151,
+   "total": 3185,
+   "months": [
+    5,
+    4,
+    21,
+    412,
+    1475,
+    457,
+    61,
+    77,
+    254,
+    353,
+    60,
+    6
+   ]
+  },
+  "oreades": {
+   "name": "Marasmius oreades",
+   "id": 118240,
+   "total": 1479,
+   "months": [
+    14,
+    7,
+    12,
+    79,
+    182,
+    262,
+    162,
+    186,
+    226,
+    213,
+    108,
+    28
+   ]
+  },
+  "molybdites": {
+   "name": "Chlorophyllum molybdites",
+   "id": 117308,
+   "total": 20040,
+   "months": [
+    64,
+    55,
+    107,
+    466,
+    1118,
+    2074,
+    3517,
+    4955,
+    4752,
+    2193,
+    599,
+    140
+   ]
+  }
+ }
+}

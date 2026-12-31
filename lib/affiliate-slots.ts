@@ -34,8 +34,20 @@ const GROW_KITS = [G.bttrOyster, G.nsBlueOyster, G.inbloomLions, G.goldenOyster]
 /** In a damp room the same tool answers a different question. */
 const HOUSE_HYGROMETER: Product = { ...G.hygrometer, note: 'Shows how damp a room is. Indoor mushrooms mean something is staying wet.' }
 
+/** Growers use the same pressure canner to sterilize grain and sawdust. */
+const GROW_CANNER: Product = { ...G.prestoCanner, note: 'Growers use a pressure canner to sterilize jars of grain and small bags of sawdust.' }
+
 /** First match wins, so narrow topics come before broad ones. */
 const TOPICS: Topic[] = [
+  { test: /^(cream-of-mushroom-soup-(substitute|calories)|mushroom-substitute|how-long-to-cook-mushrooms|canned-mushrooms|types-of-edible-mushrooms|mushrooms-and-gout)$/, mid: 'Weigh it, or grow your own', end: 'More for the kitchen', items: [G.scale, G.bttrOyster, G.nsBlueOyster, G.cosori5ss] },
+  { test: /^can-you-freeze-mushrooms$/, mid: 'For the freezer', end: 'More for the kitchen', items: [G.vacuumSealer, G.scale, G.cosori5ss, G.bttrOyster] },
+  { test: /^how-to-rehydrate-dried-mushrooms$/, mid: 'Dry your own', end: 'More for the kitchen', items: [G.cosori5ss, G.vacuumSealer, G.scale, G.bttrOyster] },
+  { test: /^(masters-mix|mushroom-substrate|grain-spawn)$/, mid: 'For mixing and sterilizing', end: 'More for the grow room', items: [G.scale, GROW_CANNER, B.ggm, G.hygrometer] },
+  { test: /^mushroom-life-cycle$/, mid: 'Watch it happen at home', end: 'For a closer look', items: [G.bttrOyster, G.nsBlueOyster, G.loupe, B.entangled] },
+  { test: /^wine-cap-mushroom-spawn$/, mid: 'For the wine cap bed', end: 'Other species to try outdoors', items: [G.wineCap, B.ggm, G.shiitakePlugs, G.lionsPlugs] },
+  { test: /^(reishi-supplements|mushroom-complex)$/, mid: 'The mushroom itself, at home', end: 'Read more about fungi', items: [G.inbloomLions, G.bttrOyster, B.entangled, B.demystified] },
+  { test: /^fairy-ring$/, mid: 'For the lawn, and for the ID', end: 'Know what is coming up', items: [G.aerator, G.loupe, B.audubon, B.dk] },
+  { test: /^(mushroom-look-alikes|(chicken-of-the-woods|oyster-mushroom|hen-of-the-woods|lions-mane|puffball-mushroom|honey-mushroom|matsutake)-look-alikes|false-chanterelle-vs-chanterelle|hen-of-the-woods-vs-chicken-of-the-woods)$/, mid: 'For a second check', end: 'For your next walk', items: [G.loupe, B.audubon, G.forageKit, B.dying] },
   { test: /compost-for-lawns/, mid: 'For topdressing a lawn', end: 'More for the lawn', items: [G.spreader, G.compostBag, G.aerator, G.cart] },
   { test: /mushroom-compost/, mid: 'For buying and moving compost', end: 'More for the beds', items: [G.compostBag, G.cart, G.spreader, G.wineCap] },
   { test: /in-grass|get-rid-of-mush|lawn/, mid: 'For the lawn, and for the ID', end: 'Know what is coming up', items: [G.aerator, G.loupe, B.audubon, B.dk] },
@@ -56,7 +68,7 @@ const TOPICS: Topic[] = [
   { test: /gummies|coffee/, mid: 'The mushroom itself, at home', end: 'Read more about fungi', items: [G.inbloomLions, G.bttrOyster, B.entangled, B.audubon] },
   { test: /bioluminescent|glow/, mid: 'For a night walk', end: 'Read more about fungi', items: [G.headlamp, B.entangled, B.demystified, G.loupe] },
   { test: /pronunciation|state-mushrooms|largest-mushroom/, mid: 'Read more about fungi', end: 'For your next walk', items: [B.entangled, B.demystified, G.forageKit, B.audubon] },
-  { test: /dogs|dog-ate/, mid: 'Know what grows in your yard', end: 'More references', items: [B.audubon, G.loupe, B.demystified, B.dk] },
+  { test: /dogs|dog-ate|can-cats/, mid: 'Know what grows in your yard', end: 'More references', items: [B.audubon, G.loupe, B.demystified, B.dk] },
   { test: /festival/, mid: 'For your first foray', end: 'Take these along', items: [G.forageKit, B.dying, B.audubon, G.loupe] },
   { test: /psychedelic|psilocyb/, mid: 'References for a second check', end: 'Read more about fungi', items: [B.audubon, B.entangled, B.dk, B.dying, G.loupe], strict: true },
   { test: /poison|death-cap|destroying-an|amanita|deadly|toxic|lepiota|cortinarius|galerina|omphalotus|scleroderma|chlorophyllum|xanthodermus|gyromitra|false-morel|fasciculare/, mid: 'Check it against a book', end: 'For a careful first season', items: [B.dying, B.dk, B.withoutFear, G.loupe, B.demystified], strict: true },
@@ -86,7 +98,7 @@ const POISON = TOPICS.find((t) => t.test.test('poison')) as Topic
 const topicFor = (slug: string, context = '') => TOPICS.find((t) => t.test.test(slug)) || (context === 'safety' ? POISON : GENERAL)
 
 /** Gear pictures fill the square. Book covers are shown whole. */
-const GEAR_PICTURES = new Set<Product>([...Object.values(G), HOUSE_HYGROMETER])
+const GEAR_PICTURES = new Set<Product>([...Object.values(G), HOUSE_HYGROMETER, GROW_CANNER])
 
 const key = (p: Product) => p.dp || p.search || p.title
 

@@ -15,7 +15,7 @@ export const publishedOn = (slug: string, fallback: string) => (TOOL_PAGES.find(
 
 export function toolMetadata(slug: string, title: string, description: string): Metadata {
   const url = `${SITE}${slug}`
-  return { title, description, alternates: { canonical: url }, openGraph: { type: 'article', title, description, url } }
+  return { title, description, alternates: { canonical: url }, openGraph: { type: 'article', title, description, url, images: [`${SITE}/mushroom-fungi-identifier.webp`] } }
 }
 
 type SchemaInput = {
