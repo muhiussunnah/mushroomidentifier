@@ -1,0 +1,163 @@
+{
+ "checked": "2027-01-01",
+ "source": "USDA FoodData Central, SR Legacy",
+ "records": [
+  {
+   "fdcId": 168436,
+   "key": "shiitake",
+   "name": "Shiitake",
+   "form": "dried",
+   "description": "Mushrooms, shiitake, dried",
+   "latin": "Lentinus edodes",
+   "proteinFactor": 6.25,
+   "n": {
+    "water": 9.5,
+    "kcal": 296,
+    "protein": 9.58,
+    "fat": 0.99,
+    "carbs": 75.4,
+    "fiber": 11.5,
+    "sugars": 2.21,
+    "calcium": 11,
+    "iron": 1.72,
+    "magnesium": 132,
+    "phosphorus": 294,
+    "potassium": 1530.0,
+    "sodium": 13,
+    "zinc": 7.66,
+    "copper": 5.16,
+    "selenium": 46.1,
+    "riboflavin": 1.27,
+    "niacin": 14.1,
+    "pantothenic": 21.9,
+    "vitD": 3.9
+   },
+   "measures": [
+    {
+     "label": "1 mushroom",
+     "g": 3.6
+    },
+    {
+     "label": "4 mushrooms",
+     "g": 15.0
+    }
+   ]
+  },
+  {
+   "fdcId": 169242,
+   "key": "shiitake",
+   "name": "Shiitake",
+   "form": "raw",
+   "description": "Mushrooms, shiitake, raw",
+   "latin": "Lentinus edodes",
+   "proteinFactor": 6.25,
+   "n": {
+    "water": 89.7,
+    "kcal": 34,
+    "protein": 2.24,
+    "fat": 0.49,
+    "carbs": 6.79,
+    "fiber": 2.5,
+    "sugars": 2.38,
+    "calcium": 2,
+    "iron": 0.41,
+    "magnesium": 20.0,
+    "phosphorus": 112,
+    "potassium": 304,
+    "sodium": 9,
+    "zinc": 1.03,
+    "copper": 0.142,
+    "selenium": 5.7,
+    "riboflavin": 0.217,
+    "niacin": 3.88,
+    "pantothenic": 1.5,
+    "vitD": 0.4
+   },
+   "measures": [
+    {
+     "label": "1 piece whole",
+     "g": 19.0
+    }
+   ]
+  },
+  {
+   "fdcId": 168581,
+   "key": "cloud-ear",
+   "name": "Cloud ear (wood ear)",
+   "form": "dried",
+   "description": "Fungi, Cloud ears, dried",
+   "latin": "",
+   "proteinFactor": 6.25,
+   "n": {
+    "water": 14.8,
+    "kcal": 284,
+    "protein": 9.25,
+    "fat": 0.73,
+    "carbs": 73.0,
+    "fiber": 70.1,
+    "calcium": 159,
+    "iron": 5.88,
+    "magnesium": 83.0,
+    "phosphorus": 184,
+    "potassium": 754,
+    "sodium": 35,
+    "zinc": 1.32,
+    "copper": 0.183,
+    "selenium": 43.4,
+    "riboflavin": 0.844,
+    "niacin": 6.27,
+    "pantothenic": 0.481,
+    "vitD": 0.0
+   },
+   "measures": [
+    {
+     "label": "1 piece",
+     "g": 4.5
+    },
+    {
+     "label": "1 cup",
+     "g": 28.0
+    }
+   ]
+  },
+  {
+   "fdcId": 169237,
+   "key": "cloud-ear",
+   "name": "Wood ear (pepeao)",
+   "form": "raw",
+   "description": "Jew's ear, (pepeao), raw",
+   "latin": "Auricularia polytricha",
+   "proteinFactor": 6.25,
+   "n": {
+    "water": 92.6,
+    "kcal": 25,
+    "protein": 0.48,
+    "fat": 0.04,
+    "carbs": 6.75,
+    "calcium": 16,
+    "iron": 0.56,
+    "magnesium": 25.0,
+    "phosphorus": 14,
+    "potassium": 43,
+    "sodium": 9,
+    "zinc": 0.66,
+    "copper": 0.445,
+    "selenium": 11.1,
+    "riboflavin": 0.204,
+    "niacin": 0.07,
+    "pantothenic": 1.99,
+    "vitD": 0.0
+   },
+   "measures": [
+    {
+     "label": "1 piece",
+     "g": 6.0
+    },
+    {
+     "label": "1 cup slices",
+     "g": 99.0
+    }
+   ]
+  }
+ ]
+}

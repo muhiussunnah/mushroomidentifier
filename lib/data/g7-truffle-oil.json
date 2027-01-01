@@ -1,0 +1,1141 @@
+{
+ "checked": "2027-01-01",
+ "source": "Open Food Facts, products sold in the United States",
+ "sourceUrl": "https://world.openfoodfacts.org/",
+ "license": "Open Database License (ODbL)",
+ "total": 48,
+ "noList": 53,
+ "brands": 32,
+ "truffle": 17,
+ "extract": 3,
+ "flavor": 28,
+ "white": 26,
+ "black": 19,
+ "plain": 3,
+ "whiteTruffle": 7,
+ "blackTruffle": 9,
+ "species": 15,
+ "evoo": 26,
+ "otherOil": 3,
+ "artificial": 5,
+ "truffleAlone": 0,
+ "summer": 6,
+ "winter": 2,
+ "usda": 43,
+ "rows": [
+  {
+   "code": "0657739000186",
+   "brand": "Bartolini",
+   "name": "Extra Virgin Olive Oil, Black Truffle",
+   "color": "black",
+   "cls": "truffle",
+   "terms": [
+    "flavor"
+   ],
+   "base": [
+    "extra virgin olive oil"
+   ],
+   "species": "Tuber aestivum (black summer)",
+   "pct": "",
+   "ingredients": "Extra virgin olive oil, black truffle (tuber aestivum vitt), black truffle flavor",
+   "sizes": 1,
+   "updated": "2023-05-13",
+   "usda": true,
+   "url": "https://world.openfoodfacts.org/product/0657739000186",
+   "kcal100": 929,
+   "fat100": 100,
+   "serving": "14 g (1 Tbsp)"
+  },
+  {
+   "code": "0041278548955",
+   "brand": "Bella Familia",
+   "name": "White Truffle Olive Oil",
+   "color": "white",
+   "cls": "extract",
+   "terms": [
+    "natural flavor",
+    "extract"
+   ],
+   "base": [
+    "olive oil"
+   ],
+   "species": "",
+   "pct": "",
+   "ingredients": "Olive oil, natural truffle extract, natural white truffle flavoring",
+   "sizes": 1,
+   "updated": "2020-11-20",
+   "usda": true,
+   "url": "https://world.openfoodfacts.org/product/0041278548955",
+   "kcal100": 857.1429,
+   "fat100": 92.8571,
+   "serving": "1 Tbsp (14 g)"
+  },
+  {
+   "code": "0858299004144",
+   "brand": "Chef Jaime Laurita",
+   "name": "Chef jaime laurita, extra virgin olive oil with truffles",
+   "color": "not stated",
+   "cls": "flavor",
+   "terms": [
+    "flavor"
+   ],
+   "base": [
+    "extra virgin olive oil"
+   ],
+   "species": "",
+   "pct": "2%",
+   "ingredients": "Extra virgin olive oil 98% truffle flavor 2%",
+   "sizes": 1,
+   "updated": "2022-10-04",
+   "usda": true,
+   "url": "https://world.openfoodfacts.org/product/0858299004144",
+   "kcal100": 800,
+   "fat100": 93.33,
+   "serving": "1 Tbsp (15 ml)"
+  },
+  {
+   "code": "0787984212635",
+   "brand": "Cucina Viva",
+   "name": "White Truffle Oil",
+   "color": "white",
+   "cls": "flavor",
+   "terms": [
+    "aroma"
+   ],
+   "base": [
+    "olive oil"
+   ],
+   "species": "",
+   "pct": "",
+   "ingredients": "Olive oil, white truffle aroma",
+   "sizes": 1,
+   "updated": "2020-04-23",
+   "usda": true,
+   "url": "https://world.openfoodfacts.org/product/0787984212635",
+   "kcal100": 800,
+   "fat100": 93.33,
+   "serving": "1 Tbsp (15 ml)"
+  },
+  {
+   "code": "0011225545962",
+   "brand": "Culinary Tours",
+   "name": "Truffle infused spanish extra virgin olive oil, truffle infused",
+   "color": "white",
+   "cls": "flavor",
+   "terms": [
+    "flavor"
+   ],
+   "base": [
+    "extra virgin olive oil"
+   ],
+   "species": "",
+   "pct": "",
+   "ingredients": "Extra virgin olive oil, white truffle flavor",
+   "sizes": 1,
+   "updated": "2020-04-23",
+   "usda": true,
+   "url": "https://world.openfoodfacts.org/product/0011225545962",
+   "kcal100": 867,
+   "fat100": 93.33,
+   "serving": "1 Tbsp (15 ml)"
+  },
+  {
+   "code": "0672640211001",
+   "brand": "Dalla Terra",
+   "name": "Black truffle oil",
+   "color": "black",
+   "cls": "flavor",
+   "terms": [
+    "flavor"
+   ],
+   "base": [
+    "olive oil"
+   ],
+   "species": "",
+   "pct": "",
+   "ingredients": "Olive oil, flavoring",
+   "sizes": 1,
+   "updated": "2020-04-23",
+   "usda": true,
+   "url": "https://world.openfoodfacts.org/product/0672640211001",
+   "kcal100": 900,
+   "fat100": 100,
+   "serving": "1 tsp (5 ml)"
+  },
+  {
+   "code": "0672640210011",
+   "brand": "Dalla Terra",
+   "name": "Dalla terra, white truffle oil",
+   "color": "white",
+   "cls": "flavor",
+   "terms": [
+    "flavor"
+   ],
+   "base": [
+    "olive oil"
+   ],
+   "species": "",
+   "pct": "",
+   "ingredients": "Olive oil, flavoring",
+   "sizes": 1,
+   "updated": "2020-04-22",
+   "usda": true,
+   "url": "https://world.openfoodfacts.org/product/0672640210011",
+   "kcal100": 800,
+   "fat100": 100,
+   "serving": "1 tsp (5 ml)"
+  },
+  {
+   "code": "0753592001695",
+   "brand": "Gourmet Fare (Grapevine Trading)",
+   "name": "Gourmet Fare, Black Truffle Oil",
+   "color": "black",
+   "cls": "truffle",
+   "terms": [
+    "natural flavor"
+   ],
+   "base": [
+    "extra virgin olive oil"
+   ],
+   "species": "Tuber melanosporum (black winter)",
+   "pct": "",
+   "ingredients": "Extra virgin olive oil, black truffle (tubermelan ooporum [sic]), natural flavoring",
+   "sizes": 1,
+   "updated": "2020-04-23",
+   "usda": true,
+   "url": "https://world.openfoodfacts.org/product/0753592001695",
+   "kcal100": 800,
+   "fat100": 93.33,
+   "serving": "1 Tbsp (15 ml)"
+  },
+  {
+   "code": "0753592001510",
+   "brand": "Gourmet Fare (Grapevine Trading)",
+   "name": "Grapevine Trading Co., Gourmet Fare, White Truffle Oil",
+   "color": "white",
+   "cls": "truffle",
+   "terms": [
+    "natural flavor"
+   ],
+   "base": [
+    "extra virgin olive oil"
+   ],
+   "species": "Tuber magnatum (Alba white)",
+   "pct": "",
+   "ingredients": "Extra virgin olive oil, white truffle (tuber magnatum pico), natural flavoring",
+   "sizes": 1,
+   "updated": "2020-04-23",
+   "usda": true,
+   "url": "https://world.openfoodfacts.org/product/0753592001510",
+   "kcal100": 800,
+   "fat100": 93.33,
+   "serving": "1 Tbsp (15 ml)"
+  },
+  {
+   "code": "0075669176441",
+   "brand": "Iberia",
+   "name": "Iberia, extra virgin olive oil, white truffle",
+   "color": "white",
+   "cls": "flavor",
+   "terms": [
+    "natural flavor",
+    "aroma"
+   ],
+   "base": [
+    "extra virgin olive oil"
+   ],
+   "species": "",
+   "pct": "",
+   "ingredients": "Extra virgin olive oil, natural aroma of trufa",
+   "sizes": 1,
+   "updated": "2020-04-22",
+   "usda": true,
+   "url": "https://world.openfoodfacts.org/product/0075669176441",
+   "kcal100": 800,
+   "fat100": 93.33,
+   "serving": "1 Tbsp (15 ml)"
+  },
+  {
+   "code": "5201043116054",
+   "brand": "Iliada",
+   "name": "Iliada extra virgin olive oil truffle flavor imp",
+   "color": "not stated",
+   "cls": "flavor",
+   "terms": [
+    "flavor"
+   ],
+   "base": [
+    "extra virgin olive oil"
+   ],
+   "species": "",
+   "pct": "0.03%",
+   "ingredients": "Extra virgin olive oil (99.97%), truffle flavouring (0.03%)",
+   "sizes": 1,
+   "updated": "2026-12-16",
+   "usda": true,
+   "url": "https://world.openfoodfacts.org/product/5201043116054",
+   "kcal100": 840,
+   "fat100": 93.33,
+   "serving": "1 Tbsp (15 ml)"
+  },
+  {
+   "code": "0072248292202",
+   "brand": "International Collection",
+   "name": "White Truffle Flavored Olive Oil",
+   "color": "white",
+   "cls": "flavor",
+   "terms": [
+    "flavor"
+   ],
+   "base": [
+    "olive oil"
+   ],
+   "species": "",
+   "pct": "",
+   "ingredients": "Olive oil, flavoring. produced in a facility that handles tree nut and peanut oils",
+   "sizes": 1,
+   "updated": "2024-06-19",
+   "usda": true,
+   "url": "https://world.openfoodfacts.org/product/0072248292202",
+   "kcal100": 866.66666666667,
+   "fat100": 93.333333333333,
+   "serving": "1 Tbsp (15 ml)"
+  },
+  {
+   "code": "0672640211018",
+   "brand": "Italian-Products",
+   "name": "Italian-products, black truffle oil",
+   "color": "black",
+   "cls": "flavor",
+   "terms": [
+    "flavor"
+   ],
+   "base": [
+    "olive oil"
+   ],
+   "species": "",
+   "pct": "",
+   "ingredients": "Olive oil, flavoring",
+   "sizes": 1,
+   "updated": "2020-04-22",
+   "usda": true,
+   "url": "https://world.openfoodfacts.org/product/0672640211018",
+   "kcal100": 900,
+   "fat100": 100,
+   "serving": "1 tsp (5 ml)"
+  },
+  {
+   "code": "8054726882015",
+   "brand": "La Rustichella",
+   "name": "Olive oil, black truffle",
+   "color": "black",
+   "cls": "flavor",
+   "terms": [
+    "aroma"
+   ],
+   "base": [
+    "olive oil"
+   ],
+   "species": "",
+   "pct": "",
+   "ingredients": "Olive oil, black truffle aroma",
+   "sizes": 1,
+   "updated": "2023-05-20",
+   "usda": true,
+   "url": "https://world.openfoodfacts.org/product/8054726882015",
+   "kcal100": 834,
+   "fat100": 92.69,
+   "serving": "1 Tbsp (16 ml)"
+  },
+  {
+   "code": "0780961253027",
+   "brand": "Le Ferre (Isola Imports)",
+   "name": "Le Ferre, Infused Extra Virgin Olive Oil With White Truffle",
+   "color": "white",
+   "cls": "flavor",
+   "terms": [
+    "flavor"
+   ],
+   "base": [
+    "extra virgin olive oil"
+   ],
+   "species": "",
+   "pct": "2%",
+   "ingredients": "Extra virgin olive oil; 2% flavor",
+   "sizes": 1,
+   "updated": "2023-05-18",
+   "usda": true,
+   "url": "https://world.openfoodfacts.org/product/0780961253027",
+   "kcal100": 840,
+   "fat100": 93.33,
+   "serving": "1 Tbsp (15 ml)"
+  },
+  {
+   "code": "0048176511005",
+   "brand": "Mantova",
+   "name": "Truffle extra virgin olive oil flavored",
+   "color": "not stated",
+   "cls": "truffle",
+   "terms": [
+    "flavor"
+   ],
+   "base": [
+    "extra virgin olive oil"
+   ],
+   "species": "",
+   "pct": "",
+   "ingredients": "Extra virgin olive oil, dehydrated truffle, flavor",
+   "sizes": 1,
+   "updated": "2023-05-26",
+   "usda": true,
+   "url": "https://world.openfoodfacts.org/product/0048176511005",
+   "kcal100": 800,
+   "fat100": 93.333333333333,
+   "serving": "1 Tbsp (15 ml)"
+  },
+  {
+   "code": "0892579004400",
+   "brand": "Mardona",
+   "name": "Black Truffle Pure Olive Oil",
+   "color": "black",
+   "cls": "flavor",
+   "terms": [
+    "essence"
+   ],
+   "base": [
+    "olive oil"
+   ],
+   "species": "",
+   "pct": "",
+   "ingredients": "Pure olive oil, black truffle essence",
+   "sizes": 1,
+   "updated": "2020-04-23",
+   "usda": true,
+   "url": "https://world.openfoodfacts.org/product/0892579004400",
+   "kcal100": 800,
+   "fat100": 93.33,
+   "serving": "1 Tbsp (15 ml)"
+  },
+  {
+   "code": "0080441000616",
+   "brand": "Monini",
+   "name": "White Truffle Flavored Extra virgin olive oil",
+   "color": "white",
+   "cls": "flavor",
+   "terms": [
+    "aroma"
+   ],
+   "base": [
+    "extra virgin olive oil"
+   ],
+   "species": "",
+   "pct": "2%",
+   "ingredients": "Extra virgin olive oil 98% aroma 2%",
+   "sizes": 1,
+   "updated": "2020-08-14",
+   "usda": true,
+   "url": "https://world.openfoodfacts.org/product/0080441000616",
+   "kcal100": 800,
+   "fat100": 93.333333333333,
+   "serving": "1 Tbsp (15 ml)"
+  },
+  {
+   "code": "0080441001705",
+   "brand": "Monini (organic)",
+   "name": "White truffle flavored organic extra virgin oil",
+   "color": "white",
+   "cls": "flavor",
+   "terms": [
+    "natural flavor",
+    "aroma"
+   ],
+   "base": [
+    "extra virgin olive oil"
+   ],
+   "species": "",
+   "pct": "2%",
+   "ingredients": "Extra virgin olive oil* 98%, natural aroma* 2%",
+   "sizes": 1,
+   "updated": "2024-12-08",
+   "usda": true,
+   "url": "https://world.openfoodfacts.org/product/0080441001705",
+   "kcal100": null,
+   "fat100": null,
+   "serving": "1 tbsp (1 tbsp)"
+  },
+  {
+   "code": "0801815400395",
+   "brand": "Ranieri",
+   "name": "Ranieri, Extra Virgin Olive Oil, Black Truffle",
+   "color": "black",
+   "cls": "truffle",
+   "terms": [
+    "artificial flavor"
+   ],
+   "base": [
+    "extra virgin olive oil"
+   ],
+   "species": "Tuber aestivum (black summer)",
+   "pct": "",
+   "ingredients": "Extra virgin olive oil, infusion of black truffle (tuber aestivum vitt), black truffle artificial flavor",
+   "sizes": 1,
+   "updated": "2020-04-22",
+   "usda": true,
+   "url": "https://world.openfoodfacts.org/product/0801815400395",
+   "kcal100": 800,
+   "fat100": 93.33,
+   "serving": "1 Tbsp (15 ml)"
+  },
+  {
+   "code": "0801815400388",
+   "brand": "Ranieri",
+   "name": "Ranieri, Extra Virgin Olive Oil, White Truffle",
+   "color": "white",
+   "cls": "truffle",
+   "terms": [
+    "artificial flavor"
+   ],
+   "base": [
+    "extra virgin olive oil"
+   ],
+   "species": "Tuber magnatum (Alba white)",
+   "pct": "",
+   "ingredients": "Extra virgin olive oil, infusion of white truffle (tuber magnatum pico), white truffle artificial flavor",
+   "sizes": 1,
+   "updated": "2020-04-22",
+   "usda": true,
+   "url": "https://world.openfoodfacts.org/product/0801815400388",
+   "kcal100": 800,
+   "fat100": 93.33,
+   "serving": "1 Tbsp (15 ml)"
+  },
+  {
+   "code": "0041224706644",
+   "brand": "Roland",
+   "name": "Black Truffle Oil",
+   "color": "black",
+   "cls": "truffle",
+   "terms": [
+    "aroma"
+   ],
+   "base": [
+    "extra virgin olive oil"
+   ],
+   "species": "Tuber aestivum (black summer)",
+   "pct": "",
+   "ingredients": "Extra virgin olive oil, black truffle (tuber aestivum vitt), black truffle aroma",
+   "sizes": 2,
+   "updated": "2025-12-16",
+   "usda": true,
+   "url": "https://world.openfoodfacts.org/product/0041224706644",
+   "kcal100": 800,
+   "fat100": 93.3333333333333,
+   "serving": "1 serving (15 ml)"
+  },
+  {
+   "code": "0041224706583",
+   "brand": "Roland",
+   "name": "Extra Virgin Olive Oil With White Truffle",
+   "color": "white",
+   "cls": "truffle",
+   "terms": [
+    "aroma"
+   ],
+   "base": [
+    "extra virgin olive oil"
+   ],
+   "species": "Tuber magnatum (Alba white)",
+   "pct": "",
+   "ingredients": "Extra virgin olive oil, white truffle (tuber magnatum pico), white truffle aroma",
+   "sizes": 2,
+   "updated": "2026-11-10",
+   "usda": true,
+   "url": "https://world.openfoodfacts.org/product/0041224706583",
+   "kcal100": 800,
+   "fat100": 93.3333333333333,
+   "serving": "15g"
+  },
+  {
+   "code": "0800063303014",
+   "brand": "Sabatino Tartufi",
+   "name": "Black Truffle Infused Oil",
+   "color": "black",
+   "cls": "truffle",
+   "terms": [
+    "natural flavor",
+    "extract"
+   ],
+   "base": [
+    "olive oil"
+   ],
+   "species": "",
+   "pct": "",
+   "ingredients": "Olive oil, natural truffle extract, natural flavoring, black truffles",
+   "sizes": 1,
+   "updated": "2025-07-06",
+   "usda": true,
+   "url": "https://world.openfoodfacts.org/product/0800063303014",
+   "kcal100": 800,
+   "fat100": 92.8571428571,
+   "serving": "1 serving (15 g)"
+  },
+  {
+   "code": "0800063303021",
+   "brand": "Sabatino Tartufi",
+   "name": "Sabatino tartufi, black truffle infused olive oil",
+   "color": "black",
+   "cls": "flavor",
+   "terms": [
+    "aroma"
+   ],
+   "base": [
+    "olive oil"
+   ],
+   "species": "",
+   "pct": "",
+   "ingredients": "Olive oil, black truffle aroma",
+   "sizes": 1,
+   "updated": "2020-04-22",
+   "usda": true,
+   "url": "https://world.openfoodfacts.org/product/0800063303021",
+   "kcal100": 800,
+   "fat100": 93.33,
+   "serving": "1 Tbsp (15 ml)"
+  },
+  {
+   "code": "0800063302024",
+   "brand": "Sabatino Tartufi",
+   "name": "White truffle infused oil",
+   "color": "white",
+   "cls": "flavor",
+   "terms": [
+    "aroma"
+   ],
+   "base": [
+    "olive oil"
+   ],
+   "species": "",
+   "pct": "",
+   "ingredients": "Olive oil, white truffle aroma",
+   "sizes": 1,
+   "updated": "2022-10-16",
+   "usda": true,
+   "url": "https://world.openfoodfacts.org/product/0800063302024",
+   "kcal100": 857.14285714286,
+   "fat100": 92.857142857143,
+   "serving": "1 Tbsp (15 ml)"
+  },
+  {
+   "code": "8008348005406",
+   "brand": "San Pietro a Pettine",
+   "name": "White truffle extra virgin olive oil",
+   "color": "white",
+   "cls": "truffle",
+   "terms": [
+    "flavor"
+   ],
+   "base": [
+    "extra virgin olive oil"
+   ],
+   "species": "Tuber albidum (bianchetto)",
+   "pct": "",
+   "ingredients": "Extra virgin olive oil, white truffle flavor, dehydrated white spring truffles (tuber albidum pico)",
+   "sizes": 1,
+   "updated": "2020-04-22",
+   "usda": true,
+   "url": "https://world.openfoodfacts.org/product/8008348005406",
+   "kcal100": 800,
+   "fat100": 93.33,
+   "serving": "1 Tbsp (15 ml)"
+  },
+  {
+   "code": "0095684930361",
+   "brand": "Santini",
+   "name": "Black truffle oil",
+   "color": "black",
+   "cls": "truffle",
+   "terms": [
+    "aroma"
+   ],
+   "base": [
+    "extra virgin olive oil"
+   ],
+   "species": "Tuber aestivum (black summer)",
+   "pct": "",
+   "ingredients": "Extra virgin olive oil infused with black truffle (tuber aestivum vitt), arome",
+   "sizes": 1,
+   "updated": "2022-10-16",
+   "usda": true,
+   "url": "https://world.openfoodfacts.org/product/0095684930361",
+   "kcal100": 800,
+   "fat100": 93.333333333333,
+   "serving": "1 Tbsp (15 ml)"
+  },
+  {
+   "code": "0095684930378",
+   "brand": "Santini",
+   "name": "White truffle oil",
+   "color": "white",
+   "cls": "truffle",
+   "terms": [
+    "aroma"
+   ],
+   "base": [
+    "extra virgin olive oil"
+   ],
+   "species": "Tuber magnatum (Alba white)",
+   "pct": "",
+   "ingredients": "Extra virgin olive oil infused with white truffle, (tuber magnatum pico), arome",
+   "sizes": 1,
+   "updated": "2020-04-23",
+   "usda": true,
+   "url": "https://world.openfoodfacts.org/product/0095684930378",
+   "kcal100": 800,
+   "fat100": 93.33,
+   "serving": "1 Tbsp (15 ml)"
+  },
+  {
+   "code": "0876314001114",
+   "brand": "Saveurs (Encore)",
+   "name": "Saveurs, Extra Virgin Olive Oil, White Truffle",
+   "color": "white",
+   "cls": "flavor",
+   "terms": [
+    "flavor"
+   ],
+   "base": [
+    "olive oil"
+   ],
+   "species": "",
+   "pct": "",
+   "ingredients": "Olive oil, italian white truffle flavor",
+   "sizes": 1,
+   "updated": "2020-12-14",
+   "usda": true,
+   "url": "https://world.openfoodfacts.org/product/0876314001114",
+   "kcal100": 867,
+   "fat100": 100,
+   "serving": "15 ml (1 Tbsp)"
+  },
+  {
+   "code": "0672640205000",
+   "brand": "Selezione Tartufi",
+   "name": "Black winter truffle oil",
+   "color": "black",
+   "cls": "flavor",
+   "terms": [
+    "artificial flavor"
+   ],
+   "base": [
+    "olive oil"
+   ],
+   "species": "",
+   "pct": "",
+   "ingredients": "Olive oil, artificial (nature identical) truffle flavor",
+   "sizes": 1,
+   "updated": "2022-08-28",
+   "usda": true,
+   "url": "https://world.openfoodfacts.org/product/0672640205000",
+   "kcal100": 900,
+   "fat100": 100,
+   "serving": "1 tsp (5 ml)"
+  },
+  {
+   "code": "0672640201002",
+   "brand": "Selezione Tartufi",
+   "name": "White truffle oil",
+   "color": "white",
+   "cls": "flavor",
+   "terms": [
+    "flavor"
+   ],
+   "base": [
+    "olive oil"
+   ],
+   "species": "",
+   "pct": "",
+   "ingredients": "Olive oil, flavoring",
+   "sizes": 1,
+   "updated": "2022-08-28",
+   "usda": true,
+   "url": "https://world.openfoodfacts.org/product/0672640201002",
+   "kcal100": 900,
+   "fat100": 100,
+   "serving": "1 tsp (5 ml)"
+  },
+  {
+   "code": "0794504065329",
+   "brand": "Sogno Toscano",
+   "name": "White Truffle Olive Oil",
+   "color": "white",
+   "cls": "extract",
+   "terms": [
+    "extract"
+   ],
+   "base": [
+    "extra virgin olive oil"
+   ],
+   "species": "",
+   "pct": "",
+   "ingredients": "Extra virgin olive oil, extract",
+   "sizes": 1,
+   "updated": "2020-04-23",
+   "usda": true,
+   "url": "https://world.openfoodfacts.org/product/0794504065329",
+   "kcal100": 800,
+   "fat100": 93.33,
+   "serving": "1 Tbsp (15 ml)"
+  },
+  {
+   "code": "0022506239005",
+   "brand": "Spectrum (spray)",
+   "name": "White Truffle Flavored Extra Virgin Olive Oil Spray, White Truffle",
+   "color": "white",
+   "cls": "flavor",
+   "terms": [
+    "natural flavor"
+   ],
+   "base": [
+    "extra virgin olive oil"
+   ],
+   "species": "",
+   "pct": "",
+   "ingredients": "First Cold Pressed Extra Virgin Unrefined Olive Oil, Natural White Truffle Flavor",
+   "sizes": 1,
+   "updated": "2025-05-03",
+   "usda": true,
+   "url": "https://world.openfoodfacts.org/product/0022506239005",
+   "kcal100": null,
+   "fat100": null,
+   "serving": "2 -3 SECOND DISPENSE (1 ml)"
+  },
+  {
+   "code": "0711381321102",
+   "brand": "Stonewall Kitchen",
+   "name": "White Truffle Oil",
+   "color": "white",
+   "cls": "extract",
+   "terms": [
+    "concentrate"
+   ],
+   "base": [
+    "olive oil",
+    "sunflower oil"
+   ],
+   "species": "",
+   "pct": "",
+   "ingredients": "White truffle oil (high oleic sunflower oil, organic white truffle concentrate in olive oil)",
+   "sizes": 1,
+   "updated": "2020-04-23",
+   "usda": true,
+   "url": "https://world.openfoodfacts.org/product/0711381321102",
+   "kcal100": 857,
+   "fat100": 100,
+   "serving": "1 Tbsp (14 ml)"
+  },
+  {
+   "code": "8033224170718",
+   "brand": "Tartufi di Fassia",
+   "name": "Black Truffle Extra Virgin Olive Oil 1.86 fl.oz (",
+   "color": "black",
+   "cls": "flavor",
+   "terms": [
+    "flavor"
+   ],
+   "base": [
+    "extra virgin olive oil"
+   ],
+   "species": "",
+   "pct": "",
+   "ingredients": "Extra-virgin olive oil, flavoring",
+   "sizes": 1,
+   "updated": "2024-06-19",
+   "usda": true,
+   "url": "https://world.openfoodfacts.org/product/8033224170718",
+   "kcal100": 800,
+   "fat100": 93.33,
+   "serving": "15 ml (1 Tbsp)"
+  },
+  {
+   "code": "8033224170855",
+   "brand": "Tartufi di Fassia",
+   "name": "Black Truffle Extra Virgin Olive Oil",
+   "color": "black",
+   "cls": "flavor",
+   "terms": [
+    "flavor"
+   ],
+   "base": [
+    "extra virgin olive oil"
+   ],
+   "species": "",
+   "pct": "",
+   "ingredients": "Extra virgin olive oil*, black truffle flavoring*",
+   "sizes": 1,
+   "updated": "2022-10-19",
+   "usda": true,
+   "url": "https://world.openfoodfacts.org/product/8033224170855",
+   "kcal100": 800,
+   "fat100": 93.333333333333,
+   "serving": "1 Tbsp (15 ml)"
+  },
+  {
+   "code": "8033224170619",
+   "brand": "Tartufi di Fassia",
+   "name": "White Truffle Extra Virgin Olive Oil 1.86 fl.oz (",
+   "color": "white",
+   "cls": "flavor",
+   "terms": [
+    "flavor"
+   ],
+   "base": [
+    "extra virgin olive oil"
+   ],
+   "species": "",
+   "pct": "",
+   "ingredients": "Extra-virgin olive oil, flavoring",
+   "sizes": 1,
+   "updated": "2024-06-19",
+   "usda": true,
+   "url": "https://world.openfoodfacts.org/product/8033224170619",
+   "kcal100": 800,
+   "fat100": 93.33,
+   "serving": "15 ml (1 Tbsp)"
+  },
+  {
+   "code": "8033224170800",
+   "brand": "Tartufi di Fassia",
+   "name": "Tartufi Di Fassia, Organic Extra Virgin Olive Oil, White Truffle",
+   "color": "white",
+   "cls": "flavor",
+   "terms": [
+    "flavor"
+   ],
+   "base": [
+    "extra virgin olive oil"
+   ],
+   "species": "",
+   "pct": "",
+   "ingredients": "Extra virgin olive oil*, white truffle flavoring*",
+   "sizes": 1,
+   "updated": "2020-04-22",
+   "usda": true,
+   "url": "https://world.openfoodfacts.org/product/8033224170800",
+   "kcal100": 800,
+   "fat100": 93.33,
+   "serving": "1 Tbsp (15 ml)"
+  },
+  {
+   "code": "8033224176024",
+   "brand": "Tartufi di Fassia",
+   "name": "White Truffle Extra Virgin Olive Oil 8.45 fl.oz (",
+   "color": "white",
+   "cls": "truffle",
+   "terms": [
+    "flavor"
+   ],
+   "base": [
+    "extra virgin olive oil"
+   ],
+   "species": "Tuber magnatum (Alba white)",
+   "pct": "0.1%",
+   "ingredients": "Extra virgin olive oil, white truffles (tuber magnatum pico) 0.1%, flavoring",
+   "sizes": 1,
+   "updated": "2024-06-19",
+   "usda": true,
+   "url": "https://world.openfoodfacts.org/product/8033224176024",
+   "kcal100": 800,
+   "fat100": 93.33,
+   "serving": "1 Tbsp (15 ml)"
+  },
+  {
+   "code": "0850020861101",
+   "brand": "TRUFF",
+   "name": "Black Truffle Infused Olive Oil",
+   "color": "black",
+   "cls": "truffle",
+   "terms": [
+    "concentrate"
+   ],
+   "base": [
+    "olive oil"
+   ],
+   "species": "Tuber melanosporum (black winter)",
+   "pct": "",
+   "ingredients": "Olive Oil, Black Truffle Oil Concentrate, Black Winter Truffle (Tuber melanosporum)",
+   "sizes": 1,
+   "updated": "2026-12-03",
+   "usda": false,
+   "url": "https://world.openfoodfacts.org/product/0850020861101",
+   "kcal100": 866.666666666667,
+   "fat100": 100,
+   "serving": "1 serving (15 ml)"
+  },
+  {
+   "code": "0850020861118",
+   "brand": "TRUFF",
+   "name": "White Truffle Oil",
+   "color": "white",
+   "cls": "truffle",
+   "terms": [
+    "concentrate"
+   ],
+   "base": [
+    "olive oil"
+   ],
+   "species": "Tuber magnatum (Alba white)",
+   "pct": "",
+   "ingredients": "Olive Oil, White Truffle Oil Concentrate, White Truffle (Tuber Magnatum)",
+   "sizes": 2,
+   "updated": "2026-11-06",
+   "usda": false,
+   "url": "https://world.openfoodfacts.org/product/0850020861118",
+   "kcal100": 800,
+   "fat100": 86.666666666667,
+   "serving": ""
+  },
+  {
+   "code": "0871661002982",
+   "brand": "Truffleist",
+   "name": "Truffle Oil",
+   "color": "black",
+   "cls": "truffle",
+   "terms": [
+    "essence"
+   ],
+   "base": [
+    "olive oil"
+   ],
+   "species": "Tuber aestivum (black summer)",
+   "pct": "",
+   "ingredients": "Olive oil, black summer truffles (tuber aestivum) & truffle essence",
+   "sizes": 1,
+   "updated": "2026-03-04",
+   "usda": true,
+   "url": "https://world.openfoodfacts.org/product/0871661002982",
+   "kcal100": 857.142857142857,
+   "fat100": 100,
+   "serving": "1 Tbsp (14 g)"
+  },
+  {
+   "code": "0845780057215",
+   "brand": "Urbani",
+   "name": "Black Truffle Oil",
+   "color": "black",
+   "cls": "flavor",
+   "terms": [
+    "flavor"
+   ],
+   "base": [
+    "olive oil"
+   ],
+   "species": "",
+   "pct": "",
+   "ingredients": "Olive oil, truffle flavor",
+   "sizes": 1,
+   "updated": "2024-06-19",
+   "usda": true,
+   "url": "https://world.openfoodfacts.org/product/0845780057215",
+   "kcal100": 800,
+   "fat100": 93.33,
+   "serving": "1 Tbsp (15 ml)"
+  },
+  {
+   "code": "0687080776256",
+   "brand": "Woodland Foods",
+   "name": "White Truffle Oil",
+   "color": "white",
+   "cls": "flavor",
+   "terms": [
+    "artificial flavor",
+    "natural flavor"
+   ],
+   "base": [
+    "olive oil"
+   ],
+   "species": "",
+   "pct": "",
+   "ingredients": "Olive oil, artificial and natural flavor",
+   "sizes": 1,
+   "updated": "2022-02-01",
+   "usda": true,
+   "url": "https://world.openfoodfacts.org/product/0687080776256",
+   "kcal100": 866.66666666667,
+   "fat100": 100,
+   "serving": "1 Tbsp (15 ml)"
+  },
+  {
+   "code": "0687080837933",
+   "brand": "Brand not in the record",
+   "name": "Black truffle oil",
+   "color": "black",
+   "cls": "flavor",
+   "terms": [
+    "natural flavor"
+   ],
+   "base": [
+    "olive oil",
+    "vegetable oil"
+   ],
+   "species": "",
+   "pct": "",
+   "ingredients": "Olive oil, natural flavor (vegetable oil, natural truffle flavor)",
+   "sizes": 1,
+   "updated": "2025-12-13",
+   "usda": false,
+   "url": "https://world.openfoodfacts.org/product/0687080837933",
+   "kcal100": 866.66666666667,
+   "fat100": 100,
+   "serving": ""
+  },
+  {
+   "code": "4061463631923",
+   "brand": "Brand not in the record",
+   "name": "Truffle Infused Extra Virgin Olive Oil",
+   "color": "black",
+   "cls": "truffle",
+   "terms": [
+    "natural flavor"
+   ],
+   "base": [
+    "extra virgin olive oil"
+   ],
+   "species": "Tuber aestivum (black summer)",
+   "pct": "",
+   "ingredients": "Extra virgin olive oil, natural truffle flavor, dried summer truffle (tuber aestivum vitt.)",
+   "sizes": 1,
+   "updated": "2025-12-11",
+   "usda": false,
+   "url": "https://world.openfoodfacts.org/product/4061463631923",
+   "kcal100": 800,
+   "fat100": 93.333333333333,
+   "serving": ""
+  },
+  {
+   "code": "0687080144642",
+   "brand": "Brand not in the record",
+   "name": "White truffle oil",
+   "color": "white",
+   "cls": "flavor",
+   "terms": [
+    "artificial flavor",
+    "natural flavor",
+    "aroma"
+   ],
+   "base": [
+    "olive oil",
+    "canola oil"
+   ],
+   "species": "",
+   "pct": "",
+   "ingredients": "Olive Oil, Truffle Aroma (Olive Oil, Canola Oil, Artificial and Natural Flavor)",
+   "sizes": 1,
+   "updated": "2026-08-17",
+   "usda": false,
+   "url": "https://world.openfoodfacts.org/product/0687080144642",
+   "kcal100": 866.66666666667,
+   "fat100": 100,
+   "serving": ""
+  }
+ ]
+}

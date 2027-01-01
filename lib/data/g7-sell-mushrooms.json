@@ -1,0 +1,537 @@
+{
+ "read": "2027-01-01",
+ "pricesChecked": "2026-12-25",
+ "fda": {
+  "n": "FDA Food Code 2022, section 3-201.16 and Annex 3",
+  "u": "https://www.fda.gov/media/164194/download",
+  "species": 5000,
+  "deadly": 15,
+  "toxic": 60,
+  "suspected": 36,
+  "rawOnly": 40
+ },
+ "states": [
+  {
+   "st": "Georgia",
+   "ask": "Certified identifier",
+   "rule": "The identifier must finish a course the state recognizes, and the seller must be able to show that a certified identifier inspected the mushrooms. Selling raw mushrooms straight to the end consumer needs no food sales license.",
+   "agency": "Georgia Department of Agriculture",
+   "src": [
+    {
+     "n": "Georgia Department of Agriculture",
+     "u": "https://agr.georgia.gov/wild-harvested-mushrooms",
+     "doc": "undated page",
+     "raw": "se-ga"
+    }
+   ]
+  },
+  {
+   "st": "Illinois",
+   "ask": "Not allowed",
+   "rule": "The state guidance quoted by Illinois Extension says wild-type mushrooms picked in the wild shall not be offered for sale or distribution. Sellers of cultivated mushrooms may be asked to prove the source.",
+   "agency": "Illinois Department of Public Health and local health departments",
+   "src": [
+    {
+     "n": "University of Illinois Extension",
+     "u": "https://extension.illinois.edu/mushrooms/selling",
+     "doc": "undated page",
+     "raw": "se-il"
+    }
+   ]
+  },
+  {
+   "st": "Indiana",
+   "ask": "Certified identifier",
+   "rule": "Wild mushrooms may not be offered, sold or served in a retail food establishment or farmers market without inspection by a mushroom identification expert registered with the state. One class of identifier covers morels only.",
+   "agency": "Indiana Department of Health, Food Protection",
+   "src": [
+    {
+     "n": "Indiana Department of Health",
+     "u": "https://www.in.gov/health/food-protection/retail/wild-mushrooms",
+     "doc": "undated page",
+     "raw": "se-in2"
+    },
+    {
+     "n": "Food Protection Program instructions",
+     "u": "https://www.in.gov/localhealth/noblecounty/files/instructions_for_wild_mushroom_sales.pdf",
+     "doc": "undated sheet",
+     "raw": "se-in"
+    }
+   ]
+  },
+  {
+   "st": "Iowa",
+   "ask": "Certified identifier",
+   "rule": "To sell any of eight kinds of wild mushrooms, the seller must complete a certification workshop. The training must be from the last three years.",
+   "agency": "Iowa Administrative Code 481-30",
+   "src": [
+    {
+     "n": "Iowa State University Extension",
+     "u": "https://naturalresources.extension.iastate.edu/programs/mushroom-certification",
+     "doc": "undated page",
+     "raw": "se-ia"
+    }
+   ]
+  },
+  {
+   "st": "Kansas",
+   "ask": "Certified identifier",
+   "rule": "Wild mushrooms picked for sale must be inspected by an approved mushroom identifier. The state keeps a registry and assigns each identifier a number.",
+   "agency": "Kansas Department of Agriculture",
+   "src": [
+    {
+     "n": "Kansas State University",
+     "u": "https://www.k-state.edu/news/you-asked-it/articles/2026/02/wild-harvested-mushrooms.html",
+     "doc": "Feb 25, 2026",
+     "raw": "se-ks-ksu"
+    }
+   ]
+  },
+  {
+   "st": "Kentucky",
+   "ask": "Not allowed",
+   "rule": "In general the state does not allow the sale of wild foraged mushrooms, and there is no formal system to approve an expert. The ban does not apply to cultivated mushrooms.",
+   "agency": "Kentucky Department of Agriculture",
+   "src": [
+    {
+     "n": "University of Kentucky Extension, FOR-171",
+     "u": "https://publications.mgcafe.uky.edu/sites/publications.ca.uky.edu/files/FOR171.pdf",
+     "doc": "May 2023",
+     "raw": "se-ky"
+    }
+   ]
+  },
+  {
+   "st": "Michigan",
+   "ask": "Certified identifier",
+   "rule": "To collect and sell wild mushrooms a person must be an approved mushroom identification expert who has completed a program approved by the state.",
+   "agency": "Michigan Department of Agriculture and Rural Development",
+   "src": [
+    {
+     "n": "Midwest American Mycological Information, the course provider",
+     "u": "https://midwestmycology.org/selling-mushrooms/",
+     "doc": "undated page",
+     "raw": "se-mi"
+    }
+   ],
+   "flag": "The state agency page refused our request, so this row rests on the course provider's page."
+  },
+  {
+   "st": "Minnesota",
+   "ask": "Certified identifier",
+   "rule": "Each wild mushroom served in a retail food establishment must be inspected by a certified mushroom harvester listed on the state registry. The buyer keeps a written specification for 90 days.",
+   "agency": "Minnesota Department of Agriculture and Department of Health",
+   "src": [
+    {
+     "n": "Minnesota Rules 4626.0155",
+     "u": "https://www.revisor.mn.gov/rules/4626.0155/",
+     "doc": "current rule",
+     "raw": "se-mn"
+    },
+    {
+     "n": "Minnesota Department of Health fact sheet",
+     "u": "https://www.health.mn.gov/communities/environment/food/docs/fs/wildmushfs.pdf",
+     "doc": "undated sheet",
+     "raw": "se-mn-mdh"
+    }
+   ]
+  },
+  {
+   "st": "Montana",
+   "ask": "License and records",
+   "rule": "State guidance urges sellers to hold a retail food establishment license, pick only species on the approved list, log every harvest, label packages and show training in identification.",
+   "agency": "Montana DPHHS and local health authorities",
+   "src": [
+    {
+     "n": "Montana DPHHS guidance",
+     "u": "https://dphhs.mt.gov/assets/publichealth/FCS/SanitarianResourcePage/GuidanceDocuments/MushroomGuide.pdf",
+     "doc": "Mar 3, 2017",
+     "raw": "se-mt"
+    }
+   ]
+  },
+  {
+   "st": "New Hampshire",
+   "ask": "State license",
+   "rule": "Only licensed wild mushroom harvesters can legally sell wild mushrooms to food establishments. The license comes from the state after a course in identification and harvesting.",
+   "agency": "New Hampshire DHHS, Food Protection Section",
+   "src": [
+    {
+     "n": "University of New Hampshire Extension",
+     "u": "https://extension.unh.edu/blog/2023/10/foraged-mushrooms-safety-quality",
+     "doc": "Oct 2023",
+     "raw": "se-nh-unh"
+    }
+   ],
+   "flag": "The state licensing page refused our request, so this row rests on the university page."
+  },
+  {
+   "st": "New York",
+   "ask": "Approved identifier",
+   "rule": "Each wild mushroom must be individually inspected and found safe by an approved mushroom identification expert before sale.",
+   "agency": "New York Department of Agriculture and Markets",
+   "src": [
+    {
+     "n": "1 NYCRR 271-2.2(f), Cornell Law copy",
+     "u": "https://www.law.cornell.edu/regulations/new-york/1-NYCRR-271-2.2",
+     "doc": "current rule",
+     "raw": "se-ny-reg"
+    }
+   ]
+  },
+  {
+   "st": "North Carolina",
+   "ask": "Approved identifier",
+   "rule": "The forager must meet the criteria for an approved mushroom identification expert, which include record keeping, traceability and written buyer specifications. Forager and food establishment must both keep documented proof.",
+   "agency": "North Carolina DHHS, Division of Public Health",
+   "src": [
+    {
+     "n": "NCDHHS position statement",
+     "u": "https://www.ncagr.gov/divisions/food-drug-protection/produce-safety-program/ncdhhs-wild-foraged-mushroom-position-statement/open",
+     "doc": "May 12, 2017",
+     "raw": "se-nc"
+    }
+   ]
+  },
+  {
+   "st": "Ohio",
+   "ask": "Approved source rule",
+   "rule": "Wild foraged mushrooms cannot be sold to licensed grocery stores or restaurants unless they meet the approved-source rule. Farms under $25,000 a year in produce sales may sell raw mushrooms directly to individuals without a state inspection.",
+   "agency": "Ohio Department of Agriculture",
+   "src": [
+    {
+     "n": "Ohio Department of Agriculture fact sheet",
+     "u": "https://dam.assets.ohio.gov/image/upload/agri.ohio.gov/Food%20Safety/Fact%20Sheets/Mushroom_fact_sheet.pdf",
+     "doc": "Mar 2026",
+     "raw": "se-oh"
+    }
+   ]
+  },
+  {
+   "st": "Oregon",
+   "ask": "Buyer records",
+   "rule": "A food establishment must hold written buyer specifications naming the species, the identifier and the identifier's training, for at least 90 days. The mushrooms carry the words \"Wild mushrooms: not an inspected product.\"",
+   "agency": "Oregon Department of Agriculture",
+   "src": [
+    {
+     "n": "Oregon Department of Agriculture fact sheet",
+     "u": "https://www.oregon.gov/oda/Documents/Publications/FoodSafety/FoodCodeMushroomsFactSheet8.pdf",
+     "doc": "undated sheet",
+     "raw": "se-or"
+    }
+   ]
+  },
+  {
+   "st": "Pennsylvania",
+   "ask": "Approved identifier",
+   "rule": "Foragers must be approved by the state before they harvest wild mushrooms for retail sale or wholesale.",
+   "agency": "Pennsylvania Department of Agriculture, Bureau of Food Safety",
+   "src": [
+    {
+     "n": "Pennsylvania Department of Agriculture guidance",
+     "u": "https://www.pa.gov/content/dam/copapwp-pagov/en/pda/documents/consumer_protection/foodsafety/eggs/documents/Guidance%20for%20Wild%20Mushroom%20Harvesters%20in%20PA.pdf",
+     "doc": "Aug 2018",
+     "raw": "se-pa"
+    }
+   ]
+  },
+  {
+   "st": "South Carolina",
+   "ask": "Approved identifier",
+   "rule": "Each wild mushroom must be inspected and found safe by an approved mushroom identification expert, as set out in the state's Wild Mushroom Foraging section.",
+   "agency": "South Carolina Regulation 61-25",
+   "src": [
+    {
+     "n": "S.C. Regulation 61-25, Cornell Law copy",
+     "u": "https://www.law.cornell.edu/regulations/south-carolina/R-61-25-3.201",
+     "doc": "current rule",
+     "raw": "se-sc"
+    }
+   ]
+  },
+  {
+   "st": "Texas",
+   "ask": "Approval case by case",
+   "rule": "Wild mushrooms count as an approved source only if the regulatory authority has approved them. State guidance asks the food establishment for a one-time notification before use or sale, plus records.",
+   "agency": "Texas DSHS and local health departments",
+   "src": [
+    {
+     "n": "Texas DSHS guidance",
+     "u": "https://www.dshs.texas.gov/sites/default/files/foodestablishments/pdf/GuidanceDocs/E23-14686GuidanceDocMushroom.pdf",
+     "doc": "Sep 1, 2017",
+     "raw": "se-tx"
+    }
+   ]
+  },
+  {
+   "st": "Vermont",
+   "ask": "Certified identifier",
+   "rule": "Foragers must be trained to identify local species. Mushroom Mountain certification and the New Hampshire foraging license are approved trainings, others case by case. Records are kept for at least 90 days.",
+   "agency": "Vermont Department of Health",
+   "src": [
+    {
+     "n": "Vermont Department of Health, for foragers",
+     "u": "https://www.healthvermont.gov/sites/default/files/document/env-fl-foraged-mushrooms-retail.pdf",
+     "doc": "May 2025",
+     "raw": "se-vt-retail"
+    },
+    {
+     "n": "Vermont Department of Health, for restaurants",
+     "u": "https://www.healthvermont.gov/sites/default/files/document/env-fl-foraged-mushrooms-restaurants.pdf",
+     "doc": "undated sheet",
+     "raw": "se-vt-rest"
+    }
+   ]
+  },
+  {
+   "st": "Virginia",
+   "ask": "Approved identifier",
+   "rule": "A food establishment must be approved before it sells wild mushrooms. The harvester describes their qualifications and training to the state for approval and keeps sale records and labels.",
+   "agency": "Virginia Department of Agriculture and Consumer Services",
+   "src": [
+    {
+     "n": "2VAC5-585-320",
+     "u": "https://law.lis.virginia.gov/admincode/title2/agency5/chapter585/section320/",
+     "doc": "current rule",
+     "raw": "se-va-vdacs"
+    },
+    {
+     "n": "VDACS harvester application",
+     "u": "https://www.vdacs.virginia.gov/pdf/mushroom-harvester-application.pdf",
+     "doc": "Oct 2018",
+     "raw": "se-va-harv"
+    }
+   ]
+  },
+  {
+   "st": "Washington",
+   "ask": "Buyer records",
+   "rule": "Food establishments may take only listed species, from Washington, Oregon, Idaho, California, Montana and British Columbia, each identified in the fresh state. The identifier's written documentation is kept for ninety days.",
+   "agency": "Washington State Department of Health",
+   "src": [
+    {
+     "n": "WAC 246-215-03225",
+     "u": "https://app.leg.wa.gov/wac/default.aspx?cite=246-215-03225",
+     "doc": "current rule",
+     "raw": "se-wa"
+    }
+   ]
+  },
+  {
+   "st": "Wisconsin",
+   "ask": "Certified identifier",
+   "rule": "The forager must show credentials from an identification course by an accredited college, university or mycological society. The buyer keeps the purchase record for 90 days. Cutting, slicing or drying mushrooms needs a license.",
+   "agency": "Wisconsin DATCP",
+   "src": [
+    {
+     "n": "Wisconsin DATCP fact sheet",
+     "u": "https://datcp.wi.gov/Documents2/WildHarvestedMushroomsRetail.pdf",
+     "doc": "Feb 2026",
+     "raw": "se-wi"
+    }
+   ]
+  }
+ ],
+ "verified": 21,
+ "asks": {
+  "Certified identifier": 8,
+  "Not allowed": 2,
+  "License and records": 1,
+  "State license": 1,
+  "Approved identifier": 5,
+  "Approved source rule": 1,
+  "Buyer records": 2,
+  "Approval case by case": 1
+ },
+ "unchecked": [
+  "Alabama",
+  "Alaska",
+  "Arizona",
+  "Arkansas",
+  "California",
+  "Colorado",
+  "Connecticut",
+  "Delaware",
+  "Florida",
+  "Hawaii",
+  "Idaho",
+  "Louisiana",
+  "Maryland",
+  "Massachusetts",
+  "Mississippi",
+  "Missouri",
+  "Nebraska",
+  "Nevada",
+  "New Jersey",
+  "New Mexico",
+  "North Dakota",
+  "Oklahoma",
+  "Rhode Island",
+  "South Dakota",
+  "Tennessee",
+  "Utah",
+  "West Virginia",
+  "Wyoming"
+ ],
+ "maine": "The statute for Maine's wild mushroom harvesting certification program (22 M.R.S. section 2175) was shown as repealed by PL 2021, c. 125 when we read it on December 23, 2026. The page did not load on January 1, 2027, so Maine is not counted as checked.",
+ "cultivated": [
+  {
+   "st": "Illinois",
+   "rule": "Mushrooms with only a harvest cut are raw agricultural commodities. There is no restriction on selling them direct to consumers on the farm. Local health departments may regulate them at farmers markets, and wild mushrooms are banned from cottage food products.",
+   "src": {
+    "n": "University of Illinois Extension, regulations",
+    "u": "https://extension.illinois.edu/mushrooms/regulations",
+    "doc": "undated page",
+    "raw": "se-il-reg"
+   }
+  },
+  {
+   "st": "Ohio",
+   "rule": "Farms under $25,000 a year in produce sales may sell raw, unprocessed mushrooms to individuals and at farmers markets without a state inspection. Sales to licensed stores and restaurants need a produce safety inspection, which is free. Slicing, freezing or powdering brings in food processing rules.",
+   "src": {
+    "n": "Ohio Department of Agriculture fact sheet",
+    "u": "https://dam.assets.ohio.gov/image/upload/agri.ohio.gov/Food%20Safety/Fact%20Sheets/Mushroom_fact_sheet.pdf",
+    "doc": "Mar 2026",
+    "raw": "se-oh"
+   }
+  },
+  {
+   "st": "Wisconsin",
+   "rule": "Mushrooms are a raw agricultural product. No license is needed to wholesale unprocessed cultivated or wild mushrooms, in bulk or in retail packs. A license is required once they are cut, sliced or dried.",
+   "src": {
+    "n": "Wisconsin DATCP fact sheet",
+    "u": "https://datcp.wi.gov/Documents2/WildHarvestedMushroomsRetail.pdf",
+    "doc": "Feb 2026",
+    "raw": "se-wi"
+   }
+  }
+ ],
+ "extra": {
+  "ncFact": {
+   "n": "North Carolina Department of Agriculture fact sheet",
+   "u": "https://www.ncagr.gov/divisions/food-drug-protection/produce-safety-program/NC-Mushroom-Produce-Safety-Fact-Sheet/open",
+   "doc": "undated sheet",
+   "raw": "se-nc-fact"
+  },
+  "gaDph": {
+   "n": "Georgia rule 511-6-1-.04, Cornell Law copy",
+   "u": "https://www.law.cornell.edu/regulations/georgia/Ga-Comp-R-Regs-R-511-6-1-.04",
+   "doc": "current rule",
+   "raw": "se-ga-dph"
+  }
+ },
+ "prices": [
+  {
+   "k": "oyster",
+   "n": "Oyster",
+   "median": 12.5,
+   "lo": 10.0,
+   "hi": 18.0,
+   "listings": 5,
+   "sellers": 3,
+   "page": "/oyster-mushroom-price"
+  },
+  {
+   "k": "shiitake",
+   "n": "Shiitake",
+   "median": 12.5,
+   "lo": 11.67,
+   "hi": 12.5,
+   "listings": 3,
+   "sellers": 2,
+   "page": "/shiitake-mushroom-price"
+  },
+  {
+   "k": "lions-mane",
+   "n": "Lion's mane",
+   "median": 15.0,
+   "lo": 15.0,
+   "hi": 15.0,
+   "listings": 1,
+   "sellers": 1,
+   "page": "/lions-mane-price"
+  },
+  {
+   "k": "king-oyster",
+   "n": "King oyster",
+   "median": 20.0,
+   "lo": 15.0,
+   "hi": 25.0,
+   "listings": 2,
+   "sellers": 2,
+   "page": "/oyster-mushroom-price"
+  },
+  {
+   "k": "maitake",
+   "n": "Maitake",
+   "median": 18.0,
+   "lo": 15.0,
+   "hi": 18.0,
+   "listings": 6,
+   "sellers": 3,
+   "page": "/mushroom-price-per-pound"
+  },
+  {
+   "k": "chanterelle",
+   "n": "Chanterelle, wild",
+   "median": 35.5,
+   "lo": 26.99,
+   "hi": 48.0,
+   "listings": 12,
+   "sellers": 4,
+   "page": "/chanterelle-price"
+  },
+  {
+   "k": "morel",
+   "n": "Morel, wild",
+   "median": 52.5,
+   "lo": 35.0,
+   "hi": 75.9,
+   "listings": 8,
+   "sellers": 3,
+   "page": "/morel-mushroom-price"
+  }
+ ],
+ "budgets": {
+  "va": {
+   "lbSold": 1680,
+   "total": 18904.77,
+   "noLabor": 7158.77,
+   "perLbTotal": 11.25,
+   "perLbNoLabor": 4.26,
+   "perLbLabor": 6.99,
+   "price": 12.5,
+   "breakEvenLb": 1512,
+   "logs": 500,
+   "src": {
+    "n": "Virginia Cooperative Extension, ANR-102, 500-log shiitake budget",
+    "u": "https://www.pubs.ext.vt.edu/ANR/ANR-102/ANR-102.html",
+    "doc": "published Nov 2019, with 2012 to 2013 prices",
+    "raw": "sh-vt"
+   }
+  },
+  "fa": {
+   "price": 10,
+   "profitLb": 3,
+   "costLb": 7,
+   "lbWeek": 134,
+   "goal": 400,
+   "src": {
+    "n": "Fungi Ally and Cornell Small Farms booklet, SARE LNE19-376",
+    "u": "https://projects.sare.org/media/pdf/F/u/n/FungiAlly_Methods_of_Commercial_Cultivation_FINAL103019.pdf",
+    "doc": "2019",
+    "raw": "sh-fa-methods"
+   }
+  },
+  "uvm": {
+   "market": "15 to 20",
+   "wholesale": "12 to 13",
+   "src": {
+    "n": "Cornell and University of Vermont shiitake guide",
+    "u": "https://www.uvm.edu/d10-files/documents/2025-02/ShiitakeGuide-1.pdf",
+    "doc": "2013 guide",
+    "raw": "sh-uvm"
+   }
+  }
+ }
+}

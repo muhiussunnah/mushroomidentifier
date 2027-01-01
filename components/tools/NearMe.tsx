@@ -2,6 +2,7 @@
 
 import { useState } from 'react'
 import { isZip, searchPlaces } from '@/components/tools/places'
+import photoCredits from '@/lib/data/species-photos.json'
 
 /* Live lookup against the public iNaturalist API, straight from the reader's browser. Nothing is sent to or stored by our server. */
 const TAXA = '50814,152032,83737,53277'
@@ -9,6 +10,13 @@ const API = 'https://api.inaturalist.org/v1/'
 const card: React.CSSProperties = { background: 'var(--bg-card)', border: '1px solid var(--border)' }
 const field: React.CSSProperties = { background: 'var(--bg-secondary)', color: 'var(--text-primary)', border: '1px solid var(--border-hover)' }
 const btn: React.CSSProperties = { background: 'var(--accent)', color: '#fff', border: 0 }
+/** Photos that may be shown on a site with ads: public domain, CC BY and CC BY-SA. Anything else falls back to our own licensed copy of the species. */
+const OPEN = new Set(['cc0', 'pd', 'cc-by', 'cc-by-sa'])
+const ours = photoCredits as Record<string, string>
+function pick(id: number, p?: { medium_url?: string; attribution?: string; license_code?: string | null }): { img?: string; by?: string } {
+  if (p?.medium_url && p.license_code && OPEN.has(p.license_code)) return { img: p.medium_url, by: p.attribution }
+  return ours[id] ? { img: `/tools/species/${id}.jpg`, by: ours[id] } : {}
+}
 type Item = { id: number; name: string; latin: string; n: number; img?: string; by?: string }
 type Where = { lat?: number; lng?: number; placeId?: number; label: string }
 
@@ -35,7 +43,7 @@ export default function NearMe() {
       setTotal(j.total_results)
       setItems(j.results.map((x: { count: number; taxon: { id: number; name: string; preferred_common_name?: string; default_photo?: { square_url?: string; medium_url?: string; attribution?: string; license_code?: string | null } } }) => ({
         id: x.taxon.id, latin: x.taxon.name, name: x.taxon.preferred_common_name ?? x.taxon.name, n: x.count,
-        img: x.taxon.default_photo?.license_code ? x.taxon.default_photo.medium_url : undefined, by: x.taxon.default_photo?.attribution,
+        ...pick(x.taxon.id, x.taxon.default_photo),
       })))
       setState('done')
     } catch { setState('error'); setMsg('iNaturalist did not answer. Please try again in a minute.') }

@@ -1,0 +1,774 @@
+{
+ "read": "2027-01-01",
+ "src": {
+  "ffReady": {
+   "n": "Field and Forest Products, ready-to-fruit block sheet",
+   "u": "https://fieldforest.net/how-to-grow-lion-s-mane-from-ready-to-fruit-blocks/",
+   "kind": "Supplier"
+  },
+  "ffDiy": {
+   "n": "Field and Forest Products, DIY grow block sheet",
+   "u": "https://fieldforest.net/how-to-make-lion-s-mane-grow-blocks/",
+   "kind": "Supplier"
+  },
+  "ffLogs": {
+   "n": "Field and Forest Products, log and totem sheet",
+   "u": "https://fieldforest.net/how-to-grow-lion-s-mane-and-comb-tooth-on-logs/",
+   "kind": "Supplier"
+  },
+  "nsKit": {
+   "n": "North Spore, kit instruction sheet",
+   "u": "https://cdn.shopify.com/s/files/1/2418/8179/files/LionsMane_FruitingBlock_Instructions.pdf",
+   "kind": "Supplier"
+  },
+  "tlKit": {
+   "n": "True Leaf Market, block instruction sheet",
+   "u": "https://cdn.shopify.com/s/files/1/2016/2681/files/lion-mane-mushroom-block-instructions.pdf",
+   "kind": "Supplier"
+  },
+  "mbKit": {
+   "n": "Mycoboutique, cultivation sheet",
+   "u": "https://cdn.shopify.com/s/files/1/0441/9826/4992/files/Lion_s_mane_en_170110.pdf",
+   "kind": "Supplier"
+  },
+  "fwf": {
+   "n": "Far West Fungi, kit questions",
+   "u": "https://farwestfungi.com/pages/mini-farm-frequently-asked-questions",
+   "kind": "Supplier"
+  },
+  "johnny": {
+   "n": "Johnny's Selected Seeds, sawdust spawn tech sheet (2024)",
+   "u": "https://www.johnnyseeds.com/on/demandware.static/-/Library-Sites-JSSSharedLibrary/default/dw80041e3f/assets/information/8824-lions-mane-sawdust-spawn-tech-sheet.pdf",
+   "kind": "Supplier"
+  },
+  "cornell15": {
+   "n": "Cornell Small Farms, totem trial report (2015)",
+   "u": "https://smallfarms.cornell.edu/2015/04/lions-mane/",
+   "kind": "Extension"
+  },
+  "cornellNews": {
+   "n": "Cornell Chronicle (2012)",
+   "u": "https://news.cornell.edu/stories/2012/04/interest-gourmet-fungi-mushrooming",
+   "kind": "Extension"
+  },
+  "cornellOut": {
+   "n": "Cornell Small Farms, outdoor production",
+   "u": "https://smallfarms.cornell.edu/resources/outdoor-production/",
+   "kind": "Extension"
+  },
+  "cornell7": {
+   "n": "Cornell Small Farms, seven stages of cultivation",
+   "u": "https://smallfarms.cornell.edu/resources/methods-of-commercial-mushroom-cultivation-in-the-northeastern-united-states/2-seven-stages-of-cultivation/",
+   "kind": "Extension"
+  },
+  "atila": {
+   "n": "Atila 2019, Journal of Agriculture Faculty of Ege University",
+   "u": "https://dergipark.org.tr/en/pub/zfdergi/article/528957",
+   "kind": "Trial"
+  },
+  "lu25": {
+   "n": "Horticulturae 11:1220 (2025)",
+   "u": "https://www.mdpi.com/2311-7524/11/10/1220",
+   "kind": "Trial"
+  },
+  "lu24": {
+   "n": "Frontiers in Plant Science (2024)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11671258/",
+   "kind": "Trial"
+  },
+  "thai23": {
+   "n": "Scientific Reports (2023)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10432537/",
+   "kind": "Trial"
+  },
+  "soy23": {
+   "n": "Horticulturae 9:693 (2023)",
+   "u": "https://www.mdpi.com/2311-7524/9/6/693",
+   "kind": "Trial"
+  },
+  "plos23": {
+   "n": "PLOS One (2023)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10231760/",
+   "kind": "Trial"
+  },
+  "blue26": {
+   "n": "Plant Foods for Human Nutrition (2026)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13447471/",
+   "kind": "Trial"
+  }
+ },
+ "methods": [
+  {
+   "k": "kit",
+   "n": "Ready block or kit",
+   "start": "Day you cut the bag",
+   "weight": true,
+   "steps": [
+    {
+     "n": "Fully colonized",
+     "unit": "none",
+     "lo": 0,
+     "hi": 0,
+     "text": "Before it ships",
+     "how": "A ready block ships white all through. Field and Forest says it can wait up to 4 weeks in the fridge, Mycoboutique a month, Far West Fungi up to two weeks.",
+     "src": [
+      "ffReady",
+      "mbKit",
+      "fwf"
+     ]
+    },
+    {
+     "n": "First pins",
+     "unit": "d",
+     "lo": 12,
+     "hi": 18,
+     "text": "",
+     "how": "12 to 18 days after opening, says Field and Forest. North Spore says within two weeks of slicing.",
+     "src": [
+      "ffReady",
+      "nsKit"
+     ]
+    },
+    {
+     "n": "First harvest",
+     "unit": "d",
+     "lo": 16,
+     "hi": 25,
+     "text": "",
+     "how": "Pins plus 4 to 7 days, the time North Spore gives. True Leaf Market says 5 to 7 days from the first sign of growth.",
+     "src": [
+      "nsKit",
+      "tlKit"
+     ]
+    },
+    {
+     "n": "Second harvest",
+     "unit": "d",
+     "lo": 34,
+     "hi": 53,
+     "text": "",
+     "how": "First harvest plus 2 to 3 weeks of rest (Field and Forest) and 4 to 7 days of growth. True Leaf Market gives a shorter rest of 1 to 2 weeks.",
+     "src": [
+      "ffReady",
+      "tlKit"
+     ]
+    }
+   ],
+   "after": "Field and Forest counts 4 to 6 fruitings as typical, each a little later and smaller. North Spore mentions up to four, Mycoboutique up to three, and True Leaf Market puts the whole run at 1 to 3 months."
+  },
+  {
+   "k": "diy",
+   "n": "Pellet block you make from grain spawn",
+   "start": "Day you mix in the spawn",
+   "weight": true,
+   "steps": [
+    {
+     "n": "Fully colonized",
+     "unit": "d",
+     "lo": 14,
+     "hi": 21,
+     "text": "",
+     "how": "2 to 3 weeks at 68 to 72°F. Field and Forest asks for 20 days before you open the bag, and Cornell Small Farms lists 21 days for most specialty mushrooms on sawdust.",
+     "src": [
+      "ffDiy",
+      "cornell7"
+     ]
+    },
+    {
+     "n": "First pins",
+     "unit": "d",
+     "lo": 24,
+     "hi": 42,
+     "text": "",
+     "how": "10 to 21 days after you open the bag (Field and Forest), counted from the end of incubation.",
+     "src": [
+      "ffDiy"
+     ]
+    },
+    {
+     "n": "First harvest",
+     "unit": "d",
+     "lo": 28,
+     "hi": 49,
+     "text": "",
+     "how": "Pins plus 4 to 7 days, the time North Spore gives for its ready blocks.",
+     "src": [
+      "nsKit"
+     ]
+    },
+    {
+     "n": "Second harvest",
+     "unit": "d",
+     "lo": 46,
+     "hi": 77,
+     "text": "",
+     "how": "First harvest plus 2 to 3 weeks of rest and 4 to 7 days of growth, the rule Field and Forest gives for ready blocks.",
+     "src": [
+      "ffReady"
+     ]
+    }
+   ],
+   "after": "This recipe uses a lot of spawn: 1 1/2 cups of grain spawn for 5 cups of pellets. Field and Forest notes that incubation time varies with temperature and spawn rate."
+  },
+  {
+   "k": "trial",
+   "n": "Sterilized sawdust bag, 3% spawn (trial data)",
+   "start": "Day you inoculate the bag",
+   "weight": true,
+   "steps": [
+    {
+     "n": "Fully colonized",
+     "unit": "d",
+     "lo": 22,
+     "hi": 33,
+     "text": "",
+     "how": "22.4 to 32.8 days at 25°C (77°F) across five oak sawdust mixes in 1 kg bags (Atila 2019). A 2025 trial needed 28 to 33 days at 68 to 75°F.",
+     "src": [
+      "atila",
+      "lu25"
+     ]
+    },
+    {
+     "n": "First pins",
+     "unit": "d",
+     "lo": 26,
+     "hi": 41,
+     "text": "",
+     "how": "Day 26.0 to 41.0 after inoculation in the same trial.",
+     "src": [
+      "atila"
+     ]
+    },
+    {
+     "n": "First harvest",
+     "unit": "d",
+     "lo": 30,
+     "hi": 48,
+     "text": "",
+     "how": "Day 29.6 to 47.6 in the same trial, 3.6 to 6.6 days after the pins. Plain oak sawdust took 34.6 days. Other trials picked at day 47 or saw the first mushrooms at 50 to 60 days.",
+     "src": [
+      "atila",
+      "thai23",
+      "lu24"
+     ]
+    },
+    {
+     "n": "Second harvest",
+     "unit": "none",
+     "lo": 0,
+     "hi": 0,
+     "text": "Not timed",
+     "how": "The trial picked two flushes but printed no date for the second one.",
+     "src": [
+      "atila"
+     ]
+    }
+   ],
+   "after": "Days are rounded to whole days. The trial rooms were held at 61 to 68°F and 85 to 90% humidity for fruiting, steadier than a kitchen."
+  },
+  {
+   "k": "log",
+   "n": "Log or totem outdoors",
+   "start": "Day you inoculate",
+   "weight": false,
+   "steps": [
+    {
+     "n": "Totem bag stage ends",
+     "unit": "m",
+     "lo": 4,
+     "hi": 6,
+     "text": "",
+     "how": "Totems sit in a bag at 60 to 80°F for 4 to 6 months, then go outside (Field and Forest). Drilled logs go straight to the shade.",
+     "src": [
+      "ffLogs"
+     ]
+    },
+    {
+     "n": "First mushrooms",
+     "unit": "m",
+     "lo": 12,
+     "hi": 24,
+     "text": "",
+     "how": "Logs and stumps 1 to 2 years, pillars within a year (Johnny's). Field and Forest says typically a full year later, in fall. The Cornell totem trial waited two years.",
+     "src": [
+      "johnny",
+      "ffLogs",
+      "cornell15"
+     ]
+    },
+    {
+     "n": "Peak seasons",
+     "unit": "y",
+     "lo": 2,
+     "hi": 3,
+     "text": "",
+     "how": "Cornell's beech totems, inoculated in 2008, fruited in earnest in their third and fourth seasons, 2010 and 2011.",
+     "src": [
+      "cornell15"
+     ]
+    },
+    {
+     "n": "Yields fall",
+     "unit": "y",
+     "lo": 4,
+     "hi": 5,
+     "text": "",
+     "how": "In the same trial production declined significantly in the last two seasons, 2012 and 2013.",
+     "src": [
+      "cornell15"
+     ]
+    }
+   ],
+   "after": "Cornell Small Farms says lion's mane typically fruits once a year, in the fall. Johnny's rule for northern climates: a log produces for about as many years as it is inches thick."
+  }
+ ],
+ "grow": {
+  "lo": 4,
+  "hi": 7,
+  "trialLo": 3.6,
+  "trialHi": 6.6
+ },
+ "stages": [
+  {
+   "src": "ffReady",
+   "setup": "Ready block",
+   "col": "Done",
+   "pin": "12 to 18 days after opening",
+   "harvest": "When spines reach 1/4 inch",
+   "next": "Again after 2 to 3 weeks of rest, 4 to 6 fruitings"
+  },
+  {
+   "src": "nsKit",
+   "setup": "Ready block",
+   "col": "Done",
+   "pin": "Within two weeks of slicing",
+   "harvest": "4 to 7 days after pins",
+   "next": "One week break, up to four fruitings"
+  },
+  {
+   "src": "tlKit",
+   "setup": "Ready block",
+   "col": "Done",
+   "pin": "Not given",
+   "harvest": "5 to 7 days from first growth",
+   "next": "Dormant 1 to 2 weeks, fruits over 1 to 3 months"
+  },
+  {
+   "src": "mbKit",
+   "setup": "Ready block",
+   "col": "Done",
+   "pin": "Not given",
+   "harvest": "At fist size, before spores drop",
+   "next": "Up to three flushes"
+  },
+  {
+   "src": "ffDiy",
+   "setup": "Pellets, bran, 1 1/2 cups grain spawn",
+   "col": "2 to 3 weeks at 68 to 72°F (20 days)",
+   "pin": "10 to 21 days after opening",
+   "harvest": "Not given",
+   "next": "Not given"
+  },
+  {
+   "src": "cornell7",
+   "setup": "Most specialty kinds on sawdust",
+   "col": "21 days",
+   "pin": "Not given",
+   "harvest": "Not given",
+   "next": "Not given"
+  },
+  {
+   "src": "atila",
+   "setup": "1 kg bags, 3% spawn, five oak sawdust mixes",
+   "col": "22.4 to 32.8 days",
+   "pin": "Day 26.0 to 41.0",
+   "harvest": "Day 29.6 to 47.6",
+   "next": "Two flushes, no dates"
+  },
+  {
+   "src": "lu25",
+   "setup": "Bags, 30 g spawn, ten mixes",
+   "col": "28 to 33 days, then 7 days at 64°F",
+   "pin": "7 to 8 days after moving to the fruiting room",
+   "harvest": "Not given",
+   "next": "Not given"
+  },
+  {
+   "src": "lu24",
+   "setup": "Bags, corn cob and straw mix",
+   "col": "30 days, then 10 days of ripening",
+   "pin": "First mushrooms 50 to 60 days after inoculation",
+   "harvest": "Not given",
+   "next": "Not given"
+  },
+  {
+   "src": "plos23",
+   "setup": "3.5 kg bags, 5% spawn, corn stover",
+   "col": "25 days at 75°F",
+   "pin": "Not given",
+   "harvest": "Best yield in week 2 of fruiting",
+   "next": "Not given"
+  },
+  {
+   "src": "soy23",
+   "setup": "750 g bottles, rubberwood sawdust",
+   "col": "15.7 to 19.3 days",
+   "pin": "Not given",
+   "harvest": "18 days after the lids came off",
+   "next": "First crop only"
+  },
+  {
+   "src": "thai23",
+   "setup": "750 g bottles, sawdust mix",
+   "col": "Moved to the cropping room after 7 days",
+   "pin": "Not given",
+   "harvest": "Day 47 after spawning",
+   "next": "One harvest"
+  }
+ ],
+ "params": [
+  {
+   "stage": "Spawn run",
+   "src": "ffDiy",
+   "temp": "68 to 72°F",
+   "rh": "Closed bag",
+   "air": "Keep the filter patch clear",
+   "light": "Not given"
+  },
+  {
+   "stage": "Spawn run",
+   "src": "atila",
+   "temp": "73 to 81°F (25 ± 2°C)",
+   "rh": "Not given",
+   "air": "Not given",
+   "light": "Dark"
+  },
+  {
+   "stage": "Spawn run",
+   "src": "lu25",
+   "temp": "68 to 75°F, then 64°F for a week",
+   "rh": "Not given",
+   "air": "Not given",
+   "light": "Dark"
+  },
+  {
+   "stage": "Spawn run",
+   "src": "lu24",
+   "temp": "77°F, then 63 to 72°F for 10 days",
+   "rh": "60%",
+   "air": "Not given",
+   "light": "Dark"
+  },
+  {
+   "stage": "Spawn run",
+   "src": "cornell7",
+   "temp": "No figure",
+   "rh": "No figure",
+   "air": "CO2 not important",
+   "light": "Not important"
+  },
+  {
+   "stage": "Fruiting",
+   "src": "ffReady",
+   "tf": [
+    55,
+    65
+   ],
+   "rhv": [
+    70,
+    80
+   ],
+   "temp": "55 to 65°F",
+   "rh": "70 to 80%",
+   "air": "Regular fresh air",
+   "light": "8 to 12 hours a day, indirect"
+  },
+  {
+   "stage": "Fruiting",
+   "src": "ffDiy",
+   "tf": [
+    55,
+    70
+   ],
+   "rhv": [
+    70,
+    85
+   ],
+   "temp": "55 to 70°F",
+   "rh": "70 to 85%",
+   "air": "Not given",
+   "light": "Not given"
+  },
+  {
+   "stage": "Fruiting",
+   "src": "tlKit",
+   "tf": [
+    55,
+    70
+   ],
+   "temp": "55 to 70°F",
+   "rh": "Mist 1 to 3 times a day under a tent",
+   "air": "Fan 1 to 3 times a day",
+   "light": "A few hours of ambient light"
+  },
+  {
+   "stage": "Fruiting",
+   "src": "mbKit",
+   "tf": [
+    61,
+    70
+   ],
+   "rhv": [
+    85,
+    95
+   ],
+   "temp": "61 to 70°F (16 to 21°C)",
+   "rh": "85 to 95%",
+   "air": "Fresh air, no drafts",
+   "light": "Ambient or fluorescent"
+  },
+  {
+   "stage": "Fruiting",
+   "src": "cornell7",
+   "temp": "No figure",
+   "rh": "Above 85% for the first 4 days, then near 80%",
+   "air": "CO2 below 1,000 ppm for most species",
+   "light": "Shop lights are enough"
+  },
+  {
+   "stage": "Fruiting",
+   "src": "atila",
+   "tf": [
+    61,
+    68
+   ],
+   "rhv": [
+    85,
+    90
+   ],
+   "temp": "61 to 68°F (18 ± 2°C)",
+   "rh": "85 to 90%",
+   "air": "CO2 below 1,200 ppm",
+   "light": "1,000 lux, 8 hours a day"
+  },
+  {
+   "stage": "Fruiting",
+   "src": "lu25",
+   "tf": [
+    61,
+    72
+   ],
+   "rhv": [
+    85,
+    90
+   ],
+   "temp": "61 to 72°F",
+   "rh": "85 to 90%",
+   "air": "Aired daily",
+   "light": "Not given"
+  },
+  {
+   "stage": "Fruiting",
+   "src": "lu24",
+   "tf": [
+    59,
+    64
+   ],
+   "rhv": [
+    90,
+    95
+   ],
+   "temp": "59 to 64°F",
+   "rh": "90 to 95%",
+   "air": "CO2 0.03% (300 ppm)",
+   "light": "Weak scattered light"
+  },
+  {
+   "stage": "Fruiting",
+   "src": "plos23",
+   "tf": [
+    66,
+    66
+   ],
+   "rhv": [
+    75,
+    85
+   ],
+   "temp": "66°F",
+   "rh": "75 to 85%",
+   "air": "Continuous fresh air",
+   "light": "Not given"
+  },
+  {
+   "stage": "Fruiting",
+   "src": "thai23",
+   "tf": [
+    61,
+    61
+   ],
+   "rhv": [
+    65,
+    75
+   ],
+   "temp": "61°F",
+   "rh": "65 to 75%",
+   "air": "Not given",
+   "light": "8 hours a day"
+  }
+ ],
+ "trials": [
+  {
+   "src": "atila",
+   "on": "Oak sawdust alone, 1 kg bag",
+   "grams": "97.2 g in two flushes",
+   "be": "27.8%",
+   "share": 9.7
+  },
+  {
+   "src": "atila",
+   "on": "Oak sawdust with 20% grape pomace, 1 kg bag",
+   "grams": "225.0 g in two flushes",
+   "be": "64.3%",
+   "share": 22.5
+  },
+  {
+   "src": "atila",
+   "on": "Oak sawdust with 20% green walnut hull, 1 kg bag",
+   "grams": "53.3 g in two flushes",
+   "be": "15.2%",
+   "share": 5.3
+  },
+  {
+   "src": "thai23",
+   "on": "Rubber sawdust, corn cob and rice bran, 750 g bottle",
+   "grams": "113.22 g, one harvest",
+   "be": "42.61%",
+   "share": 15.1
+  },
+  {
+   "src": "blue26",
+   "on": "Oak sawdust with 15% wheat bran, 1.5 kg bag, kept dark",
+   "grams": "134.8 g",
+   "be": "27.0%",
+   "share": 9.0
+  },
+  {
+   "src": "blue26",
+   "on": "Same bag with 8 hours of blue light a day",
+   "grams": "192.7 g",
+   "be": "38.5%",
+   "share": 12.8
+  },
+  {
+   "src": "plos23",
+   "on": "Corn stover mix, 3.5 kg bag",
+   "grams": "438 g by week 2",
+   "be": "38%",
+   "share": 12.5
+  },
+  {
+   "src": "soy23",
+   "on": "Rubberwood sawdust, 750 g bottle, first crop",
+   "grams": "Not given",
+   "be": "15.57%, or 35.60% with 4% soybean meal",
+   "share": null
+  },
+  {
+   "src": "lu24",
+   "on": "Corn cob, rice straw and wheat bran bag",
+   "grams": "445.69 g",
+   "be": "89.14%",
+   "share": null
+  },
+  {
+   "src": "lu25",
+   "on": "Wood chip control and nine straw mixes",
+   "grams": "250 g average mushroom on the control",
+   "be": "70.47 to 92.31%",
+   "share": null
+  }
+ ],
+ "yield": {
+  "gKgLo": 53.3,
+  "gKgHi": 225.0,
+  "beLo": 15.2,
+  "beHi": 64.3,
+  "oakG": 97.2,
+  "oakBe": 27.8,
+  "bestBe": 92.31,
+  "third": 0.3333,
+  "kitLbLo": 1.5,
+  "kitLbHi": 2,
+  "logLb": 2,
+  "logPeakLb": 0.4
+ },
+ "logs": [
+  {
+   "src": "ffLogs",
+   "first": "Typically 1 year or more, in fall",
+   "detail": "Totems: 4 to 6 months in a bag at 60 to 80°F first. Fruits early summer through fall. One 5 lb bag of sawdust spawn does 12 to 16 drilled logs or 6 totems."
+  },
+  {
+   "src": "johnny",
+   "first": "Logs and stumps 1 to 2 years, pillars within a year",
+   "detail": "A log yields for about as many years as it is inches thick in northern climates. Forced soaking needs about 8 weeks between crops and works better with shiitake."
+  },
+  {
+   "src": "cornell15",
+   "first": "Two years",
+   "detail": "About 30 beech totem stacks for each of four strains, one lion's mane and three of its cousin Hericium americanum. Low yields in the first two seasons, peak in the third and fourth, decline after. Peak yields were mostly at or above 0.4 pounds per log a year. Two strains fruited on 60% and 80% of stacks, against about 95% for well-managed shiitake logs."
+  },
+  {
+   "src": "cornellNews",
+   "first": "About a year",
+   "detail": "Around two pounds of lion's mane per log on 1-foot totems, fruiting often more than once a year for three to five years."
+  },
+  {
+   "src": "cornellOut",
+   "first": "Not given",
+   "detail": "Typically fruits one time per year, in the fall."
+  }
+ ],
+ "atila": [
+  {
+   "n": "Oak sawdust alone",
+   "run": 25.2,
+   "pin": 30.6,
+   "harvest": 34.6,
+   "total": 97.2,
+   "be": 27.8
+  },
+  {
+   "n": "With 20% green walnut hull",
+   "run": 32.8,
+   "pin": 41.0,
+   "harvest": 47.6,
+   "total": 53.3,
+   "be": 15.2
+  },
+  {
+   "n": "With 20% tea waste",
+   "run": 25.4,
+   "pin": 31.2,
+   "harvest": 37.8,
+   "total": 131.3,
+   "be": 37.5
+  },
+  {
+   "n": "With 20% grape pomace",
+   "run": 22.4,
+   "pin": 26.0,
+   "harvest": 29.6,
+   "total": 225.0,
+   "be": 64.3
+  },
+  {
+   "n": "With 20% olive press cake",
+   "run": 30.2,
+   "pin": 36.8,
+   "harvest": 40.4,
+   "total": 134.7,
+   "be": 38.5
+  }
+ ]
+}

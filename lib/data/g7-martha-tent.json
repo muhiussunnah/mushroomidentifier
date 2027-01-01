@@ -1,0 +1,114 @@
+{
+ "read": "2027-01-01",
+ "ppmToUg": 1830,
+ "roomPpm": 450,
+ "rates": [
+  {
+   "k": "king18",
+   "n": "King oyster, fruiting at 18°C (64°F)",
+   "r": 108.8,
+   "measured": true
+  },
+  {
+   "k": "king21",
+   "n": "King oyster, fruiting at 21°C (70°F)",
+   "r": 129.1,
+   "measured": true
+  },
+  {
+   "k": "king24",
+   "n": "King oyster, fruiting at 24°C (75°F)",
+   "r": 150.8,
+   "measured": true
+  },
+  {
+   "k": "shiitake",
+   "n": "Shiitake, fruiting at 24°C (75°F)",
+   "r": 26.7,
+   "measured": true
+  },
+  {
+   "k": "high",
+   "n": "Other mushroom, high case (king oyster rate at 21°C)",
+   "r": 129.1,
+   "measured": false
+  },
+  {
+   "k": "low",
+   "n": "Other mushroom, low case (shiitake rate)",
+   "r": 26.7,
+   "measured": false
+  }
+ ],
+ "other": [
+  [
+   "Pearl oyster, spawn run at 20 to 25°C",
+   53.5
+  ],
+  [
+   "Shiitake, spawn run at 21°C",
+   24.9
+  ],
+  [
+   "Shiitake, spawn run at 24°C",
+   35.6
+  ]
+ ],
+ "targets": [
+  {
+   "ppm": 800,
+   "who": "Mercy For Animals farm guide: controller set at 700 to 800 ppm"
+  },
+  {
+   "ppm": 1000,
+   "who": "Our temperature chart: below 1,000 ppm for most kinds"
+  },
+  {
+   "ppm": 1500,
+   "who": "GroCycle: start between 1,200 and 1,500 ppm"
+  },
+  {
+   "ppm": 2000,
+   "who": "GroCycle: above 2,000 ppm stems stretch and caps stay small"
+  }
+ ],
+ "shelfLb": 20,
+ "src": {
+  "co2": [
+   "Sustainability, 2023",
+   "https://www.mdpi.com/2071-1050/15/24/16740"
+  ],
+  "sare": [
+   "SARE project GW20-210, University of Arizona",
+   "https://projects.sare.org/project-reports/gw20-210/"
+  ],
+  "vp": [
+   "National Weather Service, vapor pressure",
+   "https://www.weather.gov/media/epz/wxcalc/vaporPressure.pdf"
+  ],
+  "mr": [
+   "National Weather Service, mixing ratio",
+   "https://www.weather.gov/media/epz/wxcalc/mixingRatio.pdf"
+  ],
+  "shelf": [
+   "Sunnydaze 4-tier greenhouse manual",
+   "https://media.tractorsupply.com/is/content/TractorSupplyCompany/tsc/product/2/09/59/84/2095984_Man1.pdf"
+  ],
+  "mfa": [
+   "Mercy For Animals, Critical Elements of a Mushroom Fruiting Room",
+   "https://file-cdn.mercyforanimals.org/mercy4animals.wpengine.com/sites/604/2025/03/Critical-Elements-of-a-Mushroom-Fruiting-Room.pdf"
+  ],
+  "gro": [
+   "GroCycle",
+   "https://grocycle.com/how-to-build-a-martha-grow-tent/"
+  ],
+  "ns": [
+   "North Spore",
+   "https://northspore.com/blogs/the-black-trumpet/martha-tent-aka-martha-tek-or-martha-technique-step-by-step-tutorial"
+  ],
+  "men": [
+   "DIY Mushroom Cultivation (Arevalo), excerpt",
+   "https://www.motherearthnews.com/organic-gardening/how-to-build-a-home-fruiting-chamber-ze0z1908zwoo/"
+  ]
+ }
+}

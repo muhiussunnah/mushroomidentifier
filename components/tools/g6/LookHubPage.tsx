@@ -9,6 +9,8 @@ import { TOOL_TITLES, liveToolTitle } from '@/lib/tools'
 import { toolSchema, toolMetadata, longDate, shortDate } from '@/lib/tool-page'
 
 const PAGE: Record<string, string> = { chanterelle: '/false-chanterelle-vs-chanterelle', chicken: '/chicken-of-the-woods-look-alikes', hen: '/hen-of-the-woods-look-alikes', oyster: '/oyster-mushroom-look-alikes', honey: '/honey-mushroom-look-alikes', 'lions-mane': '/lions-mane-look-alikes', puffball: '/puffball-mushroom-look-alikes', matsutake: '/matsutake-look-alikes' }
+// Detail pages added later (gems7). They join the index cards and the list of checker pages once they are live.
+const LATER: Record<string, string> = { 'turkey-tail': '/turkey-tail-look-alikes', 'shaggy-mane': '/shaggy-mane-look-alikes', lobster: '/lobster-mushroom-look-alikes', 'king-bolete': '/king-bolete-look-alikes', pheasant: '/dryads-saddle-look-alikes', chaga: '/chaga-look-alikes' }
 const hub = lookData.hub
 const pairs = hub.flatMap((h) => { const t = [...h.top, ...(h.tox && !h.top.some((x) => x.l === h.tox!.l) ? [{ ...h.tox, e: 'Poisonous' }] : [])]; return t.filter((x) => x.e).map((x) => ({ h, x })) }).sort((a, b) => b.x.c - a.x.c).slice(0, 12)
 const rate = [...hub].map((h) => ({ h, r: (h.top[0].c / h.obs) * 1000 })).sort((a, b) => b.r - a.r)
@@ -46,7 +48,7 @@ export default function LookHubPage({ slug }: { slug: string }) {
       </Takeaways>
       <Section>
         <H2 id="index">Search the Look-Alike Index</H2>
-        <LookIndex rows={hub.map((h) => ({ ...h, href: PAGE[h.k] && liveToolTitle(PAGE[h.k]) ? PAGE[h.k] : undefined }))} />
+        <LookIndex rows={hub.map((h) => { const p = PAGE[h.k] ?? LATER[h.k]; return { ...h, href: p && liveToolTitle(p) ? p : undefined } })} />
         <P>The number is how many US records carried both names. The list shows the top species from other groups, so close relatives of the same mushroom are left out.</P>
       </Section>
       <PrimeBanner sub={`top-${slug.slice(1)}`} />
@@ -76,7 +78,7 @@ export default function LookHubPage({ slug }: { slug: string }) {
           <li><B>Name the tree or ground.</B> Chanterelles come from soil. Jack-o&apos;-lanterns come from wood, even when it is buried.</li>
           <li><B>Take a print.</B> A <A href="/spore-print">spore print</A> costs one night and separates honey mushrooms from galerinas.</li>
         </Bullets>
-        <P>Pages with a full checker: {Object.entries(PAGE).map(([k, p], i, a) => (<span key={k}>{i ? (i === a.length - 1 ? ' and ' : ', ') : ''}<To slug={p}>{of(k).name.toLowerCase()}</To></span>))}.</P>
+        <P>Pages with a full checker: {[...Object.entries(PAGE), ...Object.entries(LATER).filter(([, p]) => liveToolTitle(p))].map(([k, p], i, a) => (<span key={k}>{i ? (i === a.length - 1 ? ' and ' : ', ') : ''}<To slug={p}>{of(k).name.toLowerCase()}</To></span>))}.</P>
       </Section>
       <Section>
         <H2 id="method">Sources and Limits</H2>

@@ -1,0 +1,304 @@
+{
+ "read": "2027-01-01",
+ "sources": {
+  "review2023": {
+   "n": "Liu and others 2023, Journal of Fungi 9:855",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10455658/",
+   "raw": "mo-pmc10455658"
+  },
+  "liu2018": {
+   "n": "Liu and others 2018, Critical Reviews in Biotechnology 38:259 (summary)",
+   "u": "https://openalex.org/works/W2623847188",
+   "raw": "mo-oa-liu2018"
+  },
+  "shi2022": {
+   "n": "Shi and others 2022, Journal of Fungi 8:1107 (summary)",
+   "u": "https://doi.org/10.3390/jof8101107",
+   "raw": "mo-oa-shi2022"
+  },
+  "ash2024": {
+   "n": "Microorganisms 2024, wood ash field trial",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11676116/",
+   "raw": "mo-pmc11676116"
+  },
+  "sareMsu": {
+   "n": "SARE project LNC19-416, Michigan State University, final report",
+   "u": "https://projects.sare.org/project-reports/lnc19-416/",
+   "raw": "mo-sare-lnc19"
+  },
+  "breakeven": {
+   "n": "Lee, Swinton and Bonito 2024, Plants, People, Planet (summary)",
+   "u": "https://openalex.org/works/W4394818082",
+   "raw": "mo-oa-breakeven"
+  },
+  "sarePsu": {
+   "n": "SARE project LNE19-389R, Penn State and University of Maine, final report",
+   "u": "https://projects.sare.org/project-reports/lne19-389r/",
+   "raw": "mo-sare-lne19"
+  },
+  "danish": {
+   "n": "The Danish Morel Project",
+   "u": "https://thedanishmorelproject.com/the-morel-project/",
+   "raw": "mo-danish-desc"
+  },
+  "ower1": {
+   "n": "US patent 4,594,809 (1986)",
+   "u": "https://patents.google.com/patent/US4594809A/en",
+   "raw": "mo-us4594809"
+  },
+  "ower2": {
+   "n": "US patent 4,757,640 (1988)",
+   "u": "https://patents.google.com/patent/US4757640A/en",
+   "raw": "mo-us4757640"
+  },
+  "ower3": {
+   "n": "US patent 4,866,878 (1989)",
+   "u": "https://patents.google.com/patent/US4866878A/en",
+   "raw": "mo-us4866878"
+  },
+  "masaphy": {
+   "n": "Masaphy 2010, Biotechnology Letters 32:1523 (summary)",
+   "u": "https://doi.org/10.1007/s10529-010-0328-3",
+   "raw": "mo-epmc-masaphy"
+  },
+  "longley": {
+   "n": "Longley and others 2019, FEMS Microbiology Letters 366:fnz215",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6836762/",
+   "raw": "mo-pmc6836762"
+  },
+  "ffSpawn": {
+   "n": "Field and Forest Products, landscape morel spawn page",
+   "u": "https://fieldforest.net/landscape-morel-morchella-importuna-sawdust-spawn/",
+   "raw": "mo-ff-spawn"
+  },
+  "ffPlant": {
+   "n": "Field and Forest Products, how to plant morels",
+   "u": "https://fieldforest.net/how-to-plant-morels-landscape-morel/",
+   "raw": "mo-ff-plant"
+  },
+  "ffBlog": {
+   "n": "Field and Forest Products, can I really grow morels",
+   "u": "https://fieldforest.net/blog/can-i-really-grow-morel-mushrooms/",
+   "raw": "mo-ff-blog"
+  },
+  "ilScoop": {
+   "n": "University of Illinois Extension, 2021",
+   "u": "https://extension.illinois.edu/blogs/garden-scoop/2021-03-27-tread-lightly-hunt-begins-morel-mushrooms",
+   "raw": "mo-il-scoop"
+  },
+  "ilBed": {
+   "n": "University of Illinois Extension, bed farming",
+   "u": "https://extension.illinois.edu/mushrooms/bed-farming",
+   "raw": "mo-il-bed"
+  },
+  "purdue": {
+   "n": "Purdue Extension, Growing Gourmet Mushrooms",
+   "u": "https://extension.purdue.edu/county/spencer/_docs/swinhc/brackney_growing-gourmet-mushrooms.pdf",
+   "raw": "mo-purdue"
+  },
+  "kcur": {
+   "n": "Harvest Public Media on KCUR, May 19, 2025",
+   "u": "https://www.kcur.org/news/2025-05-19/morel-mushrooms-farming-cultivation",
+   "raw": "mo-kcur"
+  },
+  "npr": {
+   "n": "NPR, July 19, 2025",
+   "u": "https://www.npr.org/2025/07/19/nx-s1-5452530/mushroom-enthusiasts-are-looking-for-a-way-to-farm-the-morel-an-elusive-foraged-delicacy",
+   "raw": "mo-npr"
+  }
+ },
+ "evidence": [
+  {
+   "k": "ower",
+   "where": "Michigan, USA",
+   "year": "1986 to 1989",
+   "method": "Indoor trays. Grow sclerotia first, then soak them to trigger fruiting.",
+   "species": "Named later as Morchella rufobrunnea",
+   "figure": "No yield is stated. The patent calls for 6 to 30 cc of sclerotia pieces per square meter.",
+   "outcome": "US factory production stopped around 2006, unstable and not profitable.",
+   "src": [
+    "ower1",
+    "ower2",
+    "ower3",
+    "review2023"
+   ]
+  },
+  {
+   "k": "masaphy",
+   "where": "Israel",
+   "year": "2010",
+   "method": "Lab scale, no soil, from sclerotia grown in advance.",
+   "species": "Morchella rufobrunnea",
+   "figure": "First tiny mushrooms 2 to 4 weeks after the first watering, at 16 to 22°C and 90% humidity. Fruit bodies 7 to 15 cm.",
+   "outcome": "Fruiting shown. No yield per area in the summary.",
+   "src": [
+    "masaphy"
+   ]
+  },
+  {
+   "k": "longley",
+   "where": "Scottville, Michigan, USA",
+   "year": "2019",
+   "method": "Indoor trays of pasteurized composted substrate at a mushroom company, from sclerotia grown in bags for 35 days.",
+   "species": "Morchella rufobrunnea",
+   "figure": "57.2% of trays fruited. Yield per tray was 46% of what the company expected.",
+   "outcome": "The other trays made primordia and then aborted. Fruiting trays were sampled 34 days after induction.",
+   "src": [
+    "longley"
+   ]
+  },
+  {
+   "k": "china",
+   "where": "China, nationwide",
+   "year": "2012 to 2022",
+   "method": "Field beds under shade or in greenhouses, fall sowing, nutrient bags laid on the soil.",
+   "species": "M. importuna, M. sextelata, M. eximia",
+   "figure": "200 hectares grew to 16,466 hectares. Yield from 0 to 7,620 kg per hectare in one review, 0 to 3,000 g per square meter in another.",
+   "outcome": "About 30% of farmers earn a steady profit. About 70% get under 150 g per square meter.",
+   "src": [
+    "review2023",
+    "liu2018",
+    "shi2022"
+   ]
+  },
+  {
+   "k": "ash",
+   "where": "Shaanxi, China",
+   "year": "2024",
+   "method": "Field trial with wood ash worked into the soil.",
+   "species": "Morchella sextelata",
+   "figure": "3,066 kg per hectare with no ash. 6,697 kg per hectare with 4,000 kg of ash per hectare.",
+   "outcome": "That ash rate gave 118% more than no ash, in 3 by 3 meter plots.",
+   "src": [
+    "ash2024"
+   ]
+  },
+  {
+   "k": "danish",
+   "where": "Denmark",
+   "year": "2005 to 2021",
+   "method": "Climate chambers, method kept secret.",
+   "species": "Black morel, species not determined",
+   "figure": "349 g per square meter in 2005. 4.2 kg per square meter in 22 weeks in 2021.",
+   "outcome": "Reported by the project itself. Not published in a journal, no independent repeat.",
+   "src": [
+    "danish"
+   ]
+  },
+  {
+   "k": "msu",
+   "where": "Michigan and nearby states, USA",
+   "year": "2019 to 2023",
+   "method": "Outdoor rows in high tunnels, low tunnels and woods, with nutrient bags.",
+   "species": "M. importuna, M. sextelata, M. rufobrunnea",
+   "figure": "About 17 lb from about 2,650 ft of row in the final season. Over 9 lb from 400 ft at the university site.",
+   "outcome": "30% of plots gave a harvest. Break-even needs 0.16 lb per ft of row.",
+   "src": [
+    "sareMsu",
+    "breakeven"
+   ]
+  },
+  {
+   "k": "psu",
+   "where": "Pennsylvania and Maine, USA",
+   "year": "2019 to 2022",
+   "method": "High tunnel plots with nutrient bags, plus indoor tubs of soil.",
+   "species": "M. importuna, M. rufobrunnea",
+   "figure": "Outdoors 13, 538 and 985 g from the 3 plots that fruited, each about 24 sq ft. Indoors 593 g at best from 13.5 sq ft.",
+   "outcome": "3 of 12 Pennsylvania plots fruited in 2022, none in 2021. Maine: none in two seasons.",
+   "src": [
+    "sarePsu"
+   ]
+  }
+ ],
+ "rates": [
+  {
+   "k": "msuAll",
+   "n": "All farms, final season",
+   "who": "Michigan State trial, 2022 to 2023",
+   "basis": "row",
+   "perFt": 0.0064,
+   "calc": "17 lb from 2,650 ft of row",
+   "src": "sareMsu"
+  },
+  {
+   "k": "msuSite",
+   "n": "University demonstration rows",
+   "who": "Michigan State trial, 2023",
+   "basis": "row",
+   "perFt": 0.0225,
+   "calc": "9 lb from 400 ft of row",
+   "src": "sareMsu"
+  },
+  {
+   "k": "msuBe",
+   "n": "Break-even for a US grower",
+   "who": "Lee, Swinton and Bonito 2024",
+   "basis": "row",
+   "perFt": 0.16,
+   "calc": "0.16 lb per ft of row, range 0.08 to 0.25",
+   "src": "breakeven"
+  },
+  {
+   "k": "psuAll",
+   "n": "All 12 outdoor plots",
+   "who": "Penn State trial, spring 2022",
+   "basis": "area",
+   "gFt2": 5.33,
+   "calc": "1,536 g from 288 sq ft",
+   "src": "sarePsu"
+  },
+  {
+   "k": "psuBest",
+   "n": "Best outdoor plot",
+   "who": "Penn State trial, spring 2022",
+   "basis": "area",
+   "gFt2": 41.04,
+   "calc": "985 g from 24 sq ft",
+   "src": "sarePsu"
+  },
+  {
+   "k": "cnLow",
+   "n": "Unstable farms (about 70%)",
+   "who": "China, 2023 review",
+   "basis": "area",
+   "gFt2": 13.94,
+   "calc": "under 150 g per square meter",
+   "src": "review2023",
+   "under": true
+  },
+  {
+   "k": "cnHigh",
+   "n": "Top greenhouse farms",
+   "who": "China, 2023 review",
+   "basis": "area",
+   "gFt2": 139.35,
+   "calc": "over 1,500 g per square meter",
+   "src": "review2023",
+   "over": true
+  }
+ ],
+ "calc": {
+  "msuAllLbFt": 0.0064,
+  "msuSiteLbFt": 0.0225,
+  "breakEven": 0.16,
+  "beLo": 0.08,
+  "beHi": 0.25,
+  "msuAllShare": 4,
+  "msuSiteShare": 14,
+  "psuTotalG": 1536,
+  "psuAreaFt2": 288,
+  "psuTotalLb": 3.4,
+  "psuGm2": 57,
+  "psuBestGm2": 442,
+  "psuIndoorBestGm2": 473,
+  "chinaGrowth": 82,
+  "danishUnitGm2": 4.25,
+  "danishYear": 9.9,
+  "liuMaxGm2": 762,
+  "ashCkGm2": 307,
+  "ashBestGm2": 670,
+  "ffBedFt": 10,
+  "ffBedWide": 3
+ }
+}

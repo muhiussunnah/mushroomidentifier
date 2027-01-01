@@ -1,0 +1,548 @@
+{
+ "read": "2027-01-01",
+ "src": {
+  "leb": {
+   "n": "Abou Fayssal et al. 2021, PLoS One",
+   "w": "Lebanon",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8462683/"
+  },
+  "mex": {
+   "n": "Foods 2024, spent coffee grounds and potato peel",
+   "w": "Mexico",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11639820/"
+  },
+  "gir": {
+   "n": "Girmay et al. 2016, AMB Express",
+   "w": "Ethiopia",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5050175/"
+  },
+  "pap": {
+   "n": "Tesfay et al. 2020, AMB Express",
+   "w": "Ethiopia",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6969873/"
+  },
+  "per": {
+   "n": "Li et al. 2017, Saudi Journal of Biological Sciences",
+   "w": "China",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5272931/"
+  },
+  "soz": {
+   "n": "Sözbir et al. 2015, BioResources",
+   "w": "Turkey",
+   "u": "https://bioresources.cnr.ncsu.edu/wp-content/uploads/2016/06/BioRes_10_3_4686_Sozbir_BZ_Prod_LC_Waste_Cultiv_P_ostreatus_Mushrooms_7128.pdf"
+  },
+  "hus": {
+   "n": "International Journal of Microbiology 2022, coffee waste",
+   "w": "Ethiopia",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9098300/"
+  },
+  "jof": {
+   "n": "Journal of Fungi 2026, disinfection methods",
+   "w": "China",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13302646/"
+  },
+  "car": {
+   "n": "Lavenia et al. 2021, Biota",
+   "w": "Indonesia",
+   "u": "https://ojs.uajy.ac.id/index.php/biota/article/download/4278/2177/11740"
+  },
+  "cob": {
+   "n": "Fufa et al. 2021, preprint on Research Square",
+   "w": "Ethiopia",
+   "u": "https://doi.org/10.21203/rs.3.rs-418176/v1"
+  },
+  "hoa": {
+   "n": "Hoa et al. 2015, Mycobiology (summary)",
+   "w": "Taiwan",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4731647/"
+  },
+  "roy02": {
+   "n": "Royse 2002, Applied Microbiology and Biotechnology (summary)",
+   "w": "Pennsylvania",
+   "u": "https://doi.org/10.1007/s00253-001-0915-2"
+  },
+  "roy04": {
+   "n": "Royse et al. 2004, Bioresource Technology (summary)",
+   "w": "Pennsylvania",
+   "u": "https://doi.org/10.1016/s0960-8524(03)00151-2"
+  },
+  "cornell4": {
+   "n": "Cornell Small Farms, Four Methods of Commercial Cultivation",
+   "w": "New York",
+   "u": "https://smallfarms.cornell.edu/resources/methods-of-commercial-mushroom-cultivation-in-the-northeastern-united-states/4-four-methods-of-commercial-cultivation/"
+  },
+  "cornell7": {
+   "n": "Cornell Small Farms, Seven Stages of Cultivation",
+   "w": "New York",
+   "u": "https://smallfarms.cornell.edu/resources/methods-of-commercial-mushroom-cultivation-in-the-northeastern-united-states/2-seven-stages-of-cultivation/"
+  },
+  "ifas": {
+   "n": "University of Florida IFAS, SL448",
+   "w": "Florida",
+   "u": "https://journals.flvc.org/edis/article/download/105076/118317"
+  },
+  "wisc": {
+   "n": "University of Wisconsin-Madison Extension, Growing Mushrooms in Buckets",
+   "w": "Wisconsin",
+   "u": "https://forestry.extension.wisc.edu/learn/grow-and-gather/mushrooms-in-buckets/"
+  },
+  "sare": {
+   "n": "SARE fact sheet, straw bucket production",
+   "w": "United States",
+   "u": "https://projects.sare.org/media/pdf/M/o/t/Mother-Loves-STRAW.pdf"
+  }
+ },
+ "groups": [
+  {
+   "k": "straw",
+   "n": "Wheat straw",
+   "lo": 35.88,
+   "hi": 105.0,
+   "n_trials": 3,
+   "dLo": 34.7,
+   "dHi": 40.67,
+   "src": [
+    "gir",
+    "leb",
+    "mex"
+   ]
+  },
+  {
+   "k": "csh",
+   "n": "Cottonseed hulls",
+   "lo": 25.46,
+   "hi": 76.33,
+   "n_trials": 4,
+   "dLo": 27,
+   "dHi": 121,
+   "src": [
+    "gir",
+    "pap",
+    "per",
+    "soz"
+   ]
+  },
+  {
+   "k": "coffee",
+   "n": "Straw with 10 to 33% coffee grounds",
+   "lo": 49.52,
+   "hi": 101.7,
+   "n_trials": 5,
+   "dLo": 32.7,
+   "dHi": 35.7,
+   "src": [
+    "leb",
+    "mex"
+   ]
+  },
+  {
+   "k": "husk",
+   "n": "Coffee husks with manure and gypsum",
+   "lo": 57.46,
+   "hi": 61.92,
+   "n_trials": 2,
+   "dLo": 40,
+   "dHi": 40,
+   "src": [
+    "hus"
+   ]
+  },
+  {
+   "k": "sawbran",
+   "n": "Sawdust with 20% wheat bran",
+   "lo": 49.05,
+   "hi": 49.05,
+   "n_trials": 1,
+   "dLo": null,
+   "dHi": null,
+   "src": [
+    "jof"
+   ]
+  },
+  {
+   "k": "saw",
+   "n": "Plain sawdust",
+   "lo": 9.73,
+   "hi": 11.8,
+   "n_trials": 2,
+   "dLo": 37,
+   "dHi": 211,
+   "src": [
+    "gir",
+    "soz"
+   ]
+  },
+  {
+   "k": "paper",
+   "n": "Plain waste paper",
+   "lo": 17.92,
+   "hi": 34.22,
+   "n_trials": 2,
+   "dLo": 39,
+   "dHi": 39,
+   "src": [
+    "gir",
+    "pap"
+   ]
+  },
+  {
+   "k": "paperplus",
+   "n": "Waste paper with corn stalk or bran",
+   "lo": 48.44,
+   "hi": 64.64,
+   "n_trials": 2,
+   "dLo": null,
+   "dHi": null,
+   "src": [
+    "pap"
+   ]
+  },
+  {
+   "k": "card",
+   "n": "Cardboard with rice bran",
+   "lo": 40.22,
+   "hi": 45.38,
+   "n_trials": 2,
+   "dLo": null,
+   "dHi": null,
+   "src": [
+    "car"
+   ]
+  },
+  {
+   "k": "cob",
+   "n": "Corn cobs",
+   "lo": 28.8,
+   "hi": 41.07,
+   "n_trials": 1,
+   "dLo": 37.55,
+   "dHi": 46.0,
+   "src": [
+    "cob",
+    "hoa"
+   ]
+  }
+ ],
+ "trials": [
+  {
+   "g": "straw",
+   "s": "Wheat straw",
+   "be": 105.0,
+   "fl": "2 to 3",
+   "t": "Hot water, 8 hours at 140 to 149°F",
+   "d": 34.7,
+   "src": "leb"
+  },
+  {
+   "g": "straw",
+   "s": "Wheat straw",
+   "be": 45.92,
+   "fl": "3",
+   "t": "Treatment not stated",
+   "d": null,
+   "src": "mex"
+  },
+  {
+   "g": "straw",
+   "s": "Wheat straw",
+   "be": 35.88,
+   "fl": "2",
+   "t": "Sterilized",
+   "d": 40.67,
+   "src": "gir"
+  },
+  {
+   "g": "csh",
+   "s": "Cottonseed hulls",
+   "be": 76.33,
+   "fl": "3",
+   "t": "Sterilized, 2 hours at 250°F",
+   "d": 37.7,
+   "src": "per"
+  },
+  {
+   "g": "csh",
+   "s": "Cotton seed waste",
+   "be": 74.17,
+   "fl": "2",
+   "t": "Sterilized",
+   "d": 27,
+   "src": "gir"
+  },
+  {
+   "g": "csh",
+   "s": "Cotton husks",
+   "be": 68.21,
+   "fl": "3",
+   "t": "Hot water, 30 minutes at 140°F",
+   "d": null,
+   "src": "pap"
+  },
+  {
+   "g": "csh",
+   "s": "Cottonseed hulls",
+   "be": 25.46,
+   "fl": "1",
+   "t": "Sterilized, 90 minutes at 250°F",
+   "d": 121,
+   "src": "soz"
+  },
+  {
+   "g": "mix",
+   "s": "Oak sawdust 25, cottonseed hulls 75",
+   "be": 36.87,
+   "fl": "1",
+   "t": "Sterilized, 90 minutes at 250°F",
+   "d": 149,
+   "src": "soz"
+  },
+  {
+   "g": "coffee",
+   "s": "Straw 66, coffee grounds 17, olive prunings 17",
+   "be": 101.7,
+   "fl": "3 to 4",
+   "t": "Hot water, 8 hours at 140 to 149°F",
+   "d": 35.7,
+   "src": "leb"
+  },
+  {
+   "g": "coffee",
+   "s": "Straw 33, coffee grounds 33, olive prunings 33",
+   "be": 95.3,
+   "fl": "4",
+   "t": "Hot water, 8 hours at 140 to 149°F",
+   "d": 32.7,
+   "src": "leb"
+  },
+  {
+   "g": "coffee",
+   "s": "Straw 60, coffee grounds 20, potato peel 20",
+   "be": 58.29,
+   "fl": "3",
+   "t": "Treatment not stated",
+   "d": null,
+   "src": "mex"
+  },
+  {
+   "g": "coffee",
+   "s": "Straw 70, coffee grounds 15, potato peel 15",
+   "be": 57.38,
+   "fl": "3",
+   "t": "Treatment not stated",
+   "d": null,
+   "src": "mex"
+  },
+  {
+   "g": "coffee",
+   "s": "Straw 80, coffee grounds 10, potato peel 10",
+   "be": 49.52,
+   "fl": "3",
+   "t": "Treatment not stated",
+   "d": null,
+   "src": "mex"
+  },
+  {
+   "g": "husk",
+   "s": "Coffee husks 80, cow dung 18, gypsum 2, composted",
+   "be": 61.92,
+   "fl": "4",
+   "t": "Composted",
+   "d": 40,
+   "src": "hus"
+  },
+  {
+   "g": "husk",
+   "s": "Coffee husks 80, cow dung 18, gypsum 2, not composted",
+   "be": 57.46,
+   "fl": "4",
+   "t": "Not composted",
+   "d": 40,
+   "src": "hus",
+   "n": "The paper's summary prints 60.33% for this line."
+  },
+  {
+   "g": "sawbran",
+   "s": "Sawdust 78, wheat bran 20, lime 2",
+   "be": 49.05,
+   "fl": "3",
+   "t": "Sterilized, 2 hours at 250°F",
+   "d": null,
+   "src": "jof"
+  },
+  {
+   "g": "mix",
+   "s": "Sawdust, the study's control",
+   "be": 63.82,
+   "fl": "Not stated",
+   "t": "Sterilized, 1 hour at 250°F",
+   "d": null,
+   "src": "car"
+  },
+  {
+   "g": "saw",
+   "s": "Oak sawdust alone",
+   "be": 11.8,
+   "fl": "1",
+   "t": "Sterilized, 90 minutes at 250°F",
+   "d": 211,
+   "src": "soz"
+  },
+  {
+   "g": "saw",
+   "s": "Sawdust alone",
+   "be": 9.73,
+   "fl": "2",
+   "t": "Sterilized",
+   "d": 37,
+   "src": "gir"
+  },
+  {
+   "g": "paper",
+   "s": "Waste paper alone",
+   "be": 34.22,
+   "fl": "2",
+   "t": "Sterilized",
+   "d": 39,
+   "src": "gir"
+  },
+  {
+   "g": "paper",
+   "s": "Waste paper alone",
+   "be": 17.92,
+   "fl": "3",
+   "t": "Hot water, 30 minutes at 140°F",
+   "d": null,
+   "src": "pap"
+  },
+  {
+   "g": "paperplus",
+   "s": "Waste paper 50, corn stalk 25, wheat bran 25",
+   "be": 64.64,
+   "fl": "3",
+   "t": "Hot water, 30 minutes at 140°F",
+   "d": null,
+   "src": "pap"
+  },
+  {
+   "g": "paperplus",
+   "s": "Waste paper 75, corn stalk 25",
+   "be": 48.44,
+   "fl": "3",
+   "t": "Hot water, 30 minutes at 140°F",
+   "d": null,
+   "src": "pap"
+  },
+  {
+   "g": "card",
+   "s": "Used cardboard with 20% rice bran",
+   "be": 40.22,
+   "fl": "Not stated",
+   "t": "Sterilized, 1 hour at 250°F",
+   "d": null,
+   "src": "car"
+  },
+  {
+   "g": "card",
+   "s": "Cardboard 80, vegetable compost 20, with 20% rice bran",
+   "be": 45.38,
+   "fl": "Not stated",
+   "t": "Sterilized, 1 hour at 250°F",
+   "d": null,
+   "src": "car"
+  },
+  {
+   "g": "cob",
+   "s": "Corn cobs with 5% lime",
+   "be": 41.07,
+   "fl": "Not stated",
+   "t": "Steamed in drums, 5 hours at 212°F",
+   "d": 37.55,
+   "src": "cob",
+   "n": "Preprint. The fresh weight in the same table works out to 28.8%."
+  }
+ ],
+ "treat": [
+  {
+   "m": "Full sterilization, clean-room inoculation",
+   "how": "2 hours at 250°F in sealed bags",
+   "be": 83.03
+  },
+  {
+   "m": "Short sterilization, open-air inoculation",
+   "how": "15 minutes at 250°F, then 2% lime mixed in",
+   "be": 64.41
+  },
+  {
+   "m": "No heat, lime-water soak",
+   "how": "12 hours in 2% quicklime water, open-air inoculation",
+   "be": 54.05
+  }
+ ],
+ "pasteur": [
+  {
+   "m": "Hot water",
+   "how": "Keep the straw at 140 to 160°F for at least 2 hours. Cornell heats water and straw to 180°F, turns the heat off and closes the lid.",
+   "src": "cornell4"
+  },
+  {
+   "m": "Hot water",
+   "how": "165°F water bath for 1 to 2 hours, after an overnight soak.",
+   "src": "ifas"
+  },
+  {
+   "m": "Hot water",
+   "how": "Hold 160°F for 1 hour in a steel drum over a burner.",
+   "src": "sare"
+  },
+  {
+   "m": "Hydrated lime soak",
+   "how": "0.35 to 0.5 lb of low-magnesium hydrated lime per gallon, to reach pH 12 or 13. Soak 16 to 18 hours, no longer.",
+   "src": "cornell4"
+  },
+  {
+   "m": "Cold water ferment",
+   "how": "Soak 5 to 10 days. Cornell says contamination rates are high and does not recommend it for selling.",
+   "src": "cornell4"
+  },
+  {
+   "m": "Boiling water pour, for wood chips",
+   "how": "Cover chips with hot tap water, add 2 gallons of boiling water, cover for 12 to 24 hours.",
+   "src": "wisc"
+  }
+ ],
+ "spawn": {
+  "lo": 5,
+  "hi": 10,
+  "royseLo": 3.75,
+  "royseHi": 5,
+  "royseDays": 9.2,
+  "moistLo": 65,
+  "moistHi": 70
+ },
+ "facts": {
+  "cobCalc": 28.8,
+  "cobPrinted": 41.07,
+  "firstShare": 52,
+  "strawCycleWeeks": 5,
+  "strawRun": [
+   14,
+   28
+  ],
+  "sawRun": [
+   10,
+   20
+  ],
+  "failedCoffee": 66,
+  "switchgrass": 46,
+  "cardControl": 63.82,
+  "wisc": {
+   "chipsLo": 5,
+   "chipsHi": 6,
+   "spawn": 1,
+   "holesLo": 30,
+   "holesHi": 40,
+   "days": 14,
+   "weeks": 4
+  }
+ }
+}

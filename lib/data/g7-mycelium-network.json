@@ -1,0 +1,183 @@
+{
+ "read": "2027-01-01",
+ "rows": [
+  {
+   "id": "simard1997",
+   "c": [
+    "carbon"
+   ],
+   "lvl": "field",
+   "who": "Simard and others",
+   "j": "Nature",
+   "y": 1997,
+   "where": "Field plots: paper birch and Douglas-fir seedlings",
+   "did": "Fed a carbon isotope to each species in turn",
+   "found": "Carbon moved both ways. The Douglas-fir seedlings came out ahead by an average of 6% of the carbon isotope they took up through photosynthesis, and more when they were shaded. Cedar seedlings without the shared fungi absorbed only small amounts.",
+   "u": "https://ideas.repec.org/a/nat/nature/v388y1997i6642d10.1038_41557.html"
+  },
+  {
+   "id": "klein2016",
+   "c": [
+    "carbon"
+   ],
+   "lvl": "field",
+   "who": "Klein, Siegwolf and Körner",
+   "j": "Science",
+   "y": 2016,
+   "where": "Temperate forest: 40-meter spruce with beech, larch and pine",
+   "did": "Labeled the carbon taken up by the spruce crowns",
+   "found": "The label turned up in the fine roots of the neighbors. The authors put the two-way trade at 40% of fine root carbon, about 280 kg per hectare a year.",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/27081070/"
+  },
+  {
+   "id": "teste2009",
+   "c": [
+    "mother",
+    "carbon"
+   ],
+   "lvl": "field",
+   "who": "Teste and others",
+   "j": "Ecology",
+   "y": 2009,
+   "where": "Harvested Douglas-fir site, 160 plots, older trees next to seedlings",
+   "did": "Labeled the older trees and grew seedlings in mesh bags of three pore sizes, or with no mesh",
+   "found": "Seedlings grown from seed with full access survived best and received the most: 0.0063% of what the donor tree made by photosynthesis, and 0.0018% of its labeled nitrogen. Planted seedlings showed no effect. The authors call it still uncertain whether the transfer matters.",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/19886489/"
+  },
+  {
+   "id": "beiler2010",
+   "c": [
+    "link"
+   ],
+   "lvl": "field",
+   "who": "Beiler and others",
+   "j": "New Phytologist",
+   "y": 2010,
+   "where": "Old Douglas-fir forest, one 30 by 30 m plot",
+   "did": "Matched the DNA of roots and of two Rhizopogon fungi",
+   "found": "Each of the two fungus species formed 13 to 14 separate individuals, and a single one colonized up to 19 trees. Saplings grew inside the networks of old trees, and bigger trees had more links.",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/19878460/"
+  },
+  {
+   "id": "babikova2013",
+   "c": [
+    "warn"
+   ],
+   "lvl": "lab",
+   "who": "Babikova and others",
+   "j": "Ecology Letters",
+   "y": 2013,
+   "where": "Bean plants, not trees",
+   "did": "Put aphids on one plant and watched its neighbors",
+   "found": "Aphid-free plants switched on their defenses only when a common fungal network joined them to the attacked plant.",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/23656527/"
+  },
+  {
+   "id": "song2015",
+   "c": [
+    "warn",
+    "carbon"
+   ],
+   "lvl": "lab",
+   "who": "Song and others",
+   "j": "Scientific Reports",
+   "y": 2015,
+   "where": "Pairs of seedlings in pots: Douglas-fir and ponderosa pine",
+   "did": "Stripped the fir of needles, by hand or with budworms",
+   "found": "Labeled carbon reached the pine through the fungal network, not through soil or roots. Three defense enzymes became more active in the pine.",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/25683155/"
+  },
+  {
+   "id": "karst2023",
+   "c": [
+    "link",
+    "carbon",
+    "mother",
+    "warn"
+   ],
+   "lvl": "review",
+   "who": "Karst, Jones and Hoeksema",
+   "j": "Nature Ecology and Evolution",
+   "y": 2023,
+   "where": "Review of the field studies",
+   "did": "Tested three popular claims against the published evidence",
+   "found": "That networks are widespread and that they help seedlings is \"insufficiently supported\". That mature trees preferentially send resources and defense signals to their offspring has \"no peer-reviewed, published evidence\". Unsupported claims in papers doubled in 25 years.",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/36782032/"
+  },
+  {
+   "id": "henriksson2023",
+   "c": [
+    "carbon",
+    "mother"
+   ],
+   "lvl": "review",
+   "who": "Henriksson and others",
+   "j": "New Phytologist",
+   "y": 2023,
+   "where": "Review, with a fresh look at the original data",
+   "did": "Re-examined the papers behind the mother tree idea",
+   "found": "Evidence of a significant net carbon transfer that benefits the receiving tree \"is still lacking\". The idea also does not fit how boreal forests regrow.",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/37149889/"
+  },
+  {
+   "id": "klein2023",
+   "c": [
+    "carbon"
+   ],
+   "lvl": "review",
+   "who": "Klein and others",
+   "j": "Open Research Europe",
+   "y": 2023,
+   "where": "Reply to the 2023 review",
+   "did": "Argued what the carbon studies do show",
+   "found": "Carbon does move between trees through shared fungi. It is typically small next to what a tree makes itself, so a direct effect on growth is less likely.",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10751480/"
+  }
+ ],
+ "claims": {
+  "link": [
+   "Fungi physically link the roots of different trees",
+   "Mapped in one forest plot. How common such links are across forests is not settled."
+  ],
+  "carbon": [
+   "Trees pass carbon to each other through fungi",
+   "Measured in the field more than once. Whether the amount is enough to help the tree that receives it is disputed."
+  ],
+  "mother": [
+   "Mother trees feed their seedlings",
+   "One field test found tiny amounts reaching seedlings. No published study shows a tree favoring its own offspring."
+  ],
+  "warn": [
+   "Trees warn each other of attack",
+   "Shown in bean plants and in potted seedlings. Not shown between trees in a forest."
+  ]
+ },
+ "levels": {
+  "field": "Measured in a forest",
+  "lab": "Measured in pots or a lab",
+  "review": "Review or reply"
+ },
+ "sizes": [
+  [
+   "Rhizopogon fungi on the roots of interior Douglas-fir",
+   "Inside a 30 by 30 m plot",
+   "One fungus on up to 19 trees",
+   "Partner of trees",
+   "https://pubmed.ncbi.nlm.nih.gov/19878460/"
+  ],
+  [
+   "Armillaria gallica, Michigan",
+   "About 75 hectares",
+   "Hundreds of tree root systems",
+   "Parasite and decomposer",
+   "https://pubmed.ncbi.nlm.nih.gov/30963893/"
+  ],
+  [
+   "Armillaria ostoyae, Oregon",
+   "965 hectares",
+   "3,810 m across",
+   "Parasite of conifers",
+   "https://openalex.org/works/W2099359524"
+  ]
+ ]
+}

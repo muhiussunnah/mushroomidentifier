@@ -1,0 +1,353 @@
+{
+ "read": "2027-01-01",
+ "src": {
+  "uvm": {
+   "n": "Cornell and University of Vermont, Best Management Practices for Log-Based Shiitake Cultivation",
+   "u": "https://www.uvm.edu/d10-files/documents/2025-02/ShiitakeGuide-1.pdf"
+  },
+  "cornell4": {
+   "n": "Cornell Small Farms, Four Methods of Commercial Cultivation",
+   "u": "https://smallfarms.cornell.edu/resources/methods-of-commercial-mushroom-cultivation-in-the-northeastern-united-states/4-four-methods-of-commercial-cultivation/"
+  },
+  "cornellout": {
+   "n": "Cornell Small Farms, Outdoor Production",
+   "u": "https://smallfarms.cornell.edu/resources/outdoor-production/"
+  },
+  "cornell7": {
+   "n": "Cornell Small Farms, Seven Stages of Cultivation",
+   "u": "https://smallfarms.cornell.edu/resources/methods-of-commercial-mushroom-cultivation-in-the-northeastern-united-states/2-seven-stages-of-cultivation/"
+  },
+  "unh": {
+   "n": "University of New Hampshire Extension, Log Based and Forest Shiitake Cultivation",
+   "u": "https://extension.unh.edu/sites/default/files/migrated_unmanaged_files/Resource002013_Rep2978.pdf"
+  },
+  "uky": {
+   "n": "University of Kentucky, FOR-88 Shiitake Enterprise Workbook",
+   "u": "https://publications.mgcafe.uky.edu/sites/publications.ca.uky.edu/files/for88.pdf"
+  },
+  "vt": {
+   "n": "Virginia Cooperative Extension, ANR-102",
+   "u": "https://www.pubs.ext.vt.edu/ANR/ANR-102/ANR-102.html"
+  },
+  "msu": {
+   "n": "Mississippi State University Extension, M2492",
+   "u": "https://extension.msstate.edu/sites/default/files/document/2025-12/M2492_web.pdf"
+  },
+  "aces": {
+   "n": "Alabama Extension, Shiitake Mushroom Gardening (UNP-0027)",
+   "u": "https://www.aces.edu/wp-content/uploads/2026/05/UNP-0027_ShiitakeMushroomGardening_051826_RL.pdf"
+  },
+  "osu": {
+   "n": "Ohio State University Extension, Shiitake Production Steps",
+   "u": "https://cfaes.osu.edu/fact-sheet/shiitake-mushroom-production-steps-cultivation-and-considerations-production"
+  },
+  "sare": {
+   "n": "SARE project FNE16-847, Fungi Ally strain trial, final report",
+   "u": "https://projects.sare.org/project-reports/fne16-847/"
+  },
+  "booklet": {
+   "n": "Fungi Ally, Shiitake Mushroom Cultivation booklet (SARE)",
+   "u": "https://projects.sare.org/media/pdf/F/u/n/FungiAlly_Shiitake_booklet_32419.pdf"
+  },
+  "leb": {
+   "n": "PLoS One 2024, oak and eucalyptus sawdust trial (PMC11575786)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11575786/"
+  },
+  "chn": {
+   "n": "RSC Advances 2020, corn crop waste trial (PMC9050232)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9050232/"
+  },
+  "esp": {
+   "n": "Microorganisms 2023, biodegradation trial (PMC10142386)",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10142386/"
+  },
+  "royse": {
+   "n": "Royse and Bahler 1986, Applied and Environmental Microbiology",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC239248/"
+  }
+ },
+ "log": {
+  "flushLo": 0.25,
+  "flushHi": 0.5,
+  "flushKy": 0.67,
+  "soaksGoal": 2,
+  "lifeLo": 3,
+  "lifeHi": 6,
+  "farm": [
+   0.23,
+   0.24,
+   0.47,
+   0.62,
+   0.5
+  ],
+  "farmSum": 2.06,
+  "studyYear": 1.04,
+  "kyLog": 30,
+  "kyShare": 20,
+  "kyYears": [
+   2.0,
+   2.5,
+   1.5
+  ],
+  "vt": {
+   "lb": [
+    50,
+    1000,
+    750,
+    300
+   ],
+   "logs": [
+    500,
+    500,
+    500,
+    400
+   ],
+   "total": 2100,
+   "perLog": 4.2,
+   "years": [
+    0.1,
+    2.0,
+    1.5,
+    0.75
+   ]
+  },
+  "unh": {
+   "years": [
+    1.5,
+    2,
+    1
+   ],
+   "life": 4.5
+  },
+  "cornellYear": 1.04,
+  "strainLo": 0.5,
+  "strainHi": 2.3,
+  "bigLogMonths": "18 to 24"
+ },
+ "logs": [
+  {
+   "k": "uvm",
+   "g": "Cornell and Vermont guide",
+   "first": "About 1 year (spawn run 8 to 18 months)",
+   "flush": "0.25 to 0.5 lb",
+   "year": "0.5 to 1 lb with two soaks",
+   "yearCalc": true,
+   "life": "3 to 4 years",
+   "total": "3 to 4 lb over five years",
+   "lo": 3,
+   "hi": 4
+  },
+  {
+   "k": "cornell4",
+   "g": "Cornell Small Farms",
+   "first": "6 to 18 months",
+   "flush": "Not given",
+   "year": "1.04 lb (1,040 lb from 1,000 logs)",
+   "yearCalc": true,
+   "life": "Three seasons",
+   "total": "4 to 5 lb for a good log",
+   "lo": 4,
+   "hi": 5
+  },
+  {
+   "k": "unh",
+   "g": "New Hampshire",
+   "first": "About 1 year",
+   "flush": "0.5 lb or more",
+   "year": "1.5, 2 and 1 lb in years 2 to 4 (sample farm)",
+   "life": "3 to 4 years",
+   "total": "4.5 lb in the sample farm",
+   "totalCalc": true,
+   "lo": 4.5,
+   "hi": 4.5
+  },
+  {
+   "k": "uky",
+   "g": "Kentucky workbook",
+   "first": "Not given",
+   "flush": "0.67 lb",
+   "year": "2 lb with three soaks",
+   "life": "Years 2 to 4",
+   "total": "6 lb",
+   "lo": 6,
+   "hi": 6
+  },
+  {
+   "k": "vt",
+   "g": "Virginia",
+   "first": "6 to 18 months",
+   "flush": "Not given",
+   "year": "0.1, 2, 1.5 and 0.75 lb in years 1 to 4 (500-log budget)",
+   "yearCalc": true,
+   "life": "3, 4 or more years",
+   "total": "4.2 lb in the budget",
+   "totalCalc": true,
+   "lo": 4.2,
+   "hi": 4.2
+  },
+  {
+   "k": "booklet",
+   "g": "Fungi Ally trial (SARE)",
+   "first": "12 to 18 months",
+   "flush": "1/3 to 2/3 lb by strain",
+   "year": "Two flushes a year in the trial",
+   "life": "3 to 7 years by log diameter",
+   "total": "About 2.5 lb in the first 4 flushes, best strain",
+   "lo": null,
+   "hi": null
+  },
+  {
+   "k": "msu",
+   "g": "Mississippi State",
+   "first": "9 to 18 months",
+   "flush": "Not given",
+   "year": "Not given",
+   "life": "2 to 3 years",
+   "total": "Not given",
+   "lo": null,
+   "hi": null
+  },
+  {
+   "k": "aces",
+   "g": "Alabama",
+   "first": "6 to 8 months on red oak or sweetgum, 8 to 12 on white oak",
+   "flush": "Not given",
+   "year": "Not given",
+   "life": "2 to 3 years",
+   "total": "Not given",
+   "lo": null,
+   "hi": null
+  },
+  {
+   "k": "osu",
+   "g": "Ohio State",
+   "first": "6 months to 2 years",
+   "flush": "Not given",
+   "year": "Not given",
+   "life": "Not given",
+   "total": "Not given",
+   "lo": null,
+   "hi": null
+  }
+ ],
+ "soak": [
+  {
+   "k": "uvm",
+   "g": "Cornell and Vermont guide",
+   "soak": "24 hours (12 to 24)",
+   "pick": "Within 7 to 14 days",
+   "rest": "6 to 8 weeks",
+   "times": "2 to 3 a year"
+  },
+  {
+   "k": "uky",
+   "g": "Kentucky workbook",
+   "soak": "8 to 24 hours",
+   "pick": "5 to 7 days",
+   "rest": "8 weeks",
+   "times": "3 a year"
+  },
+  {
+   "k": "vt",
+   "g": "Virginia",
+   "soak": "24 hours",
+   "pick": "About a week to 10 days",
+   "rest": "Several weeks",
+   "times": "Not given"
+  },
+  {
+   "k": "msu",
+   "g": "Mississippi State",
+   "soak": "12 to 24 hours",
+   "pick": "Not given",
+   "rest": "8 to 10 weeks",
+   "times": "Not given"
+  },
+  {
+   "k": "booklet",
+   "g": "Fungi Ally booklet",
+   "soak": "24 hours",
+   "pick": "7 to 10 days",
+   "rest": "7 to 10 weeks",
+   "times": "2 to 3 a year"
+  },
+  {
+   "k": "osu",
+   "g": "Ohio State",
+   "soak": "Overnight, or 36 to 48 hours in cool months",
+   "pick": "Not given",
+   "rest": "Not given",
+   "times": "Not given"
+  },
+  {
+   "k": "aces",
+   "g": "Alabama",
+   "soak": "24 hours, in March and September",
+   "pick": "Not given",
+   "rest": "Not given",
+   "times": "2 a year"
+  }
+ ],
+ "block": {
+  "w": 5,
+  "firstLo": 0.3,
+  "firstHi": 1.4,
+  "aim": 1,
+  "dryLo": 0.4,
+  "dryHi": 0.5,
+  "beLo": 54.77,
+  "beHi": 94.2,
+  "lbLo": 1.1,
+  "lbHi": 2.35,
+  "incLo": 42,
+  "incHi": 84,
+  "trialWeeks": 10,
+  "lebDays": 79.5,
+  "chnDays": 120,
+  "espDays": 95,
+  "industryLo": 30,
+  "industryHi": 50,
+  "lebLo": 45.1,
+  "lebHi": 74.1,
+  "chnLo": 49.94,
+  "chnHi": 63.59
+ },
+ "blocks": [
+  {
+   "k": "sare",
+   "w": "Fungi Ally trial, Massachusetts (SARE)",
+   "mix": "Oak sawdust, wheat bran and gypsum, 5 lb blocks",
+   "time": "8 weeks of incubation, then 2 weeks of fruiting",
+   "y": "0.3 to 1.4 lb a block by strain, first flush",
+   "be": null,
+   "fl": "1"
+  },
+  {
+   "k": "esp",
+   "w": "Brazil and Spain team, 2023",
+   "mix": "Commercial sterilized sawdust mix, 3.3 kg bags",
+   "time": "Cycle of 95 days with a soak before each flush",
+   "y": "94.2 kg per 100 kg of dry mix",
+   "be": 94.2,
+   "fl": "3"
+  },
+  {
+   "k": "leb",
+   "w": "Lebanon, 2024",
+   "mix": "Oak sawdust 80, wheat bran 20, 1 kg bags",
+   "time": "First harvest 79.5 days after spawning",
+   "y": "597 g a bag",
+   "be": 59.7,
+   "fl": "2"
+  },
+  {
+   "k": "chn",
+   "w": "China, 2020",
+   "mix": "Sawdust 80, wheat bran 18",
+   "time": "Pins at about 90 days, three flushes by about 120 days",
+   "y": "Not given per bag",
+   "be": 54.77,
+   "fl": "3"
+  }
+ ]
+}

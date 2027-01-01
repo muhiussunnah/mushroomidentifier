@@ -1,0 +1,12 @@
+/* Map of the burn morel page. Everything else on the page uses the shared tool styles. */
+.mf-map { position: relative; isolation: isolate; height: 420px; width: 100%; background: #e7ece8; }
+.mf-map.tall { height: 78vh; min-height: 420px; }
+@media (min-width: 768px) { .mf-map { height: 520px; } }
+.mf-map .mf-canvas { position: absolute; inset: 0; font: inherit; }
+.mf-map .leaflet-control-attribution { font-size: 10px; }
+.mf-map .leaflet-popup-content { margin: 12px 14px; font-size: 13px; line-height: 1.45; width: 220px !important; color: #14261a; }
+.mf-map .leaflet-popup-content p { margin: 0 0 6px; }
+.mf-map .leaflet-popup-content .mf-name { font-weight: 700; font-size: 15px; }
+.mf-map .leaflet-popup-content .mf-small { font-size: 11px; color: #5b6b5e; }
+.mf-sw { display: inline-block; width: 14px; height: 14px; border-radius: 3px; border: 1px solid rgba(0, 0, 0, 0.35); flex: none; }
+.mf-key { display: inline-flex; align-items: center; gap: 6px; }

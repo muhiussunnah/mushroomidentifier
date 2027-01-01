@@ -16,7 +16,8 @@ export const pickList = (rows: [string, number][]) => rows.slice(0, 8).map(([id,
 function build(state: string, slug: string) {
   const s = stateData.states[state]
   const title = TOOL_TITLES[slug]
-  const checked = longDate(stateData.fetched)
+  const fetched = s.fetched ?? stateData.fetched // states added later carry their own date
+  const checked = longDate(fetched)
   const best = s.months.indexOf(Math.max(...s.months))
   const second = s.months.map((n, i) => [n, i]).sort((a, b) => b[0] - a[0])[1][1]
   const quiet = s.months.indexOf(Math.min(...s.months))
@@ -34,7 +35,7 @@ function build(state: string, slug: string) {
     { q: `How many kinds of mushrooms grow in ${state}?`, a: `Observers have confirmed ${num(s.speciesCount)} species of mushrooms, brackets, cups and jelly fungi in ${state} on iNaturalist so far. The true number is higher, because small and hard to identify species are rarely confirmed.` },
     { q: 'Can I eat a mushroom if it is on this list?', a: 'The list says nothing about eating. It ranks species by how often they are photographed. Only an expert who has seen the actual mushroom can tell you what it is.' },
   ]
-  return { s, title, checked, best, second, quiet, top, topShare, place, places: rankAll.length, peaks, description, faq }
+  return { s, title, fetched, checked, best, second, quiet, top, topShare, place, places: rankAll.length, peaks, description, faq }
 }
 
 export const stateMushroomsMetadata = (state: string, slug: string) => { const d = build(state, slug); return toolMetadata(slug, d.title, d.description) }
@@ -45,14 +46,14 @@ export default function StateMushroomsPage({ state, slug, guide }: { state: stri
   const crumb = `Mushrooms in ${state}`
   const first = sp(s.top[0].i)
   const schema = toolSchema({
-    slug, title: d.title, description: d.description, modified: stateData.fetched, crumb, faq: d.faq,
+    slug, title: d.title, description: d.description, modified: d.fetched, crumb, faq: d.faq,
     dataset: { name: `Most recorded mushrooms in ${state}`, description: d.description, variables: ['Confirmed records per species', 'Records per month', 'Share compared with the United States'], keywords: [`mushrooms in ${state}`, `common mushrooms in ${state}`], creditTo: 'https://www.inaturalist.org/' },
   })
   const season = `/morel-season-${state.toLowerCase().replace(/ /g, '-')}`
   const credits = Array.from(new Set([...s.top.map((t) => t.i), ...s.monthTop.flat().map(([i]) => i)])).filter((i) => sp(i).p)
 
   return (
-    <ToolShell slug={slug} h1={d.title} crumb={crumb} badges={['Field Data', `${num(s.total)} records`]} updated={shortDate(stateData.fetched)} schema={schema}>
+    <ToolShell slug={slug} h1={d.title} crumb={crumb} badges={['Field Data', `${num(s.total)} records`]} updated={shortDate(d.fetched)} schema={schema}>
       <P><B>{label(first)} (<i>{first.n}</i>) is the most recorded mushroom in {state}, with {num(s.top[0].n)} confirmed photos on iNaturalist.</B> We counted {num(s.total)} confirmed records of {num(s.speciesCount)} species and sorted them by month, so you can see what people actually find in {state}, and when. {MONTHS[d.best]} is the busiest month.</P>
 
       <Takeaways>

@@ -8,6 +8,8 @@ export type StateMushrooms = {
   monthTop: [string, number][][]
   signature: { i: string; n: number; x: number; share: number }[]
   toxic: { i: string; n: number }[]
+  /** Set when the state was read later than the rest of the file. */
+  fetched?: string
 }
 export const stateData = raw as unknown as {
   fetched: string; species: Record<string, Sp>; us: { total: number; months: number[]; monthTop: [string, number][][] }

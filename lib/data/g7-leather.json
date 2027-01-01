@@ -1,0 +1,445 @@
+{
+ "read": "2027-01-01",
+ "status": [
+  [
+   "selling",
+   "On sale or in products"
+  ],
+  [
+   "development",
+   "In development"
+  ],
+  [
+   "paused",
+   "Paused"
+  ],
+  [
+   "restructured",
+   "Closed plant or sold"
+  ],
+  [
+   "quiet",
+   "No recent news"
+  ]
+ ],
+ "companies": [
+  {
+   "k": "mycoworks",
+   "co": "MycoWorks",
+   "country": "United States",
+   "material": "Reishi (Fine Mycelium, Rei-Tan tanning)",
+   "status": "restructured",
+   "label": "Factory closed, company sold",
+   "last": {
+    "date": "2026-02-09",
+    "text": "Bought by the buyout firm DFX Corp and restructured. It no longer grows its own mycelium and buys it from outside producers to tan.",
+    "src": [
+     "Green Queen",
+     "https://www.greenqueen.com.hk/mycoworks-mushroom-mycelium-leather-dfx-corp-acquisition/"
+    ]
+   },
+   "earlier": [
+    {
+     "date": "2025-11-19",
+     "text": "Report that the South Carolina plant is closing, after the chief executive's announcement of October 16, 2025.",
+     "src": [
+      "MycoStories",
+      "https://www.mycostories.com/post/mycoworks-closes-south-carolina-facility-pivots-to-mycelium-processing-model"
+     ]
+    },
+    {
+     "date": "2025-02-25",
+     "text": "Opened an online shop for Reishi sheets and sample kits.",
+     "src": [
+      "FashionUnited",
+      "https://fashionunited.in/news/business/mycoworks-reishi-material-launches-commercially/2025022548989"
+     ]
+    },
+    {
+     "date": "2023-09-20",
+     "text": "Started production at a 136,000 square foot plant in Union, South Carolina.",
+     "src": [
+      "Textile World",
+      "https://www.textileworld.com/textile-world/nonwovens-technical-textiles/2023/09/biotech-company-mycoworks-begins-production-at-the-worlds-first-commercial-scale-fine-mycelium-plant-in-union-south-carolina/"
+     ]
+    }
+   ],
+   "partners": "Hermès, General Motors (Cadillac), Ligne Roset"
+  },
+  {
+   "k": "bolt",
+   "co": "Bolt Threads",
+   "country": "United States",
+   "material": "Mylo",
+   "status": "paused",
+   "label": "Paused since July 2023",
+   "last": {
+    "date": "2023-10-05",
+    "text": "Announced a plan to go public and lean on its silk protein ingredient. Mylo stayed paused.",
+    "src": [
+     "Fashion Dive",
+     "https://www.fashiondive.com/news/bolt-threads-spac/695755/"
+    ]
+   },
+   "earlier": [
+    {
+     "date": "2023-07-04",
+     "text": "Paused Mylo after it could not raise the money to scale up.",
+     "src": [
+      "The Business of Fashion",
+      "https://www.businessoffashion.com/news/sustainability/bolt-threads-mylo-alternative-leather-mushroom-pause-operations/"
+     ]
+    }
+   ],
+   "partners": "Stella McCartney, Adidas, Kering, Lululemon, Ganni"
+  },
+  {
+   "k": "ecovative",
+   "co": "Ecovative (Forager)",
+   "country": "United States, grown in the Netherlands",
+   "material": "Forager hides, AirLoom",
+   "status": "development",
+   "label": "In development with brands",
+   "last": {
+    "date": "2027-01-01",
+    "text": "The company's own site lists Forager under \"In development\", worked on with fashion and electronics brands.",
+    "src": [
+     "Ecovative home page",
+     ""
+    ],
+    "site": true
+   },
+   "earlier": [
+    {
+     "date": "2024-11-07",
+     "text": "Case study of a pilot that ran from December 2021 to March 2024 with five fashion brands and the tannery ECCO Leather. The stated aim was consumer products on the market in 2025.",
+     "src": [
+      "Fashion for Good",
+      "https://www.fashionforgood.com/case-study/ecovative-collaborative-pilot/"
+     ]
+    }
+   ],
+   "partners": "ECCO Leather (tannery), PVH, Bestseller, Vivobarefoot, Pangaia, Reformation"
+  },
+  {
+   "k": "sqim",
+   "co": "SQIM (formerly Mogu)",
+   "country": "Italy",
+   "material": "Ephea, Ephea Uma",
+   "status": "selling",
+   "label": "In a luxury collection, brand not named",
+   "last": {
+    "date": "2026-05-19",
+    "text": "Launched Ephea Uma, which it says is used in a global luxury accessories collection. It did not name the brand or the volume.",
+    "src": [
+     "vegconomist",
+     "https://vegconomist.com/materials/mycelium-moves-luxury-accessories-sqim-launches-ephea-uma/"
+    ]
+   },
+   "earlier": [
+    {
+     "date": "2024-01-09",
+     "text": "Raised 11 million euros to build a demonstration plant. Kering Ventures took part.",
+     "src": [
+      "ECBF, the co-lead investor",
+      "https://ecbf.vc/press-release-sqim/"
+     ]
+    }
+   ],
+   "partners": "Balenciaga (one coat, 2022), Kering Ventures as investor"
+  },
+  {
+   "k": "mycl",
+   "co": "MYCL (Mycotech Lab)",
+   "country": "Indonesia",
+   "material": "Mylea",
+   "status": "selling",
+   "label": "Selling, small volumes",
+   "last": {
+    "date": "2026-03-04",
+    "text": "Profile says it has sold Mylea since 2020, shipped about 2,000 square feet a year by 2023 and can make about 10,000 square feet a year.",
+    "src": [
+     "Asia Media Centre",
+     "https://www.asiamediacentre.org.nz/from-fungi-to-fashion-how-indonesias-mycl-is-turning-mushrooms-into-leather"
+    ]
+   },
+   "earlier": [],
+   "partners": "Brodo (sneakers), Hyundai, Lexus"
+  },
+  {
+   "k": "hydefy",
+   "co": "Hydefy (The Fynder Group)",
+   "country": "United States",
+   "material": "Fy",
+   "status": "selling",
+   "label": "First product on sale",
+   "last": {
+    "date": "2025-04-01",
+    "text": "First product, the Stella Ryder handbag by Stella McCartney. The maker said the material was open for commercial orders.",
+    "src": [
+     "vegconomist",
+     "https://vegconomist.com/non-food/leather-alternatives/hydefy-introduces-fungi-based-leather-alternative-stella-mccartneys-handbag/"
+    ]
+   },
+   "earlier": [],
+   "partners": "Stella McCartney"
+  },
+  {
+   "k": "mycel",
+   "co": "Mycel",
+   "country": "South Korea",
+   "material": "Mycelium leather, no trade name found",
+   "status": "quiet",
+   "label": "No news found since 2022",
+   "last": {
+    "date": "2022-08-15",
+    "text": "Raised $10 million and said it aimed to sell its mushroom leather in 2023. We found no later report.",
+    "src": [
+     "TechCrunch",
+     "https://techcrunch.com/2022/08/15/seoul-based-mycels-mushroom-meat-and-biomaterials-sprout-10m-in-funding/"
+    ]
+   },
+   "earlier": [],
+   "partners": "Hyundai Motor (it began as a Hyundai spin-off)"
+  }
+ ],
+ "tests": [
+  {
+   "n": "Cow leather, full-grain shoe upper",
+   "kind": "animal",
+   "lo": 39.5,
+   "hi": 39.5,
+   "tear": "82.9 N/mm",
+   "thick": "1.93 mm",
+   "who": "FILK Freiberg Institute, Germany. ISO 3376 and ISO 3377-1",
+   "src": [
+    "Meyer and others 2021, Coatings 11:226",
+    "https://www.mdpi.com/2079-6412/11/2/226"
+   ],
+   "ofLeather": [
+    100,
+    100
+   ]
+  },
+  {
+   "n": "Synthetic leather, polyurethane-coated textile",
+   "kind": "synthetic",
+   "lo": 10.2,
+   "hi": 10.2,
+   "tear": "17 N/mm",
+   "thick": "1.37 mm",
+   "who": "Same lab, same tests",
+   "src": [
+    "Meyer and others 2021, Coatings 11:226",
+    "https://www.mdpi.com/2079-6412/11/2/226"
+   ],
+   "ofLeather": [
+    26,
+    26
+   ]
+  },
+  {
+   "n": "Muskin, cut from the fruiting body of a bracket fungus (Phellinus ellipsoideus)",
+   "kind": "sold",
+   "lo": 0.2,
+   "hi": 0.2,
+   "tear": "0.5 N/mm",
+   "thick": "6.22 mm",
+   "who": "Same lab, same tests",
+   "src": [
+    "Meyer and others 2021, Coatings 11:226",
+    "https://www.mdpi.com/2079-6412/11/2/226"
+   ],
+   "ofLeather": [
+    1,
+    1
+   ]
+  },
+  {
+   "n": "Mylea Original Reinforced, fabric-backed and coated (MYCL)",
+   "kind": "sold",
+   "lo": 8,
+   "hi": 11,
+   "tear": "24 N, a different test (ASTM D4533)",
+   "thick": "3 to 9 mm",
+   "who": "The maker's own data sheet, ASTM D2209",
+   "src": [
+    "MYCL technical data sheet",
+    "https://www.abc-pf.org/data/report/209.pdf"
+   ],
+   "ofLeather": [
+    20,
+    28
+   ]
+  },
+  {
+   "n": "Split gill mycelium sheet (Schizophyllum commune), untanned to tanned",
+   "kind": "lab",
+   "lo": 7.8,
+   "hi": 11.1,
+   "tear": null,
+   "thick": null,
+   "who": "Utrecht University with FILK. Best result used 0.1% glutaraldehyde",
+   "src": [
+    "d'Errico and others 2024, Heliyon 10:e36263",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11382184/"
+   ],
+   "ofLeather": [
+    20,
+    28
+   ]
+  },
+  {
+   "n": "Fomitella fraxinea mat grown on sawdust, 18 treatments",
+   "kind": "lab",
+   "lo": 1.4,
+   "hi": 8.49,
+   "tear": "0.5 to 0.8 N/mm",
+   "thick": null,
+   "who": "Korean team. Best result used 20% polyethylene glycol",
+   "src": [
+    "Raman and others 2022, Journal of Fungi 8:317",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8950489/"
+   ],
+   "ofLeather": [
+    4,
+    21
+   ]
+  },
+  {
+   "n": "Ganoderma (reishi group) mycelium from liquid culture, frozen, thawed and cross-linked",
+   "kind": "lab",
+   "lo": 6.22,
+   "hi": 6.22,
+   "tear": null,
+   "thick": null,
+   "who": "Chinese team, best sample. Stretch at break 18.92%",
+   "src": [
+    "Song and others 2025, Journal of Fungi 11:326",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC12028536/"
+   ],
+   "ofLeather": [
+    16,
+    16
+   ]
+  },
+  {
+   "n": "Mycelium fiber blended with waterborne polyurethane",
+   "kind": "lab",
+   "lo": 18.81,
+   "hi": 18.81,
+   "tear": null,
+   "thick": null,
+   "who": "Hao and others 2025, as tabulated in a 2026 review. We did not open the original",
+   "src": [
+    "Materials 19:1198 (2026 review)",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC13027542/"
+   ],
+   "ofLeather": [
+    48,
+    48
+   ]
+  },
+  {
+   "n": "MycoWorks mycelium before and after its newest tanning step",
+   "kind": "claim",
+   "lo": 4,
+   "hi": 18,
+   "tear": null,
+   "thick": null,
+   "who": "Company statement reported in November 2025. No test sheet seen",
+   "src": [
+    "MycoStories",
+    "https://www.mycostories.com/post/mycoworks-closes-south-carolina-facility-pivots-to-mycelium-processing-model"
+   ],
+   "ofLeather": [
+    10,
+    46
+   ]
+  }
+ ],
+ "bench": {
+  "leatherLo": 8,
+  "leatherHi": 25,
+  "leatherStretch": 30,
+  "isoShoe": 15,
+  "flexLeather": ">200,000",
+  "flexMuskin": "10,000",
+  "flexPu": "200,000",
+  "flexSpec": "80,000",
+  "vaporLeather": 4.6,
+  "vaporMuskin": 10.4,
+  "vaporPu": 1.1
+ },
+ "patents": {
+  "n": 36,
+  "when": "February 2023",
+  "ecovative": [
+   5,
+   3
+  ],
+  "mycoworks": [
+   3,
+   6
+  ],
+  "organisms": 69,
+  "ganoderma": 5,
+  "trametes": 4
+ },
+ "carbon": {
+  "reishi": 2.76,
+  "reishiShare": 8,
+  "reishiPolymer": 1,
+  "mylea": 57.15,
+  "authors": 5,
+  "authorsMaker": 2
+ },
+ "facts": {
+  "growLo": 5,
+  "growHi": 14,
+  "matDays": 30,
+  "myclSqFt": 2000,
+  "myclShoes": 600,
+  "myclCap": 10000,
+  "stretchLo": 8.6,
+  "stretchHi": 18.92
+ },
+ "src": {
+  "meyer": [
+   "Meyer and others 2021, Coatings 11:226",
+   "https://www.mdpi.com/2079-6412/11/2/226"
+  ],
+  "vandelook": [
+   "Vandelook and others 2021, Fungal Biology and Biotechnology 8:20",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8691024/"
+  ],
+  "patent": [
+   "Elsacker, Vandelook and Peeters 2023, Frontiers in Bioengineering and Biotechnology 11:1204861",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10441217/"
+  ],
+  "review": [
+   "Materials 19:1198 (2026 review)",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC13027542/"
+  ],
+  "derrico": [
+   "d'Errico and others 2024, Heliyon",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11382184/"
+  ],
+  "williams": [
+   "Williams and others 2022, Environmental Sciences Europe 34:120 (abstract on OpenAlex)",
+   "https://openalex.org/works/W4311977083"
+  ],
+  "ecoBlog": [
+   "Ecovative",
+   "https://shop.ecovative.com/blogs/blog/traditional-leather-craft-meets-next-generation-mycelium-materials"
+  ],
+  "ffg": [
+   "Fashion for Good",
+   "https://www.fashionforgood.com/case-study/ecovative-collaborative-pilot/"
+  ],
+  "gq": [
+   "Green Queen",
+   "https://www.greenqueen.com.hk/mycoworks-mushroom-mycelium-leather-dfx-corp-acquisition/"
+  ]
+ }
+}

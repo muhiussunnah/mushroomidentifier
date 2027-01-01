@@ -1,0 +1,977 @@
+{
+ "fetched": "2027-01-01",
+ "taxonId": 56830,
+ "renamed": [
+  {
+   "old": "Morchella esculentoides",
+   "now": "Morchella americana",
+   "us": 7954
+  },
+  {
+   "old": "Morchella frustrata",
+   "now": "Morchella tridentina",
+   "us": 632
+  },
+  {
+   "old": "Morchella capitata",
+   "now": "Morchella exuberans",
+   "us": 60
+  },
+  {
+   "old": "Morchella cryptica",
+   "now": "Morchella ulmaria",
+   "us": 1
+  }
+ ],
+ "researchTotal": 17877,
+ "verifiableTotal": 37306,
+ "namedTotal": 17816,
+ "species": [
+  {
+   "id": 462132,
+   "name": "Morchella americana",
+   "common": "American yellow morel",
+   "us": 7954,
+   "states": 49,
+   "stateSum": 7954,
+   "regions": {
+    "Northeast": 1617,
+    "Midwest": 3901,
+    "South": 1907,
+    "West": 529
+   },
+   "top": [
+    {
+     "s": "Pennsylvania",
+     "n": 785
+    },
+    {
+     "s": "Illinois",
+     "n": 664
+    },
+    {
+     "s": "Ohio",
+     "n": 612
+    }
+   ]
+  },
+  {
+   "id": 133684,
+   "name": "Morchella punctipes",
+   "common": "Half-free morel",
+   "us": 2031,
+   "states": 33,
+   "stateSum": 2031,
+   "regions": {
+    "Northeast": 528,
+    "Midwest": 1303,
+    "South": 195,
+    "West": 5
+   },
+   "top": [
+    {
+     "s": "Michigan",
+     "n": 380
+    },
+    {
+     "s": "Ohio",
+     "n": 322
+    },
+    {
+     "s": "Pennsylvania",
+     "n": 319
+    }
+   ]
+  },
+  {
+   "id": 206090,
+   "name": "Morchella rufobrunnea",
+   "common": "Woodchip morel",
+   "us": 1647,
+   "states": 16,
+   "stateSum": 1647,
+   "regions": {
+    "Northeast": 7,
+    "Midwest": 7,
+    "South": 1,
+    "West": 1632
+   },
+   "top": [
+    {
+     "s": "California",
+     "n": 1616
+    },
+    {
+     "s": "Arizona",
+     "n": 4
+    },
+    {
+     "s": "Massachusetts",
+     "n": 4
+    }
+   ]
+  },
+  {
+   "id": 473933,
+   "name": "Morchella snyderi",
+   "common": "Natural black morel",
+   "us": 1588,
+   "states": 11,
+   "stateSum": 1588,
+   "regions": {
+    "Northeast": 0,
+    "Midwest": 0,
+    "South": 0,
+    "West": 1588
+   },
+   "top": [
+    {
+     "s": "California",
+     "n": 772
+    },
+    {
+     "s": "Oregon",
+     "n": 272
+    },
+    {
+     "s": "Utah",
+     "n": 247
+    }
+   ]
+  },
+  {
+   "id": 487375,
+   "name": "Morchella importuna",
+   "common": "Landscaping black morel",
+   "us": 1062,
+   "states": 20,
+   "stateSum": 1062,
+   "regions": {
+    "Northeast": 19,
+    "Midwest": 3,
+    "South": 2,
+    "West": 1038
+   },
+   "top": [
+    {
+     "s": "Washington",
+     "n": 469
+    },
+    {
+     "s": "Oregon",
+     "n": 285
+    },
+    {
+     "s": "California",
+     "n": 269
+    }
+   ]
+  },
+  {
+   "id": 133686,
+   "name": "Morchella angusticeps",
+   "common": null,
+   "us": 1008,
+   "states": 30,
+   "stateSum": 1008,
+   "regions": {
+    "Northeast": 333,
+    "Midwest": 396,
+    "South": 278,
+    "West": 1
+   },
+   "top": [
+    {
+     "s": "Pennsylvania",
+     "n": 173
+    },
+    {
+     "s": "New York",
+     "n": 107
+    },
+    {
+     "s": "Michigan",
+     "n": 103
+    }
+   ]
+  },
+  {
+   "id": 127217,
+   "name": "Morchella diminutiva",
+   "common": "Tulip morel",
+   "us": 989,
+   "states": 26,
+   "stateSum": 989,
+   "regions": {
+    "Northeast": 272,
+    "Midwest": 247,
+    "South": 470,
+    "West": 0
+   },
+   "top": [
+    {
+     "s": "Pennsylvania",
+     "n": 229
+    },
+    {
+     "s": "Ohio",
+     "n": 104
+    },
+    {
+     "s": "Georgia",
+     "n": 89
+    }
+   ]
+  },
+  {
+   "id": 500004,
+   "name": "Morchella tridentina",
+   "common": "Mountain blond morel",
+   "us": 632,
+   "states": 8,
+   "stateSum": 632,
+   "regions": {
+    "Northeast": 0,
+    "Midwest": 0,
+    "South": 0,
+    "West": 632
+   },
+   "top": [
+    {
+     "s": "Oregon",
+     "n": 247
+    },
+    {
+     "s": "California",
+     "n": 220
+    },
+    {
+     "s": "Washington",
+     "n": 110
+    }
+   ]
+  },
+  {
+   "id": 501698,
+   "name": "Morchella tomentosa",
+   "common": "Gray morel",
+   "us": 195,
+   "states": 11,
+   "stateSum": 195,
+   "regions": {
+    "Northeast": 2,
+    "Midwest": 0,
+    "South": 0,
+    "West": 193
+   },
+   "top": [
+    {
+     "s": "Oregon",
+     "n": 39
+    },
+    {
+     "s": "Alaska",
+     "n": 38
+    },
+    {
+     "s": "Washington",
+     "n": 35
+    }
+   ]
+  },
+  {
+   "id": 492428,
+   "name": "Morchella brunnea",
+   "common": null,
+   "us": 182,
+   "states": 9,
+   "stateSum": 182,
+   "regions": {
+    "Northeast": 0,
+    "Midwest": 0,
+    "South": 0,
+    "West": 182
+   },
+   "top": [
+    {
+     "s": "California",
+     "n": 114
+    },
+    {
+     "s": "Oregon",
+     "n": 27
+    },
+    {
+     "s": "Arizona",
+     "n": 16
+    }
+   ]
+  },
+  {
+   "id": 1063010,
+   "name": "Morchella norvegiensis",
+   "common": null,
+   "us": 141,
+   "states": 7,
+   "stateSum": 141,
+   "regions": {
+    "Northeast": 0,
+    "Midwest": 0,
+    "South": 0,
+    "West": 141
+   },
+   "top": [
+    {
+     "s": "Washington",
+     "n": 109
+    },
+    {
+     "s": "Oregon",
+     "n": 21
+    },
+    {
+     "s": "Alaska",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "id": 500023,
+   "name": "Morchella populiphila",
+   "common": null,
+   "us": 140,
+   "states": 9,
+   "stateSum": 140,
+   "regions": {
+    "Northeast": 0,
+    "Midwest": 0,
+    "South": 0,
+    "West": 140
+   },
+   "top": [
+    {
+     "s": "Oregon",
+     "n": 51
+    },
+    {
+     "s": "California",
+     "n": 46
+    },
+    {
+     "s": "Utah",
+     "n": 17
+    }
+   ]
+  },
+  {
+   "id": 735321,
+   "name": "Morchella exuberans",
+   "common": null,
+   "us": 60,
+   "states": 9,
+   "stateSum": 60,
+   "regions": {
+    "Northeast": 1,
+    "Midwest": 0,
+    "South": 3,
+    "West": 56
+   },
+   "top": [
+    {
+     "s": "Oregon",
+     "n": 15
+    },
+    {
+     "s": "California",
+     "n": 13
+    },
+    {
+     "s": "Washington",
+     "n": 12
+    }
+   ]
+  },
+  {
+   "id": 517813,
+   "name": "Morchella eximia",
+   "common": "Fire morel",
+   "us": 35,
+   "states": 7,
+   "stateSum": 35,
+   "regions": {
+    "Northeast": 0,
+    "Midwest": 0,
+    "South": 0,
+    "West": 35
+   },
+   "top": [
+    {
+     "s": "California",
+     "n": 22
+    },
+    {
+     "s": "Alaska",
+     "n": 4
+    },
+    {
+     "s": "Washington",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "id": 702820,
+   "name": "Morchella sceptriformis",
+   "common": null,
+   "us": 27,
+   "states": 9,
+   "stateSum": 27,
+   "regions": {
+    "Northeast": 4,
+    "Midwest": 2,
+    "South": 21,
+    "West": 0
+   },
+   "top": [
+    {
+     "s": "Alabama",
+     "n": 7
+    },
+    {
+     "s": "Georgia",
+     "n": 4
+    },
+    {
+     "s": "Pennsylvania",
+     "n": 4
+    }
+   ]
+  },
+  {
+   "id": 518963,
+   "name": "Morchella sextelata",
+   "common": null,
+   "us": 24,
+   "states": 7,
+   "stateSum": 24,
+   "regions": {
+    "Northeast": 0,
+    "Midwest": 0,
+    "South": 0,
+    "West": 24
+   },
+   "top": [
+    {
+     "s": "California",
+     "n": 7
+    },
+    {
+     "s": "Arizona",
+     "n": 5
+    },
+    {
+     "s": "Washington",
+     "n": 5
+    }
+   ]
+  },
+  {
+   "id": 802789,
+   "name": "Morchella galilaea",
+   "common": "Autumn morel",
+   "us": 23,
+   "states": 1,
+   "stateSum": 23,
+   "regions": {
+    "Northeast": 0,
+    "Midwest": 0,
+    "South": 0,
+    "West": 23
+   },
+   "top": [
+    {
+     "s": "Hawaii",
+     "n": 23
+    }
+   ]
+  },
+  {
+   "id": 1630621,
+   "name": "Morchella hotsonii",
+   "common": null,
+   "us": 10,
+   "states": 2,
+   "stateSum": 10,
+   "regions": {
+    "Northeast": 0,
+    "Midwest": 0,
+    "South": 0,
+    "West": 10
+   },
+   "top": [
+    {
+     "s": "Washington",
+     "n": 7
+    },
+    {
+     "s": "Oregon",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "id": 1062960,
+   "name": "Morchella pulchella",
+   "common": null,
+   "us": 9,
+   "states": 1,
+   "stateSum": 9,
+   "regions": {
+    "Northeast": 0,
+    "Midwest": 0,
+    "South": 0,
+    "West": 9
+   },
+   "top": [
+    {
+     "s": "Alaska",
+     "n": 9
+    }
+   ]
+  },
+  {
+   "id": 1694615,
+   "name": "Morchella sp. 'septimelata-PNW04'",
+   "common": null,
+   "us": 8,
+   "states": 1,
+   "stateSum": 8,
+   "regions": {
+    "Northeast": 0,
+    "Midwest": 0,
+    "South": 0,
+    "West": 8
+   },
+   "top": [
+    {
+     "s": "California",
+     "n": 8
+    }
+   ]
+  },
+  {
+   "id": 120174,
+   "name": "Morchella deliciosa",
+   "common": "White morel",
+   "us": 7,
+   "states": 4,
+   "stateSum": 7,
+   "regions": {
+    "Northeast": 0,
+    "Midwest": 0,
+    "South": 0,
+    "West": 7
+   },
+   "top": [
+    {
+     "s": "California",
+     "n": 3
+    },
+    {
+     "s": "Arizona",
+     "n": 2
+    },
+    {
+     "s": "Nevada",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "id": 1720350,
+   "name": "Morchella sp. 'sextelata-PNW02'",
+   "common": null,
+   "us": 7,
+   "states": 2,
+   "stateSum": 7,
+   "regions": {
+    "Northeast": 0,
+    "Midwest": 0,
+    "South": 0,
+    "West": 7
+   },
+   "top": [
+    {
+     "s": "Idaho",
+     "n": 4
+    },
+    {
+     "s": "California",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "id": 629239,
+   "name": "Morchella prava",
+   "common": null,
+   "us": 6,
+   "states": 4,
+   "stateSum": 6,
+   "regions": {
+    "Northeast": 0,
+    "Midwest": 2,
+    "South": 0,
+    "West": 4
+   },
+   "top": [
+    {
+     "s": "Arizona",
+     "n": 3
+    },
+    {
+     "s": "Iowa",
+     "n": 1
+    },
+    {
+     "s": "New Mexico",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "id": 1062993,
+   "name": "Morchella laurentiana",
+   "common": null,
+   "us": 4,
+   "states": 2,
+   "stateSum": 4,
+   "regions": {
+    "Northeast": 3,
+    "Midwest": 0,
+    "South": 0,
+    "West": 1
+   },
+   "top": [
+    {
+     "s": "Pennsylvania",
+     "n": 3
+    },
+    {
+     "s": "Oregon",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "id": 1678128,
+   "name": "Morchella sp. 'Mel-8'",
+   "common": null,
+   "us": 4,
+   "states": 2,
+   "stateSum": 4,
+   "regions": {
+    "Northeast": 0,
+    "Midwest": 0,
+    "South": 0,
+    "West": 4
+   },
+   "top": [
+    {
+     "s": "California",
+     "n": 3
+    },
+    {
+     "s": "Oregon",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "id": 809049,
+   "name": "Morchella kaibabensis",
+   "common": null,
+   "us": 3,
+   "states": 2,
+   "stateSum": 3,
+   "regions": {
+    "Northeast": 0,
+    "Midwest": 0,
+    "South": 0,
+    "West": 3
+   },
+   "top": [
+    {
+     "s": "Arizona",
+     "n": 2
+    },
+    {
+     "s": "Colorado",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "id": 1413984,
+   "name": "Morchella septimelata",
+   "common": null,
+   "us": 3,
+   "states": 1,
+   "stateSum": 3,
+   "regions": {
+    "Northeast": 0,
+    "Midwest": 0,
+    "South": 0,
+    "West": 3
+   },
+   "top": [
+    {
+     "s": "Washington",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "id": 1705333,
+   "name": "Morchella sp. 'PNW07'",
+   "common": null,
+   "us": 3,
+   "states": 3,
+   "stateSum": 3,
+   "regions": {
+    "Northeast": 0,
+    "Midwest": 0,
+    "South": 0,
+    "West": 3
+   },
+   "top": [
+    {
+     "s": "Idaho",
+     "n": 1
+    },
+    {
+     "s": "Montana",
+     "n": 1
+    },
+    {
+     "s": "Wyoming",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "id": 1720351,
+   "name": "Morchella sp. 'MO01'",
+   "common": null,
+   "us": 3,
+   "states": 2,
+   "stateSum": 3,
+   "regions": {
+    "Northeast": 0,
+    "Midwest": 2,
+    "South": 1,
+    "West": 0
+   },
+   "top": [
+    {
+     "s": "Missouri",
+     "n": 2
+    },
+    {
+     "s": "Mississippi",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "id": 776922,
+   "name": "Morchella septentrionalis",
+   "common": null,
+   "us": 2,
+   "states": 2,
+   "stateSum": 2,
+   "regions": {
+    "Northeast": 0,
+    "Midwest": 2,
+    "South": 0,
+    "West": 0
+   },
+   "top": [
+    {
+     "s": "Michigan",
+     "n": 1
+    },
+    {
+     "s": "Wisconsin",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "id": 1678210,
+   "name": "Morchella sp. 'CA02'",
+   "common": null,
+   "us": 2,
+   "states": 1,
+   "stateSum": 2,
+   "regions": {
+    "Northeast": 0,
+    "Midwest": 0,
+    "South": 0,
+    "West": 2
+   },
+   "top": [
+    {
+     "s": "California",
+     "n": 2
+    }
+   ]
+  },
+  {
+   "id": 58682,
+   "name": "Morchella esculenta",
+   "common": "Yellow morel",
+   "us": 1,
+   "states": 1,
+   "stateSum": 1,
+   "regions": {
+    "Northeast": 0,
+    "Midwest": 1,
+    "South": 0,
+    "West": 0
+   },
+   "top": [
+    {
+     "s": "Minnesota",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "id": 1062775,
+   "name": "Morchella semilibera",
+   "common": "Semifree morel",
+   "us": 1,
+   "states": 1,
+   "stateSum": 1,
+   "regions": {
+    "Northeast": 0,
+    "Midwest": 1,
+    "South": 0,
+    "West": 0
+   },
+   "top": [
+    {
+     "s": "Michigan",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "id": 1062946,
+   "name": "Morchella magnispora",
+   "common": null,
+   "us": 1,
+   "states": 1,
+   "stateSum": 1,
+   "regions": {
+    "Northeast": 0,
+    "Midwest": 0,
+    "South": 0,
+    "West": 1
+   },
+   "top": [
+    {
+     "s": "California",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "id": 1063056,
+   "name": "Morchella ulmaria",
+   "common": null,
+   "us": 1,
+   "states": 1,
+   "stateSum": 1,
+   "regions": {
+    "Northeast": 1,
+    "Midwest": 0,
+    "South": 0,
+    "West": 0
+   },
+   "top": [
+    {
+     "s": "Pennsylvania",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "id": 1063070,
+   "name": "Morchella palazonii",
+   "common": null,
+   "us": 1,
+   "states": 1,
+   "stateSum": 1,
+   "regions": {
+    "Northeast": 0,
+    "Midwest": 0,
+    "South": 1,
+    "West": 0
+   },
+   "top": [
+    {
+     "s": "Texas",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "id": 1678211,
+   "name": "Morchella sp. 'CA01'",
+   "common": null,
+   "us": 1,
+   "states": 1,
+   "stateSum": 1,
+   "regions": {
+    "Northeast": 0,
+    "Midwest": 0,
+    "South": 0,
+    "West": 1
+   },
+   "top": [
+    {
+     "s": "California",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "id": 1678212,
+   "name": "Morchella sp. 'CA03'",
+   "common": null,
+   "us": 1,
+   "states": 1,
+   "stateSum": 1,
+   "regions": {
+    "Northeast": 0,
+    "Midwest": 0,
+    "South": 0,
+    "West": 1
+   },
+   "top": [
+    {
+     "s": "California",
+     "n": 1
+    }
+   ]
+  }
+ ],
+ "regionStates": {
+  "Northeast": 9,
+  "Midwest": 12,
+  "South": 17,
+  "West": 13
+ }
+}

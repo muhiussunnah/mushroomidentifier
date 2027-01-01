@@ -1,0 +1,303 @@
+{
+ "read": "2027-01-01",
+ "month": 10,
+ "day": 15,
+ "reports": {
+  "2021": {
+   "title": "Mushrooms (August 2021)",
+   "released": "2021-08-31",
+   "u": "https://www.mushroomcouncil.org/wp-content/uploads/2021/08/August-2021-NASS-Report-Mushrooms.pdf"
+  },
+  "2023": {
+   "title": "Mushrooms (August 2023)",
+   "released": "2023-08-25",
+   "u": "https://www.mushroomcouncil.org/wp-content/uploads/2023/09/August-2023-Nass-Report.pdf"
+  },
+  "2024": {
+   "title": "Mushrooms (August 2024)",
+   "released": "2024-08-21",
+   "u": "https://www.mushroomcouncil.org/wp-content/uploads/2025/01/August-2024-Nass-Report.pdf"
+  },
+  "2026": {
+   "title": "Mushrooms (August 2026)",
+   "released": "2026-08-19",
+   "u": "https://www.mushroomcouncil.org/wp-content/uploads/2026/08/August-2026-Nass-Report.pdf"
+  }
+ },
+ "reportsPage": "https://www.mushroomcouncil.org/industrystaff/research-reports/nass-report/",
+ "seasons": [
+  {
+   "s": "2018-19",
+   "rep": "2021",
+   "vol": 831724,
+   "price": 1.34,
+   "value": 1114710,
+   "agVol": 812469,
+   "paVol": 554093,
+   "caVol": 93153,
+   "otherVol": 165223,
+   "agValue": 1048459,
+   "paValue": 554258,
+   "paShare": 68.2,
+   "spVol": 19255,
+   "spValue": 66251
+  },
+  {
+   "s": "2019-20",
+   "rep": "2021",
+   "vol": 816367,
+   "price": 1.41,
+   "value": 1153296,
+   "agVol": 796362,
+   "paVol": 526336,
+   "caVol": 112457,
+   "otherVol": 157569,
+   "agValue": 1085850,
+   "paValue": 548077,
+   "paShare": 66.1,
+   "spVol": 20005,
+   "spValue": 67446
+  },
+  {
+   "s": "2020-21",
+   "rep": "2021",
+   "vol": 757987,
+   "price": 1.4,
+   "value": 1063849,
+   "agVol": 737413,
+   "paVol": 475200,
+   "caVol": 99245,
+   "otherVol": 162968,
+   "agValue": 997736,
+   "paValue": 481484,
+   "paShare": 64.4,
+   "spVol": 20574,
+   "spValue": 66113
+  },
+  {
+   "s": "2021-22",
+   "rep": "2024",
+   "vol": 702391,
+   "price": 1.45,
+   "value": 1018281,
+   "agVol": 679888,
+   "paVol": 446586,
+   "caVol": 73780,
+   "otherVol": 159522,
+   "agValue": 930930,
+   "paValue": 459389,
+   "paShare": 65.7,
+   "spVol": 22504,
+   "spValue": 87351
+  },
+  {
+   "s": "2022-23",
+   "rep": "2024",
+   "vol": 724608,
+   "price": 1.56,
+   "value": 1128484,
+   "agVol": 703108,
+   "paVol": 465785,
+   "caVol": 82515,
+   "otherVol": 154807,
+   "agValue": 1035119,
+   "paValue": 530184,
+   "paShare": 66.2,
+   "spVol": 21500,
+   "spValue": 93365
+  },
+  {
+   "s": "2023-24",
+   "rep": "2026",
+   "vol": 658604,
+   "price": 1.65,
+   "value": 1087448,
+   "agVol": 642831,
+   "paVol": 441303,
+   "caVol": 67706,
+   "otherVol": 133822,
+   "agValue": 1001250,
+   "paValue": 534002,
+   "paShare": 68.6,
+   "spVol": 15773,
+   "spValue": 86197
+  },
+  {
+   "s": "2024-25",
+   "rep": "2026",
+   "vol": 671262,
+   "price": 1.63,
+   "value": 1095976,
+   "agVol": 653624,
+   "paVol": 452030,
+   "caVol": null,
+   "otherVol": 201594,
+   "agValue": 1000619,
+   "paValue": 535777,
+   "paShare": 69.2,
+   "spVol": 17637,
+   "spValue": 95357
+  },
+  {
+   "s": "2025-26",
+   "rep": "2026",
+   "vol": 636221,
+   "price": 1.45,
+   "value": 921533,
+   "agVol": 619761,
+   "paVol": 459532,
+   "caVol": null,
+   "otherVol": 160229,
+   "agValue": 846518,
+   "paValue": 558789,
+   "paShare": 74.1,
+   "spVol": 16460,
+   "spValue": 75015
+  }
+ ],
+ "latest": {
+  "s": "2025-26",
+  "from": "July 1, 2025",
+  "to": "June 30, 2026",
+  "perDay": 1743071,
+  "fresh": 558935,
+  "processed": 60825,
+  "paFresh": 403687,
+  "brown": 170140,
+  "kinds": [
+   {
+    "n": "Shiitake",
+    "vol": 5632,
+    "value": 31808,
+    "price": 5.65
+   },
+   {
+    "n": "Oyster",
+    "vol": 2865,
+    "value": 9814,
+    "price": 3.43
+   },
+   {
+    "n": "Other specialty kinds",
+    "vol": 7963,
+    "value": 33393,
+    "price": 4.19
+   }
+  ],
+  "spPrice": 4.56,
+  "organicGrown": 115,
+  "organicSold": 62.4,
+  "fillNext": 94.7,
+  "states": [
+   "California",
+   "Maryland",
+   "Oklahoma",
+   "Pennsylvania",
+   "Tennessee",
+   "Texas"
+  ],
+  "statesBefore": [
+   "California",
+   "Florida",
+   "Illinois",
+   "Maryland",
+   "Oklahoma",
+   "Pennsylvania",
+   "Tennessee",
+   "Texas"
+  ]
+ },
+ "revised": {
+  "s": "2022-23",
+  "firstMil": 667,
+  "rep": "2023"
+ },
+ "chester": {
+  "s": "2021-22",
+  "mil": 321,
+  "share": 72,
+  "u": "https://www.morningagclips.com/agaricus-mushroom-value-of-sales-at-459-million-in-pa/",
+  "n": "USDA NASS Pennsylvania release, August 28, 2022"
+ },
+ "calendars": [
+  {
+   "n": "National Day Calendar",
+   "u": "https://nationaldaycalendar.com/celebrations/national-mushroom-day",
+   "date": "October 15",
+   "origin": "Says it began in Australia as a campaign by growers, restaurants and health professionals, led by the Australian Mushroom Growers Association."
+  },
+  {
+   "n": "Days of the Year",
+   "u": "https://www.daysoftheyear.com/days/national-mushroom-day/",
+   "date": "October 15",
+   "origin": "Says it originated in Australia. Lists the United States and Australia as the countries that mark it."
+  },
+  {
+   "n": "National Today",
+   "u": "https://nationaltoday.com/national-mushroom-day/",
+   "date": "October 15",
+   "origin": "Names no founder."
+  },
+  {
+   "n": "Holidays Calendar",
+   "u": "",
+   "date": "October 15",
+   "origin": "Says it does not know when the day was created or who created it."
+  },
+  {
+   "n": "Checkiday",
+   "u": "https://www.checkiday.com/8a98206a09534205268100eaadf2964a/national-mushroom-day",
+   "date": "October 15",
+   "origin": "Names no founder."
+  }
+ ],
+ "dates": [
+  {
+   "when": "October 15",
+   "what": "National Mushroom Day",
+   "where": "United States",
+   "by": "No founder on record. Five calendar sites list the date.",
+   "n": "National Day Calendar",
+   "u": "https://nationaldaycalendar.com/celebrations/national-mushroom-day"
+  },
+  {
+   "when": "October 15",
+   "what": "World Mushroom Day",
+   "where": "Australia",
+   "by": "Promoted by the Australian Mushroom Growers Association with a marketing toolkit.",
+   "n": "Australian Mushroom Growers Association, World Mushroom Day page",
+   "u": ""
+  },
+  {
+   "when": "October 15",
+   "what": "Kinoko no Hi (Mushroom Day)",
+   "where": "Japan",
+   "by": "Set by the Japan Special Forest Products Promotion Association, in 1995 according to a Japanese calendar reference.",
+   "n": "Forestry Agency of Japan",
+   "u": "https://www.rinya.maff.go.jp/j/kouhou/kouhousitu/jouhoushi/attach/pdf/2609-6.pdf"
+  },
+  {
+   "when": "All of September",
+   "what": "National Mushroom Month",
+   "where": "United States",
+   "by": "The Mushroom Council, the growers' promotion board set up under a 1990 act of Congress.",
+   "n": "Mushroom Council press release, 2021",
+   "u": "https://perishablenews.com/produce/mushroom-council-celebrates-the-united-states-of-mushrooms-for-national-mushroom-month-in-september/"
+  },
+  {
+   "when": "April 16",
+   "what": "Day of the Mushroom",
+   "where": "United States",
+   "by": "Listed by Days of the Year. No founder named.",
+   "n": "Days of the Year",
+   "u": "https://www.daysoftheyear.com/days/day-of-the-mushroom/"
+  }
+ ],
+ "links": {
+  "press": "https://www.bluebookservices.com/american-mushroom-institute-calls-for-help-to-overcome-challenges/",
+  "councilMonth": "https://perishablenews.com/produce/mushroom-council-celebrates-the-united-states-of-mushrooms-for-national-mushroom-month-in-september/",
+  "ndcMonth": "https://nationaldaycalendar.com/celebrations/national-mushroom-month-september",
+  "japanYear": "https://zatsuneta.com/archives/110153.html",
+  "japan": "https://www.rinya.maff.go.jp/j/kouhou/kouhousitu/jouhoushi/attach/pdf/2609-6.pdf"
+ }
+}

@@ -7,8 +7,8 @@ export type CheckSp = { l: string; n: string; eat: string; tell: string; a: Reco
 const card: React.CSSProperties = { background: 'var(--bg-card)', border: '1px solid var(--border)' }
 const TAG: Record<string, string> = { Deadly: '#8a1c12', Poisonous: '#b42318', Caution: '#8a5a00', 'Not eaten': '#4b5563', Eaten: '#1f6b3b' }
 
-/** Answer what you can see; species that do not fit drop out with the reason. */
-export default function LookCheck({ target, title, qs, sp }: { target: string; title: string; qs: Q[]; sp: CheckSp[] }) {
+/** Answer what you can see; species that do not fit drop out with the reason. `only` replaces the closing line when the target alone is left (for finds that are not eaten and have no spore print). */
+export default function LookCheck({ target, title, qs, sp, only: last }: { target: string; title: string; qs: Q[]; sp: CheckSp[]; only?: string }) {
   const [ans, setAns] = useState<Record<string, string>>({})
   const done = Object.values(ans).filter(Boolean).length
   const why = (x: CheckSp) => qs.filter((q) => ans[q.id] && !(x.a[q.id] ?? []).includes(ans[q.id])).map((q) => (q.o.find(([k]) => (x.a[q.id] ?? []).includes(k)) ?? ['', 'different'])[1])
@@ -16,7 +16,7 @@ export default function LookCheck({ target, title, qs, sp }: { target: string; t
   const left = rows.filter((r) => !r.no.length); const out = rows.filter((r) => r.no.length)
   const bad = left.filter((r) => r.x.eat === 'Deadly' || r.x.eat === 'Poisonous')
   const only = left.length === 1 && left[0].x.l === target
-  const msg = !done ? `${sp.length} species are possible. Answer what you can see.` : !left.length ? 'None of these fits all your answers. It may be another species, so treat it as unknown.' : only ? `Only ${left[0].x.n.toLowerCase()} is left. Confirm it with a spore print and a person who knows the species before anyone eats it.` : `${left.length} still fit${left.length === 1 ? 's' : ''}${bad.length ? `, and ${bad.length === 1 ? 'one of them is' : `${bad.length} of them are`} poisonous` : ''}. ${done < qs.length ? 'Answer another question to narrow it down.' : 'These answers cannot separate them.'}`
+  const msg = !done ? `${sp.length} species are possible. Answer what you can see.` : !left.length ? 'None of these fits all your answers. It may be another species, so treat it as unknown.' : only ? last ?? `Only ${left[0].x.n.toLowerCase()} is left. Confirm it with a spore print and a person who knows the species before anyone eats it.` : `${left.length} still fit${left.length === 1 ? 's' : ''}${bad.length ? `, and ${bad.length === 1 ? 'one of them is' : `${bad.length} of them are`} poisonous` : ''}. ${done < qs.length ? 'Answer another question to narrow it down.' : 'These answers cannot separate them.'}`
   return (
     <div className="rounded-2xl p-4 md:p-6 my-8" style={card}>
       <h3 className="font-playfair text-xl font-bold mb-1" style={{ color: 'var(--text-primary)' }}>{title}</h3>

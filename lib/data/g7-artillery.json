@@ -1,0 +1,570 @@
+{
+ "read": "2027-01-01",
+ "field": {
+  "cite": "Davis, Kuhns, Akina and Harpster 2004, Journal of Environmental Horticulture 22(3):117-123",
+  "doi": "https://doi.org/10.24266/0738-2898-22.3.117",
+  "copy": "https://web.archive.org/web/20230502112913/https://meridian.allenpress.com/jeh/article-pdf/22/3/117/1756771/0738-2898-22_3_117.pdf",
+  "plots": 81,
+  "reps": 3,
+  "targetSqFt": 54,
+  "depthIn": 5,
+  "inoculated": "1998-07",
+  "lastCount": "2002-06-26",
+  "months": 43,
+  "dates": [
+   "Nov 1999",
+   "Apr 2000",
+   "Jun 2001",
+   "Oct 2001",
+   "Jun 2002"
+  ]
+ },
+ "mulches": [
+  {
+   "paper": "White pine bark, fall 1997",
+   "label": "White pine bark chips (fall)",
+   "group": "bark",
+   "note": "",
+   "counts": [
+    0,
+    1,
+    9,
+    10,
+    10
+   ],
+   "total": 10,
+   "top": false
+  },
+  {
+   "paper": "Red oak bark, fall 1997",
+   "label": "Red oak bark chips (fall)",
+   "group": "bark",
+   "note": "",
+   "counts": [
+    0,
+    0,
+    13,
+    23,
+    24
+   ],
+   "total": 24,
+   "top": false
+  },
+  {
+   "paper": "White pine bark, spring 1998",
+   "label": "White pine bark chips (spring)",
+   "group": "bark",
+   "note": "",
+   "counts": [
+    0,
+    0,
+    14,
+    19,
+    27
+   ],
+   "total": 27,
+   "top": false
+  },
+  {
+   "paper": "100% spent mushroom substrate",
+   "label": "100% spent mushroom compost",
+   "group": "sms",
+   "note": "",
+   "counts": [
+    2,
+    2,
+    16,
+    42,
+    43
+   ],
+   "total": 43,
+   "top": false
+  },
+  {
+   "paper": "Yellow-poplar wood, fall 1997",
+   "label": "Yellow-poplar wood chips (fall)",
+   "group": "wood",
+   "note": "",
+   "counts": [
+    2,
+    2,
+    35,
+    39,
+    50
+   ],
+   "total": 50,
+   "top": false
+  },
+  {
+   "paper": "Yellow-poplar bark, fall 1997",
+   "label": "Yellow-poplar bark chips (fall)",
+   "group": "bark",
+   "note": "",
+   "counts": [
+    2,
+    2,
+    11,
+    48,
+    51
+   ],
+   "total": 51,
+   "top": false
+  },
+  {
+   "paper": "Oak wood chips dyed black (2 reps only)",
+   "label": "Oak wood chips dyed black",
+   "group": "dyed",
+   "note": "Two plots, not three",
+   "counts": [
+    0,
+    0,
+    12,
+    46,
+    53
+   ],
+   "total": 53,
+   "top": false
+  },
+  {
+   "paper": "Yellow-poplar bark, spring 1998",
+   "label": "Yellow-poplar bark chips (spring)",
+   "group": "bark",
+   "note": "",
+   "counts": [
+    0,
+    0,
+    24,
+    47,
+    63
+   ],
+   "total": 63,
+   "top": false
+  },
+  {
+   "paper": "White pine wood, spring 1998",
+   "label": "White pine wood chips (spring)",
+   "group": "wood",
+   "note": "",
+   "counts": [
+    1,
+    1,
+    11,
+    62,
+    66
+   ],
+   "total": 66,
+   "top": false
+  },
+  {
+   "paper": "Cypress",
+   "label": "Cypress, bagged, finely shredded",
+   "group": "cypress",
+   "note": "",
+   "counts": [
+    1,
+    1,
+    9,
+    59,
+    75
+   ],
+   "total": 75,
+   "top": false
+  },
+  {
+   "paper": "Pine bark mini-nuggets",
+   "label": "Pine bark mini-nuggets, bagged",
+   "group": "sold",
+   "note": "Mainly bark with some wood attached",
+   "counts": [
+    8,
+    8,
+    67,
+    97,
+    104
+   ],
+   "total": 104,
+   "top": false
+  },
+  {
+   "paper": "White oak wood, spring 1998",
+   "label": "White oak wood chips (spring)",
+   "group": "wood",
+   "note": "",
+   "counts": [
+    2,
+    2,
+    32,
+    93,
+    108
+   ],
+   "total": 108,
+   "top": false
+  },
+  {
+   "paper": "Oak wood chips dyed brown",
+   "label": "Oak wood chips dyed brown",
+   "group": "dyed",
+   "note": "",
+   "counts": [
+    10,
+    11,
+    127,
+    91,
+    126
+   ],
+   "total": 126,
+   "top": false
+  },
+  {
+   "paper": "Producer #2 premium `bark'",
+   "label": "Commercial premium \"bark\", shredded",
+   "group": "sold",
+   "note": "About 5% wood",
+   "counts": [
+    59,
+    63,
+    80,
+    128,
+    132
+   ],
+   "total": 132,
+   "top": false
+  },
+  {
+   "paper": "Red oak wood, fall 1997",
+   "label": "Red oak wood chips (fall)",
+   "group": "wood",
+   "note": "",
+   "counts": [
+    8,
+    8,
+    27,
+    119,
+    134
+   ],
+   "total": 134,
+   "top": false
+  },
+  {
+   "paper": "White oak bark, spring 1998",
+   "label": "White oak bark, small soft flakes",
+   "group": "bark",
+   "note": "",
+   "counts": [
+    4,
+    6,
+    51,
+    139,
+    150
+   ],
+   "total": 150,
+   "top": false
+  },
+  {
+   "paper": "Oak wood chips dyed red",
+   "label": "Oak wood chips dyed red",
+   "group": "dyed",
+   "note": "",
+   "counts": [
+    3,
+    3,
+    67,
+    135,
+    159
+   ],
+   "total": 159,
+   "top": false
+  },
+  {
+   "paper": "Yellow-poplar wood, spring1998",
+   "label": "Yellow-poplar wood chips (spring)",
+   "group": "wood",
+   "note": "",
+   "counts": [
+    6,
+    7,
+    74,
+    153,
+    177
+   ],
+   "total": 177,
+   "top": false
+  },
+  {
+   "paper": "Oak wood chips dyed blue",
+   "label": "Oak wood chips dyed blue",
+   "group": "dyed",
+   "note": "",
+   "counts": [
+    1,
+    1,
+    35,
+    163,
+    184
+   ],
+   "total": 184,
+   "top": false
+  },
+  {
+   "paper": "Cedar",
+   "label": "Cedar, bagged, finely shredded",
+   "group": "cedar",
+   "note": "",
+   "counts": [
+    7,
+    7,
+    96,
+    193,
+    202
+   ],
+   "total": 202,
+   "top": false
+  },
+  {
+   "paper": "Producer #2 `bark'",
+   "label": "Commercial \"bark\", shredded",
+   "group": "sold",
+   "note": "About 15% wood",
+   "counts": [
+    8,
+    8,
+    157,
+    206,
+    213
+   ],
+   "total": 213,
+   "top": false
+  },
+  {
+   "paper": "5% yard compost",
+   "label": "Mulch with 5% yard waste compost",
+   "group": "five",
+   "note": "",
+   "counts": [
+    20,
+    25,
+    181,
+    202,
+    238
+   ],
+   "total": 238,
+   "top": false
+  },
+  {
+   "paper": "White pine wood, fall 1997",
+   "label": "White pine wood chips (fall)",
+   "group": "wood",
+   "note": "",
+   "counts": [
+    1,
+    1,
+    30,
+    202,
+    260
+   ],
+   "total": 260,
+   "top": false
+  },
+  {
+   "paper": "5% sewage compost",
+   "label": "Mulch with 5% sewage compost",
+   "group": "five",
+   "note": "",
+   "counts": [
+    32,
+    41,
+    162,
+    235,
+    333
+   ],
+   "total": 333,
+   "top": false
+  },
+  {
+   "paper": "Producer #2 wood & bark mix",
+   "label": "Yard pile mix of shredded wood and bark, producer 2",
+   "group": "pile",
+   "note": "",
+   "counts": [
+    46,
+    54,
+    443,
+    660,
+    689
+   ],
+   "total": 689,
+   "top": true
+  },
+  {
+   "paper": "Producer #3 wood, bark, & yard waste",
+   "label": "Yard pile mix of wood, bark and yard waste, producer 3",
+   "group": "pile",
+   "note": "",
+   "counts": [
+    10,
+    10,
+    420,
+    683,
+    698
+   ],
+   "total": 698,
+   "top": true
+  },
+  {
+   "paper": "Producer #1 wood & bark mix",
+   "label": "Yard pile mix of shredded wood and bark, producer 1",
+   "group": "pile",
+   "note": "",
+   "counts": [
+    7,
+    9,
+    455,
+    665,
+    718
+   ],
+   "total": 718,
+   "top": true
+  }
+ ],
+ "groups": [
+  {
+   "k": "sms",
+   "name": "100% spent mushroom compost",
+   "look": "Used compost from a mushroom farm",
+   "says": "Supported very little sporulation, which led to the later blending trials.",
+   "n": 1,
+   "mean": 43.0,
+   "min": 43,
+   "max": 43
+  },
+  {
+   "k": "bark",
+   "name": "Pure bark in hard pieces",
+   "look": "Large bark nuggets with no wood",
+   "says": "Large, hard, dry pieces supported the least. Soft white oak bark flakes stayed wet and supported far more.",
+   "n": 6,
+   "mean": 54.2,
+   "min": 10,
+   "max": 150
+  },
+  {
+   "k": "cypress",
+   "name": "Cypress, finely shredded",
+   "look": "Bagged cypress mulch",
+   "says": "One of the three mulches the paper names as supporting less artillery fungus.",
+   "n": 1,
+   "mean": 75.0,
+   "min": 75,
+   "max": 75
+  },
+  {
+   "k": "dyed",
+   "name": "Dyed wood chips",
+   "look": "Black, brown, red or blue chips",
+   "says": "Colonized more slowly at first because fresh dye sheds water. The effect wore off as the dye weathered.",
+   "n": 4,
+   "mean": 130.5,
+   "min": 53,
+   "max": 184
+  },
+  {
+   "k": "wood",
+   "name": "Plain wood chips",
+   "look": "Undyed chips of oak, pine or poplar wood",
+   "says": "Wood takes up water, and the fungus did better on it than on bark.",
+   "n": 6,
+   "mean": 132.5,
+   "min": 50,
+   "max": 260
+  },
+  {
+   "k": "sold",
+   "name": "Commercial \"bark\" that contains wood",
+   "look": "Products sold as bark, and pine bark mini-nuggets",
+   "says": "The fungus grew on the wood pieces in these mixes, not on the bark.",
+   "n": 3,
+   "mean": 149.7,
+   "min": 104,
+   "max": 213
+  },
+  {
+   "k": "cedar",
+   "name": "Cedar, finely shredded",
+   "look": "Bagged cedar mulch",
+   "says": "Slightly less resistant than cypress in this trial.",
+   "n": 1,
+   "mean": 202.0,
+   "min": 202,
+   "max": 202
+  },
+  {
+   "k": "five",
+   "name": "Mulch blended with 5% sewage or yard compost",
+   "look": "Mulch with a little compost mixed in",
+   "says": "The paper says such blends should be avoided: the small amount of added nutrients appeared to feed the fungus.",
+   "n": 2,
+   "mean": 285.5,
+   "min": 238,
+   "max": 333
+  },
+  {
+   "k": "pile",
+   "name": "Shredded wood and bark mix from large yard piles",
+   "look": "Bulk double-ground hardwood mulch, mostly wood",
+   "says": "Significantly more spore masses than every other mulch in the trial.",
+   "n": 3,
+   "mean": 701.7,
+   "min": 689,
+   "max": 718
+  }
+ ],
+ "aged": {
+  "cite": "Davis, Kuhns and Harpster 2005, Journal of Environmental Horticulture 23(4):212-215",
+  "doi": "https://doi.org/10.24266/0738-2898-23.4.212",
+  "copy": "https://web.archive.org/web/20261015064645/https://jeh.kglmeridian.com/downloadpdf/view/journals/jenh/23/4/article-p212.pdf",
+  "plots": 30,
+  "months": 30,
+  "base": "kiln-dried, double-ground oak and hickory wood chips",
+  "rows": [
+   {
+    "blend": "No compost",
+    "gleba": 236.8
+   },
+   {
+    "blend": "10, 20 and 40% compost, pooled",
+    "gleba": 26.4
+   },
+   {
+    "blend": "100% compost",
+    "gleba": 7.2
+   }
+  ]
+ },
+ "fresh": {
+  "cite": "Davis and Fidanza 2011, Journal of Environmental Horticulture 29(2):91-95",
+  "doi": "https://doi.org/10.24266/0738-2898-29.2.91",
+  "years": 4,
+  "rows": [
+   {
+    "pct": 0,
+    "cut": 0
+   },
+   {
+    "pct": 10,
+    "cut": 62
+   },
+   {
+    "pct": 20,
+    "cut": 80
+   },
+   {
+    "pct": 40,
+    "cut": 95
+   },
+   {
+    "pct": 100,
+    "cut": 97
+   }
+  ]
+ }
+}

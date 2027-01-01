@@ -1,0 +1,254 @@
+{
+ "read": "2027-01-01",
+ "sugars": [
+  {
+   "k": "lme",
+   "n": "Light malt extract, dry",
+   "tbsp": 10,
+   "by": "Arevalo: 4 tablespoons are 40 g",
+   "note": "The base most recipes here use."
+  },
+  {
+   "k": "dex",
+   "n": "Dextrose (corn sugar)",
+   "tbsp": 10,
+   "by": "Arevalo: 2 tablespoons are 20 g",
+   "note": "A simple sugar. Often mixed half and half with malt extract."
+  },
+  {
+   "k": "honey",
+   "n": "Honey",
+   "tbsp": 20,
+   "by": "Arevalo: 2 tablespoons are 40 g",
+   "note": "Works, but Rootlab warns it may cloud the liquid a little, which can hide contamination."
+  },
+  {
+   "k": "corn",
+   "n": "Light corn syrup",
+   "tbsp": 12,
+   "by": "GroCycle: 4 teaspoons are 16 g",
+   "note": "GroCycle warms it with a little malt extract until clear, without boiling."
+  }
+ ],
+ "strengths": [
+  {
+   "p": 2,
+   "who": "Rootlab prefers 2% if you will use it within 3 months"
+  },
+  {
+   "p": 3,
+   "who": "GroCycle: anywhere from 3% to 5% is fine"
+  },
+  {
+   "p": 4,
+   "who": "GroCycle: most growers use 4%. Arevalo: 4% or less, more harms the mycelium"
+  }
+ ],
+ "fills": [
+  {
+   "k": "half",
+   "f": 0.5,
+   "who": "Half full (Arevalo: not more than halfway)"
+  },
+  {
+   "k": "most",
+   "f": 0.8,
+   "who": "About 80% full (GroCycle)"
+  }
+ ],
+ "jars": [
+  {
+   "k": "halfpint",
+   "n": "Half-pint jar",
+   "ml": 237
+  },
+  {
+   "k": "pint",
+   "n": "Pint jar",
+   "ml": 473
+  },
+  {
+   "k": "quart",
+   "n": "Quart jar",
+   "ml": 946
+  },
+  {
+   "k": "ml500",
+   "n": "500 ml jar",
+   "ml": 500
+  },
+  {
+   "k": "l1",
+   "n": "1 liter jar",
+   "ml": 1000
+  }
+ ],
+ "recipes": [
+  {
+   "who": "GroCycle",
+   "u": "https://grocycle.com/how-to-make-liquid-culture/",
+   "what": "Any of the sugars below",
+   "g": 16,
+   "ml": 400,
+   "pct": 4.0,
+   "note": "Pint jar. 4 teaspoons"
+  },
+  {
+   "who": "GroCycle",
+   "u": "https://grocycle.com/how-to-make-liquid-culture/",
+   "what": "Light malt extract",
+   "g": 20,
+   "ml": 500,
+   "pct": 4.0,
+   "note": "Plus 2 g yeast extract"
+  },
+  {
+   "who": "GroCycle",
+   "u": "https://grocycle.com/how-to-make-liquid-culture/",
+   "what": "Light corn syrup plus 4 g light malt extract",
+   "g": 20,
+   "ml": 500,
+   "pct": 4.0,
+   "note": "Warm until clear. Do not boil"
+  },
+  {
+   "who": "DIY Mushroom Cultivation (Arevalo, 2019)",
+   "u": "https://www.motherearthnews.com/organic-gardening/liquid-culture-recipe-zerz1908zwoo/",
+   "what": "Light malt extract",
+   "g": 40,
+   "ml": 1000,
+   "pct": 4.0,
+   "note": "4 tablespoons"
+  },
+  {
+   "who": "DIY Mushroom Cultivation (Arevalo, 2019)",
+   "u": "https://www.motherearthnews.com/organic-gardening/liquid-culture-recipe-zerz1908zwoo/",
+   "what": "Light malt extract and dextrose, half each",
+   "g": 40,
+   "ml": 1000,
+   "pct": 4.0,
+   "note": "2 tablespoons of each"
+  },
+  {
+   "who": "DIY Mushroom Cultivation (Arevalo, 2019)",
+   "u": "https://www.motherearthnews.com/organic-gardening/liquid-culture-recipe-zerz1908zwoo/",
+   "what": "Honey",
+   "g": 40,
+   "ml": 1000,
+   "pct": 4.0,
+   "note": "2 tablespoons"
+  },
+  {
+   "who": "Rootlab",
+   "u": "https://www.rootlab.com.au/diy-projects/make-liquid-culture/",
+   "what": "Honey or glucose syrup",
+   "g": 24,
+   "ml": 600,
+   "pct": 4.0,
+   "note": "Its basic recipe"
+  },
+  {
+   "who": "Rootlab",
+   "u": "https://www.rootlab.com.au/diy-projects/make-liquid-culture/",
+   "what": "Light malt extract 7.5 g and dextrose 2.5 g",
+   "g": 10,
+   "ml": 600,
+   "pct": 1.7,
+   "note": "Low-nutrition recipe for vigorous kinds such as reishi"
+  },
+  {
+   "who": "SARE farm field day handout",
+   "u": "https://projects.sare.org/media/pdf/S/A/R/SARE_Field_Day_Handout_REVISED.pdf",
+   "what": "Dextrose and malt extract, 1 tablespoon each",
+   "g": 20,
+   "ml": 473.0,
+   "pct": 4.2,
+   "note": "Grams are our estimate at 10 g a tablespoon"
+  }
+ ],
+ "sterilize": [
+  {
+   "who": "DIY Mushroom Cultivation (Arevalo, 2019)",
+   "u": "https://www.motherearthnews.com/organic-gardening/liquid-culture-recipe-zerz1908zwoo/",
+   "min": [
+    15,
+    20
+   ],
+   "note": "Longer cooking caramelizes the sugar"
+  },
+  {
+   "who": "Low Impact, The Mushroom Guide",
+   "u": "https://www.lowimpact.org/posts/the-mushroom-guide-part-8-working-with-liquid-mushroom-cultures/",
+   "min": [
+    15,
+    20
+   ],
+   "note": "Then cool to room temperature, often overnight"
+  },
+  {
+   "who": "SARE farm field day handout",
+   "u": "https://projects.sare.org/media/pdf/S/A/R/SARE_Field_Day_Handout_REVISED.pdf",
+   "min": [
+    20,
+    25
+   ],
+   "note": "Cool overnight before use"
+  },
+  {
+   "who": "GroCycle",
+   "u": "https://grocycle.com/how-to-make-liquid-culture/",
+   "min": [
+    30,
+    30
+   ],
+   "note": "Leave the jars to cool inside the cooker"
+  },
+  {
+   "who": "Rootlab",
+   "u": "https://www.rootlab.com.au/diy-projects/make-liquid-culture/",
+   "min": [
+    45,
+    45
+   ],
+   "note": "The longest time we found"
+  }
+ ],
+ "store": [
+  {
+   "who": "GroCycle",
+   "u": "https://grocycle.com/how-to-make-liquid-culture/",
+   "life": "6 to 12 months in the fridge",
+   "best": "Most viable in the first month or two"
+  },
+  {
+   "who": "Rootlab",
+   "u": "https://www.rootlab.com.au/diy-projects/make-liquid-culture/",
+   "life": "3 to 6 months or longer at 2°C. Elsewhere on the page: 6 to 12 months",
+   "best": "Best within a few weeks. Stir once or twice a week"
+  },
+  {
+   "who": "The Mushroom Lab",
+   "u": "https://cdn.shopify.com/s/files/1/0509/4211/6030/files/mushroom-liquid-culture-instructions.smaller.pdf",
+   "life": "6 months or more in the fridge",
+   "best": "Avoid freezing and heat"
+  }
+ ],
+ "dose": {
+  "perLb": [
+   1,
+   2
+  ],
+  "bag5lb": 10,
+  "kgBag": [
+   5,
+   10
+  ]
+ },
+ "grow": {
+  "first": [
+   2,
+   7
+  ],
+  "fullWeeks": 3
+ }
+}

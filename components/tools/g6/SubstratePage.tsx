@@ -24,7 +24,7 @@ const faq: Faq[] = [
   { q: 'What does biological efficiency mean?', a: 'It is the weight of fresh mushrooms divided by the dry weight of the substrate. At 100%, one pound of dry straw gives one pound of fresh mushrooms. It can pass 100% because fresh mushrooms are mostly water.' },
   { q: 'Do I have to sterilize the substrate?', a: 'Not for plain straw, which only needs hot water or a lime soak. Sterilize sawdust once you add bran, hulls or meal, because the added food also feeds mold. Outdoor wood chip beds need no heat at all.' },
   { q: 'Can I grow mushrooms on coffee grounds?', a: 'Yes, as part of a mix. Cornell says to use the grounds the day they are brewed and blend them with 50% sawdust. In a trial, a blend with 66% coffee grounds never fruited, while one with 17% did as well as straw.' },
-  { q: 'Can I grow mushrooms on cardboard?', a: 'Cornell lists cardboard among the things oyster mushrooms will grow on. We found no trial with a yield figure for it, so treat it as a cheap experiment and not a crop.' },
+  { q: 'Can I grow mushrooms on cardboard?', a: 'Cornell lists cardboard among the things oyster mushrooms will grow on. The one trial with a yield figure that we found, from Indonesia in 2021, mixed used cardboard with 20% rice bran and reached a biological efficiency of 40.2%, against 63.8% for its sawdust control. Treat plain cardboard as a cheap experiment and not a crop.' },
   { q: 'How wet should mushroom substrate be?', a: 'About 60 to 65% water by weight for most mixes. Squeeze a handful as hard as you can: a drop or two is right, a stream is too wet, and nothing at all with a crumbly feel is too dry.' },
 ]
 export const substrateMetadata = (_p: string, slug: string) => toolMetadata(slug, TOOL_TITLES[slug], DESC)
@@ -80,7 +80,7 @@ export default function SubstratePage({ slug }: { slug: string }) {
           <li><A href="https://extension.rutgers.edu/fs537">Rutgers Cooperative Extension FS537, absorption table</A></li>
           <li><A href="https://smallfarms.cornell.edu/resources/methods-of-commercial-mushroom-cultivation-in-the-northeastern-united-states/2-seven-stages-of-cultivation/">Cornell Small Farms, seven stages of cultivation</A></li>
         </Bullets>
-        <P>Read {longDate(CHECKED)}. Every yield links to its own trial in the table. These are controlled tests, often of one or two harvests, so a first home bag usually gives less. The bedding tables group paper and cardboard, and nobody we read gives cardboard its own figure.</P>
+        <P>Read {longDate(CHECKED)}. Every yield links to its own trial in the table. These are controlled tests, often of one or two harvests, so a first home bag usually gives less. The bedding tables group paper and cardboard, and none of them gives cardboard its own figure.</P>
       </Section>
       <Section><H2 id="faq">Frequently Asked Questions</H2><FaqList items={faq} /></Section>
     </ToolShell>

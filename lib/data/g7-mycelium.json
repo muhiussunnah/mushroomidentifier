@@ -1,0 +1,279 @@
+{
+ "read": "2027-01-01",
+ "species": [
+  {
+   "k": "oyster",
+   "n": "Oyster",
+   "l": "Pleurotus ostreatus",
+   "on": "Bags of cottonseed hulls, 18 x 36 cm",
+   "as": "Distance the white front moved along the bag, divided by the days",
+   "bag": true,
+   "src": [
+    "Horticulturae, 2023",
+    "https://www.mdpi.com/2311-7524/9/1/95"
+   ],
+   "points": [
+    {
+     "t": "15°C (59°F)",
+     "c": 15,
+     "lo": 2.9,
+     "hi": 2.9,
+     "full": 58
+    },
+    {
+     "t": "18°C (64°F)",
+     "c": 18,
+     "lo": 3.7,
+     "hi": 3.7,
+     "full": 46
+    },
+    {
+     "t": "20°C (68°F)",
+     "c": 20,
+     "lo": 5.2,
+     "hi": 5.2,
+     "full": 38
+    },
+    {
+     "t": "22°C (72°F)",
+     "c": 22,
+     "lo": 5.6,
+     "hi": 5.6,
+     "full": 31
+    },
+    {
+     "t": "25°C (77°F)",
+     "c": 25,
+     "lo": 6.3,
+     "hi": 6.3,
+     "full": 29
+    },
+    {
+     "t": "28°C (82°F)",
+     "c": 28,
+     "lo": 6.5,
+     "hi": 6.5,
+     "full": 27
+    },
+    {
+     "t": "30°C (86°F)",
+     "c": 30,
+     "lo": 5.8,
+     "hi": 5.8,
+     "full": 30
+    },
+    {
+     "t": "32°C (90°F)",
+     "c": 32,
+     "lo": 4.0,
+     "hi": 4.0,
+     "full": 44
+    }
+   ]
+  },
+  {
+   "k": "king",
+   "n": "King oyster",
+   "l": "Pleurotus eryngii group",
+   "on": "Lab cultures of 28 Turkish strains",
+   "as": "Growth rate as printed. The summary does not say radius or width",
+   "src": [
+    "Acta Horticulturae 1123, 2016",
+    "https://ishs.org/ishs-article/1123_29/"
+   ],
+   "points": [
+    {
+     "t": "15°C (59°F)",
+     "c": 15,
+     "lo": 0.9,
+     "hi": 0.9
+    },
+    {
+     "t": "20°C (68°F)",
+     "c": 20,
+     "lo": 2.84,
+     "hi": 2.84
+    },
+    {
+     "t": "25°C (77°F)",
+     "c": 25,
+     "lo": 3.35,
+     "hi": 3.35
+    },
+    {
+     "t": "30°C (86°F)",
+     "c": 30,
+     "lo": 2.39,
+     "hi": 2.39
+    }
+   ]
+  },
+  {
+   "k": "kingfast",
+   "n": "King oyster, two fastest of 4 strains",
+   "l": "Pleurotus eryngii",
+   "on": "Potato dextrose agar",
+   "as": "Growth rate as printed",
+   "src": [
+    "Bulletin UASVM Horticulture, 2017",
+    "https://doi.org/10.15835/buasvmcn-hort:12353"
+   ],
+   "points": [
+    {
+     "t": "30°C (86°F)",
+     "c": 30,
+     "lo": 4.14,
+     "hi": 4.83
+    }
+   ]
+  },
+  {
+   "k": "shiitake",
+   "n": "Shiitake, 6 farm strains",
+   "l": "Lentinula edodes",
+   "on": "Lab cultures",
+   "as": "Growth rate as printed",
+   "src": [
+    "Guangdong Agricultural Sciences, 2023",
+    "https://doi.org/10.16768/j.issn.1004-874X.2023.09.006"
+   ],
+   "points": [
+    {
+     "t": "25°C (77°F)",
+     "c": 25,
+     "lo": 3.18,
+     "hi": 4.91
+    }
+   ]
+  },
+  {
+   "k": "shiifast",
+   "n": "Shiitake, two fastest of 4 strains",
+   "l": "Lentinula edodes",
+   "on": "Potato dextrose agar",
+   "as": "Growth rate as printed",
+   "src": [
+    "Bulletin UASVM Horticulture, 2017",
+    "https://doi.org/10.15835/buasvmcn-hort:12353"
+   ],
+   "points": [
+    {
+     "t": "30°C (86°F)",
+     "c": 30,
+     "lo": 3.05,
+     "hi": 3.35
+    }
+   ]
+  },
+  {
+   "k": "lion",
+   "n": "Lion's mane",
+   "l": "Hericium erinaceus",
+   "on": "Dishes of wood chips and bran, and of straw",
+   "as": "Colony width by the cross method, per day",
+   "src": [
+    "Frontiers in Plant Science, 2024",
+    "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2024.1436385/full"
+   ],
+   "points": [
+    {
+     "t": "25°C (77°F), wood chips",
+     "c": 25,
+     "lo": 4.43,
+     "hi": 4.43
+    },
+    {
+     "t": "25°C (77°F), rice or peanut straw",
+     "c": 25,
+     "lo": 3.98,
+     "hi": 4.03
+    }
+   ]
+  },
+  {
+   "k": "reishi",
+   "n": "Reishi",
+   "l": "Ganoderma lucidum",
+   "on": "Malt extract agar",
+   "as": "Average growth rate, from a 1986 study cited in the 2019 paper",
+   "src": [
+    "Italian Journal of Mycology, 2019",
+    "https://italianmycology.unibo.it/article/download/9092/8965"
+   ],
+   "points": [
+    {
+     "t": "20 to 25°C (68 to 77°F)",
+     "c": 22,
+     "lo": 2.1,
+     "hi": 2.1
+    },
+    {
+     "t": "30 to 34°C (86 to 93°F)",
+     "c": 32,
+     "lo": 7.8,
+     "hi": 7.8
+    }
+   ]
+  },
+  {
+   "k": "button",
+   "n": "Button mushroom",
+   "l": "Agaricus bisporus",
+   "on": "Mushroom compost",
+   "as": "Radius of the colony, once growth turned steady",
+   "src": [
+    "Journal of General Microbiology, 1991",
+    "https://openalex.org/works/W2150768612"
+   ],
+   "points": [
+    {
+     "t": "Sterile compost (temperature not in the summary)",
+     "c": null,
+     "lo": 5.0,
+     "hi": 5.0
+    },
+    {
+     "t": "Compost pre-grown with a heat-loving fungus",
+     "c": null,
+     "lo": 7.2,
+     "hi": 7.2
+    }
+   ]
+  }
+ ],
+ "records": [
+  {
+   "n": "Armillaria ostoyae, Malheur National Forest, Oregon",
+   "size": "965 hectares (2,385 acres)",
+   "span": "3,810 m between the farthest samples",
+   "age": "1,900 to 8,650 years",
+   "src": [
+    "Ferguson and others, Canadian Journal of Forest Research, 2003",
+    "https://openalex.org/works/W2099359524"
+   ]
+  },
+  {
+   "n": "Armillaria gallica, Upper Peninsula of Michigan",
+   "size": "About 75 hectares (185 acres)",
+   "span": "Hundreds of tree root systems",
+   "age": "At least 2,500 years",
+   "src": [
+    "Anderson and others, Proceedings of the Royal Society B, 2018",
+    "https://pubmed.ncbi.nlm.nih.gov/30963893/"
+   ]
+  }
+ ],
+ "genets": [
+  20,
+  95,
+  195,
+  260,
+  965
+ ],
+ "spread": {
+  "ftLo": 0.7,
+  "ftHi": 3.3,
+  "mmDayLo": 0.6,
+  "mmDayHi": 2.8
+ }
+}
