@@ -1,6 +1,7 @@
 import ToolShell from '@/components/tools/ToolShell'
 import NearMe from '@/components/tools/NearMe'
 import PrimeBanner from '@/components/blog/PrimeBanner'
+import To from '@/components/tools/g5/To'
 import { Section, H2, P, B, A, Table, Row, Takeaways, Bullets, FaqList, td, strong, type Faq } from '@/components/tools/ui'
 import { stateData, MONTHS, monthSpan } from '@/lib/state-mushrooms'
 import { TOOL_TITLES, liveToolTitle } from '@/lib/tools'
@@ -31,6 +32,7 @@ export default function NearMePage({ slug }: { slug: string }) {
     <ToolShell slug={slug} h1={title} crumb="Mushroom Hunting Near Me" badges={['Live Tool', 'Free']} updated={shortDate(stateData.fetched)} schema={schema}>
       <P><B>Share your location or type a county, and the tool lists the mushrooms people photographed near you in the last 7 to 90 days.</B> The list comes live from iNaturalist, so it changes with the season and the weather. It tells you what is out right now, which is the best clue to what you can find on your next walk.</P>
       <NearMe />
+      <P>Want to see each find on a map, or save your own spots? Use the <To slug="/mushroom-tracker">mushroom tracker map</To>.</P>
       <Takeaways>
         <li><B>Look at the last 30 days first.</B> If the list is short, the season is quiet or few people were out. Widen the distance.</li>
         <li><B>Same woods, same mushrooms.</B> Note which species come up, then look for the trees they grow with.</li>

@@ -46,6 +46,7 @@ const TOPICS: Topic[] = [
   { test: /^mushroom-life-cycle$/, mid: 'Watch it happen at home', end: 'For a closer look', items: [G.bttrOyster, G.nsBlueOyster, G.loupe, B.entangled] },
   { test: /^wine-cap-mushroom-spawn$/, mid: 'For the wine cap bed', end: 'Other species to try outdoors', items: [G.wineCap, B.ggm, G.shiitakePlugs, G.lionsPlugs] },
   { test: /^(reishi-supplements|mushroom-complex)$/, mid: 'The mushroom itself, at home', end: 'Read more about fungi', items: [G.inbloomLions, G.bttrOyster, B.entangled, B.demystified] },
+  { test: /^mushroom-tracker$/, mid: 'For the walk to your spot', end: 'For keeping and learning', items: [G.forageKit, G.headlamp, G.loupe, B.audubon, G.cosori5ss, B.dk] },
   { test: /^fairy-ring$/, mid: 'For the lawn, and for the ID', end: 'Know what is coming up', items: [G.aerator, G.loupe, B.audubon, B.dk] },
   { test: /^(mushroom-look-alikes|(chicken-of-the-woods|oyster-mushroom|hen-of-the-woods|lions-mane|puffball-mushroom|honey-mushroom|matsutake)-look-alikes|false-chanterelle-vs-chanterelle|hen-of-the-woods-vs-chicken-of-the-woods)$/, mid: 'For a second check', end: 'For your next walk', items: [G.loupe, B.audubon, G.forageKit, B.dying] },
   { test: /compost-for-lawns/, mid: 'For topdressing a lawn', end: 'More for the lawn', items: [G.spreader, G.compostBag, G.aerator, G.cart] },

@@ -1,6 +1,7 @@
 'use client'
 
 import { useState } from 'react'
+import { isZip, searchPlaces } from '@/components/tools/places'
 
 /* Live lookup against the public iNaturalist API, straight from the reader's browser. Nothing is sent to or stored by our server. */
 const TAXA = '50814,152032,83737,53277'
@@ -50,13 +51,11 @@ export default function NearMe() {
   async function search(e: React.FormEvent) {
     e.preventDefault()
     if (q.trim().length < 3) { setState('error'); setMsg('Type at least three letters of a county, city or state.'); return }
+    if (isZip(q)) { setState('error'); setMsg('ZIP codes do not work here. Type the county or city instead.'); return }
     setState('loading'); setMsg('')
     try {
-      const j = await (await fetch(`${API}places/autocomplete?${new URLSearchParams({ q: q.trim(), per_page: '10' })}`)).json()
-      const all = j.results as { id: number; display_name: string }[]
-      const us = all.filter((x) => /, US|United States/.test(x.display_name))
-      const hit = us[0] ?? all[0]
-      setOthers(us.slice(1, 5))
+      const [hit, ...rest] = (await searchPlaces(q)).map((x) => ({ id: x.id, display_name: x.label }))
+      setOthers(rest)
       if (!hit) { setState('error'); setMsg('No place found with that name. Try the county name.'); return }
       await run({ placeId: hit.id, label: hit.display_name })
     } catch { setState('error'); setMsg('iNaturalist did not answer. Please try again in a minute.') }

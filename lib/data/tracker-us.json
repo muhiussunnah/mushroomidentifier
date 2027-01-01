@@ -1,0 +1,207 @@
+{
+ "year": 2026,
+ "fetched": "2027-01-01",
+ "total": 1593158,
+ "research": 321003,
+ "hiddenByUser": 111403,
+ "hiddenBySpecies": 1181,
+ "acc30": 948886,
+ "acc100": 1081792,
+ "months": [
+  74476,
+  38020,
+  45808,
+  83178,
+  98269,
+  119863,
+  162063,
+  267349,
+  239081,
+  220962,
+  132811,
+  111278
+ ],
+ "speciesTotal": 8076,
+ "species": [
+  {
+   "id": 54134,
+   "t": "Trametes versicolor",
+   "c": "Turkey tail",
+   "n": 25928
+  },
+  {
+   "id": 117308,
+   "t": "Chlorophyllum molybdites",
+   "c": "Green-spored parasol",
+   "n": 13250
+  },
+  {
+   "id": 196842,
+   "t": "Stereum complicatum",
+   "c": "Crowded parchment",
+   "n": 11631
+  },
+  {
+   "id": 125705,
+   "t": "Trichaptum biforme",
+   "c": "Violet-toothed polypore",
+   "n": 9939
+  },
+  {
+   "id": 48715,
+   "t": "Amanita muscaria",
+   "c": "Fly agaric",
+   "n": 9937
+  },
+  {
+   "id": 54573,
+   "t": "Schizophyllum commune",
+   "c": "Splitgill mushroom",
+   "n": 8783
+  },
+  {
+   "id": 940028,
+   "t": "Cerioporus squamosus",
+   "c": "Dryad's saddle",
+   "n": 8527
+  },
+  {
+   "id": 53713,
+   "t": "Laetiporus sulphureus",
+   "c": "Chicken of the woods",
+   "n": 7737
+  },
+  {
+   "id": 1031780,
+   "t": "Stereum lobatum",
+   "c": "False turkey tail",
+   "n": 7072
+  },
+  {
+   "id": 972793,
+   "t": "Apioperdon pyriforme",
+   "c": "Pear-shaped puffball",
+   "n": 6770
+  },
+  {
+   "id": 1238700,
+   "t": "Desarmillaria caespitosa",
+   "c": "Ringless honey mushroom",
+   "n": 6418
+  },
+  {
+   "id": 118028,
+   "t": "Dacrymyces chrysospermus",
+   "c": "Orange jelly spot",
+   "n": 6077
+  },
+  {
+   "id": 47392,
+   "t": "Coprinus comatus",
+   "c": "Shaggy mane",
+   "n": 5817
+  },
+  {
+   "id": 48443,
+   "t": "Lycoperdon perlatum",
+   "c": "Common puffball",
+   "n": 5577
+  },
+  {
+   "id": 55501,
+   "t": "Stereum hirsutum",
+   "c": "Hairy curtain crust",
+   "n": 5489
+  },
+  {
+   "id": 877361,
+   "t": "Fomitopsis mounceae",
+   "c": "Northern red belt",
+   "n": 5403
+  },
+  {
+   "id": 896124,
+   "t": "Fuscoporia gilva",
+   "c": "Mustard yellow polypore",
+   "n": 5275
+  },
+  {
+   "id": 504060,
+   "t": "Pleurotus citrinopileatus",
+   "c": "Golden oyster mushroom",
+   "n": 5192
+  },
+  {
+   "id": 126831,
+   "t": "Omphalotus illudens",
+   "c": "Jack-o'-lantern",
+   "n": 5175
+  },
+  {
+   "id": 56318,
+   "t": "Coprinellus micaceus",
+   "c": "Mica cap",
+   "n": 5133
+  },
+  {
+   "id": 63274,
+   "t": "Ganoderma tsugae",
+   "c": "Hemlock varnish shelf",
+   "n": 4940
+  },
+  {
+   "id": 334704,
+   "t": "Artomyces pyxidatus",
+   "c": "Crown-tipped coral fungus",
+   "n": 4709
+  },
+  {
+   "id": 879877,
+   "t": "Exidia crenata",
+   "c": "American amber jelly fungus",
+   "n": 4638
+  },
+  {
+   "id": 786918,
+   "t": "Trametes betulina",
+   "c": "Gilled polypore",
+   "n": 4435
+  },
+  {
+   "id": 55950,
+   "t": "Armillaria mellea",
+   "c": "Honey mushroom",
+   "n": 4387
+  },
+  {
+   "id": 143393,
+   "t": "Cantharellus cinnabarinus",
+   "c": "Red chanterelle",
+   "n": 4384
+  },
+  {
+   "id": 350821,
+   "t": "Ganoderma sessile",
+   "c": null,
+   "n": 4245
+  },
+  {
+   "id": 154583,
+   "t": "Cortinarius iodes",
+   "c": "Viscid violet cort",
+   "n": 4112
+  },
+  {
+   "id": 48529,
+   "t": "Tremella mesenterica",
+   "c": "Witch's butter",
+   "n": 4091
+  },
+  {
+   "id": 335051,
+   "t": "Ganoderma curtisii",
+   "c": "Golden reishi",
+   "n": 3973
+  }
+ ]
+}

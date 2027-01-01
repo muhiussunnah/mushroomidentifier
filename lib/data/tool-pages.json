@@ -1150,5 +1150,13 @@
   "updated": "2027-06-19",
   "publishAt": "2027-06-19T16:35:00.000Z",
   "group": "Look-alikes"
+ },
+ {
+  "slug": "/mushroom-tracker",
+  "title": "Mushroom Tracker: Live Map of Finds and Your Own Spots",
+  "short": "Mushroom tracker map",
+  "updated": "2027-01-01",
+  "publishAt": "2027-01-01T04:12:00.000Z",
+  "group": "Maps and seasons"
  }
 ]

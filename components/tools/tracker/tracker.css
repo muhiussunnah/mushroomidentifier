@@ -1,0 +1,35 @@
+/* Map parts of the mushroom tracker. Everything else on the page uses the shared tool styles. */
+.mt-map { position: relative; isolation: isolate; height: 420px; width: 100%; background: #e7ece8; }
+.mt-map.tall { height: 78vh; min-height: 420px; }
+@media (min-width: 768px) { .mt-map { height: 520px; } }
+.mt-map .mt-canvas { position: absolute; inset: 0; font: inherit; }
+.mt-map.placing .mt-canvas { cursor: crosshair; }
+.mt-tip { position: absolute; z-index: 1100; top: 8px; left: 8px; right: 8px; max-width: 420px; margin: 0 auto; padding: 10px 12px; background: #fff; border: 1px solid rgba(0, 0, 0, 0.25); border-radius: 10px; font-size: 14px; line-height: 1.4; }
+.mt-tip p { margin: 0 0 8px; font-weight: 600; color: #14261a; }
+.mt-map .leaflet-control-attribution { font-size: 10px; }
+.mt-map .leaflet-bottom.leaflet-left .leaflet-control-zoom { margin-bottom: 34px; }
+.mt-map .leaflet-popup-content { margin: 12px 14px; font-size: 13px; line-height: 1.45; width: 210px !important; }
+.mt-map .leaflet-popup-content p { margin: 0 0 6px; }
+.mt-map .leaflet-popup-content img { width: 100%; height: 130px; object-fit: cover; border-radius: 8px; display: block; margin-bottom: 6px; }
+.mt-map .leaflet-popup-content a { color: #156b28; font-weight: 600; text-decoration: underline; }
+.mt-map .leaflet-popup-content button { background: #156b28; color: #fff; font-weight: 600; padding: 6px 10px; border-radius: 6px; margin: 0 8px 6px 0; }
+.mt-map .leaflet-popup-content .mt-bad { color: #b42318; font-weight: 700; }
+.mt-map .leaflet-popup-content .mt-care { color: #8a4b08; font-weight: 700; }
+.mt-map .leaflet-popup-content .mt-small { font-size: 11px; color: #5b6b5e; }
+
+/* Pins: the shape tells as much as the color. Circle = find, diamond = known poisonous, dashed = rough place, drop = own spot. */
+.mt-pin { display: flex; align-items: center; justify-content: center; width: 24px; height: 24px; }
+.mt-pin i { display: block; width: 14px; height: 14px; border-radius: 50%; background: #156b28; border: 2px solid #fff; box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.45); transition: transform 0.15s ease; }
+.mt-pin.bad i { background: #b42318; border-radius: 2px; transform: rotate(45deg); }
+.mt-pin.rough i { background: #fff; border: 2px dashed #156b28; }
+.mt-pin.rough.bad i { border-color: #b42318; }
+.leaflet-marker-icon:hover .mt-pin i, .leaflet-marker-icon:focus-visible .mt-pin i { transform: scale(1.35); }
+.leaflet-marker-icon:hover .mt-pin.bad i, .leaflet-marker-icon:focus-visible .mt-pin.bad i { transform: rotate(45deg) scale(1.35); }
+.mt-drop { display: block; width: 24px; height: 24px; margin: 2px 4px; border-radius: 50% 50% 50% 0; transform: rotate(-45deg); background: #5b21b6; border: 3px solid #fff; box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.5); }
+.mt-drop.due { background: #c2410c; }
+.mt-drop.draft { background: #1d4ed8; }
+.mt-key { display: inline-flex; align-items: center; gap: 6px; }
+.mt-key .mt-pin { width: 20px; height: 20px; }
+.mt-key .mt-drop { width: 16px; height: 16px; border-width: 2px; margin: 0 2px; }
+.mt-sw { display: inline-block; width: 16px; height: 16px; border-radius: 3px; border: 1px solid rgba(0, 0, 0, 0.35); flex: none; }
+@media (prefers-reduced-motion: reduce) { .mt-pin i { transition: none; } }
